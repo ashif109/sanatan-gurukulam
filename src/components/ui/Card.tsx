@@ -8,7 +8,7 @@ interface CardProps extends React.ComponentProps<'div'> {
 
 export function Card({ className = '', children, ...props }: CardProps) {
   return (
-    <div className={`bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden ${className}`} {...props}>
+    <div className={`bg-[var(--color-card-white)] rounded-2xl border border-[var(--color-border-light)] shadow-[0_4px_20px_rgba(0,0,0,0.06)] overflow-hidden ${className}`} {...props}>
       {children}
     </div>
   );
@@ -16,7 +16,7 @@ export function Card({ className = '', children, ...props }: CardProps) {
 
 export function CardHeader({ className = '', children, ...props }: CardProps) {
   return (
-    <div className={`px-6 py-4 border-b border-gray-100 ${className}`} {...props}>
+    <div className={`px-6 py-4 border-b border-[var(--color-border-light)] ${className}`} {...props}>
       {children}
     </div>
   );
@@ -32,7 +32,7 @@ export function CardContent({ className = '', children, ...props }: CardProps) {
 
 export function CardFooter({ className = '', children, ...props }: CardProps) {
   return (
-    <div className={`px-6 py-4 border-t border-gray-100 bg-gray-50/50 ${className}`} {...props}>
+    <div className={`px-6 py-4 border-t border-[var(--color-border-light)] bg-transparent ${className}`} {...props}>
       {children}
     </div>
   );

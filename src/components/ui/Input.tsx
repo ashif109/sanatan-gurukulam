@@ -27,10 +27,10 @@ export const Input = React.forwardRef<HTMLInputElement, InputProps>(
           <input
             id={inputId}
             ref={ref}
-            className={`w-full rounded-lg border bg-gray-50 text-gray-900 transition-colors focus:bg-white focus:outline-none focus:ring-2 focus:ring-[var(--color-occult-purple)] ${
-              leftIcon ? 'pl-10' : 'pl-3'
-            } ${rightIcon ? 'pr-10' : 'pr-3'} py-2.5 ${
-              error ? 'border-red-500 focus:ring-red-500' : 'border-gray-200'
+            className={`w-full rounded-full border bg-white text-[var(--color-text-heading)] transition-colors focus:outline-none focus:ring-2 focus:ring-[var(--color-gold-primary)] ${
+              leftIcon ? 'pl-10' : 'pl-4'
+            } ${rightIcon ? 'pr-10' : 'pr-4'} py-2.5 ${
+              error ? 'border-red-500 focus:ring-red-500' : 'border-[var(--color-border-light)]'
             } ${className}`}
             {...props}
           />

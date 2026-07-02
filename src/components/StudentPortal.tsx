@@ -229,14 +229,14 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
   };
 
   return (
-    <div className="space-y-6 text-gray-900 pb-12 animate-in fade-in duration-300">
+    <div className="space-y-6 text-[var(--color-text-heading)] pb-12 animate-in fade-in duration-300">
       
       {/* Visual Header matching dark-satsang slate design */}
-      <div className="relative border-b border-gray-200 pb-6">
+      <div className="relative border-b border-[var(--color-border-light)] pb-6">
         <ThreeCelestialCanvas color="#ea580c" particleCount={40} className="absolute inset-0 opacity-15 pointer-events-none" />
         <div className="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div>
-            <span className="px-2.5 py-0.5 bg-[var(--color-occult-purple)]/10 border border-gray-200 rounded-full text-[9px] font-bold text-slate-gray uppercase tracking-widest font-mono">
+            <span className="px-2.5 py-0.5 bg-[var(--color-gold-primary)]/10 border border-[var(--color-border-light)] rounded-full text-[9px] font-bold text-slate-gray uppercase tracking-widest font-mono">
               Shishya Sadhana Devotion
             </span>
             <h2 className="text-2xl sm:text-3xl font-extrabold font-sans tracking-tight mt-1 bg-gradient-to-r from-amber-200 via-orange-300 to-yellow-400 bg-clip-text text-transparent">
@@ -248,18 +248,18 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
           </div>
 
           <div className="flex items-center space-x-2">
-            <div className="bg-gray-50 border border-gray-200 px-4 py-2.5 rounded-lg flex items-center space-x-3 shadow-none shadow-orange-950/25">
+            <div className="bg-gray-50 border border-[var(--color-border-light)] px-4 py-2.5 rounded-lg flex items-center space-x-3 shadow-none shadow-orange-950/25">
               <Flame className="w-5 h-5 text-ink-black animate-pulse" />
               <div>
                 <p className="text-[10px] text-slate-gray font-mono tracking-widest uppercase font-bold">Guru Sadhana Streak</p>
-                <p className="text-base font-extrabold font-sans text-gray-900">12 Days Active</p>
+                <p className="text-base font-extrabold font-sans text-[var(--color-text-heading)]">12 Days Active</p>
               </div>
             </div>
           </div>
         </div>
 
         {/* Tab Selection */}
-        <div className="flex flex-wrap gap-1.5 mt-6 border-t border-gray-200/60 pt-4">
+        <div className="flex flex-wrap gap-1.5 mt-6 border-t border-[var(--color-border-light)]/60 pt-4">
           {[
             { id: 'snapshot', label: 'Learning Snapshot', icon: Compass },
             { id: 'path', label: 'My Spiritual Path', icon: Route },
@@ -279,11 +279,11 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 onClick={() => setStudentTab(t.id as any)}
                 className={`flex items-center space-x-2 px-4 py-2.5 rounded-lg text-xs font-sans tracking-wide transition-all cursor-pointer ${
                   active 
-                    ? 'bg-gradient-to-r from-[var(--color-occult-purple)] to-[var(--color-occult-purple-light)] text-gray-900 font-bold shadow-none shadow-orange-950/40' 
-                    : 'bg-gray-50 border border-gray-200/80 text-slate-gray hover:text-gray-900 hover:border-gray-200'
+                    ? 'bg-gradient-to-r from-[var(--color-gold-primary)] to-[var(--color-gold-hover)] text-[var(--color-text-heading)] font-bold shadow-none shadow-orange-950/40' 
+                    : 'bg-gray-50 border border-[var(--color-border-light)]/80 text-slate-gray hover:text-[var(--color-text-heading)] hover:border-[var(--color-border-light)]'
                 }`}
               >
-                <IconComp className={`w-3.5 h-3.5 ${active ? 'text-gray-900' : 'text-slate-gray'}`} />
+                <IconComp className={`w-3.5 h-3.5 ${active ? 'text-[var(--color-text-heading)]' : 'text-slate-gray'}`} />
                 <span>{t.label}</span>
               </button>
             );
@@ -291,7 +291,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
 
           <button
             onClick={() => onNavigate('logout')}
-            className="flex items-center space-x-2 px-4 py-2.5 rounded-lg text-xs font-sans tracking-wide transition-all cursor-pointer bg-dusty-rose border border-gray-200 text-burgundy hover:bg-red-600 hover:text-gray-900 sm:ml-auto"
+            className="flex items-center space-x-2 px-4 py-2.5 rounded-lg text-xs font-sans tracking-wide transition-all cursor-pointer bg-dusty-rose border border-[var(--color-border-light)] text-burgundy hover:bg-red-600 hover:text-[var(--color-text-heading)] sm:ml-auto"
           >
             <Key className="w-3.5 h-3.5 animate-pulse" />
             <span>Log Out</span>
@@ -307,14 +307,14 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
           <div className="lg:col-span-2 space-y-6">
             
             {/* Immersive Welcome Banner */}
-            <div className="bg-gray-50 border border-gray-200 rounded-lg p-6 relative overflow-hidden shadow-none">
+            <div className="bg-gray-50 border border-[var(--color-border-light)] rounded-lg p-6 relative overflow-hidden shadow-none">
               <ThreeCelestialCanvas color="#f59e0b" particleCount={50} className="absolute inset-0 opacity-15 pointer-events-none" />
               <div className="relative z-10 flex flex-col sm:flex-row items-center gap-6">
-                <div className="bg-gradient-to-br from-amber-500 to-orange-600 p-4 rounded-lg text-gray-900 shadow-none shadow-orange-950/40">
-                  <Flame className="w-10 h-10 text-gray-900 animate-bounce" />
+                <div className="bg-gradient-to-br from-amber-500 to-orange-600 p-4 rounded-lg text-[var(--color-text-heading)] shadow-none shadow-orange-950/40">
+                  <Flame className="w-10 h-10 text-[var(--color-text-heading)] animate-bounce" />
                 </div>
                 <div className="space-y-1.5 text-center sm:text-left">
-                  <h3 className="text-xl font-bold font-sans text-gray-900">Hari Om, Seeker {currentUser.name}!</h3>
+                  <h3 className="text-xl font-bold font-sans text-[var(--color-text-heading)]">Hari Om, Seeker {currentUser.name}!</h3>
                   <p className="text-xs text-slate-gray font-sans leading-relaxed">
                     "तमसो मा ज्योतिर्गमय — Lead me from darkness to spiritual light." You have gathered <span className="font-bold text-amber-300 font-mono">{pathXP} Siddhi XP</span> on your Vedic learning lineage path.
                   </p>
@@ -325,21 +325,21 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
 
             {/* Resume Current Course Player Quick Trigger */}
             {selectedCourse ? (
-              <div className="bg-gray-50 border border-gray-200 rounded-lg p-6 space-y-4">
-                <div className="flex items-center justify-between border-b border-gray-200/60 pb-3">
+              <div className="bg-gray-50 border border-[var(--color-border-light)] rounded-lg p-6 space-y-4">
+                <div className="flex items-center justify-between border-b border-[var(--color-border-light)]/60 pb-3">
                   <div>
                     <span className="text-[9px] uppercase tracking-wider text-slate-gray font-mono font-bold">CONTINUE PURSUING</span>
                     <h4 className="text-base font-bold font-sans text-ink-black mt-0.5">{selectedCourse.title}</h4>
                   </div>
                   <button 
                     onClick={() => setStudentTab('learning')}
-                    className="px-4 py-2 bg-orange-600 hover:bg-orange-500 text-gray-900 text-[10px] font-sans uppercase tracking-widest font-bold rounded-lg cursor-pointer transition-all"
+                    className="px-4 py-2 bg-orange-600 hover:bg-orange-500 text-[var(--color-text-heading)] text-[10px] font-sans uppercase tracking-widest font-bold rounded-lg cursor-pointer transition-all"
                   >
                     Launch Sacred Player
                   </button>
                 </div>
 
-                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-gray-50/50 p-4 rounded-lg border border-gray-200/40">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-gray-50/50 p-4 rounded-lg border border-[var(--color-border-light)]/40">
                   <div className="flex items-center space-x-3.5">
                     <div className="bg-amber-500/10 p-2.5 rounded-lg border border-amber-500/20 text-honey-gold">
                       <Play className="w-4 h-4 text-ink-black" />
@@ -356,12 +356,12 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 </div>
               </div>
             ) : (
-              <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-10 text-center space-y-4">
+              <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-10 text-center space-y-4">
                 <Compass className="w-12 h-12 text-slate-gray mx-auto" />
                 <h4 className="text-ink-black font-sans text-base">You are not enrolled in any study tracks yet.</h4>
                 <button 
                   onClick={() => onNavigate('explore')}
-                  className="px-5 py-2.5 bg-gradient-to-r from-[var(--color-occult-purple)] to-[var(--color-occult-purple-light)] hover:from-orange-500 hover:to-amber-400 text-gray-900 text-xs font-sans uppercase tracking-widest font-bold rounded-lg cursor-pointer"
+                  className="px-5 py-2.5 bg-gradient-to-r from-[var(--color-gold-primary)] to-[var(--color-gold-hover)] hover:from-orange-500 hover:to-amber-400 text-[var(--color-text-heading)] text-xs font-sans uppercase tracking-widest font-bold rounded-lg cursor-pointer"
                 >
                   Explore Sacred Courses
                 </button>
@@ -370,16 +370,16 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
 
             {/* Beautiful Netflix-style Course Library Rows */}
             <div className="space-y-4">
-              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-widest font-bold border-b border-gray-200/60 pb-1.5">
+              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-widest font-bold border-b border-[var(--color-border-light)]/60 pb-1.5">
                 Path Recommended Study Tracks
               </h4>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {courses.slice(0, 2).map(c => (
-                  <div key={c.id} className="bg-white shadow-sm border border-gray-100 border border-gray-200 hover:border-gray-200 rounded-lg overflow-hidden transition-all duration-300 flex flex-col group h-full">
+                  <div key={c.id} className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] hover:border-[var(--color-border-light)] rounded-lg overflow-hidden transition-all duration-300 flex flex-col group h-full">
                     <div className="relative h-28 overflow-hidden">
                       <img src={c.thumbnail} className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" referrerPolicy="no-referrer" />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#11131c] via-transparent to-transparent"></div>
-                      <span className="absolute top-2.5 right-2.5 bg-orange-950/80 border border-gray-200 text-slate-gray text-[8px] font-mono tracking-widest uppercase px-2 py-0.5 rounded-md font-semibold select-none">
+                      <span className="absolute top-2.5 right-2.5 bg-orange-950/80 border border-[var(--color-border-light)] text-slate-gray text-[8px] font-mono tracking-widest uppercase px-2 py-0.5 rounded-md font-semibold select-none">
                         {c.category}
                       </span>
                     </div>
@@ -389,7 +389,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                         <p className="text-[11px] text-slate-gray font-sans leading-relaxed line-clamp-2 mt-1">{c.description}</p>
                       </div>
 
-                      <div className="flex items-center justify-between pt-2 border-t border-gray-200/60">
+                      <div className="flex items-center justify-between pt-2 border-t border-[var(--color-border-light)]/60">
                         <span className="text-[11px] text-[var(--color-occult-magenta)] font-semibold font-mono">₹{c.price} Tuition</span>
                         <button
                           onClick={() => {
@@ -404,7 +404,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                               text: `You have successfully taken up the study stream of ${c.title}.`
                             });
                           }}
-                          className="px-3.5 py-1.5 bg-orange-600/10 hover:bg-orange-600 text-slate-gray hover:text-gray-900 text-[9px] font-sans uppercase tracking-wider font-bold rounded-lg border border-gray-200 transition-all cursor-pointer"
+                          className="px-3.5 py-1.5 bg-orange-600/10 hover:bg-orange-600 text-slate-gray hover:text-[var(--color-text-heading)] text-[9px] font-sans uppercase tracking-wider font-bold rounded-lg border border-[var(--color-border-light)] transition-all cursor-pointer"
                         >
                           Enroll instant
                         </button>
@@ -421,13 +421,13 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
           <div className="space-y-6">
 
             {/* Path Rank level meter widget */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
               <div className="flex items-center justify-between">
                 <span className="text-[9px] uppercase tracking-wider text-slate-gray font-mono font-bold">Path Rank</span>
                 <span className="text-[9px] uppercase tracking-wider text-honey-gold font-mono font-extrabold">{pathXP} XP</span>
               </div>
               <div>
-                <h4 className="text-sm font-black font-sans text-gray-900 hover:text-slate-gray">{currentTitle}</h4>
+                <h4 className="text-sm font-black font-sans text-[var(--color-text-heading)] hover:text-slate-gray">{currentTitle}</h4>
                 <p className="text-[11px] leading-relaxed text-slate-gray font-sans mt-1">{titleDescription}</p>
               </div>
 
@@ -437,33 +437,33 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                   <span>To Next Milestones:</span>
                   <span>{percentToNext}% ({nextTitle})</span>
                 </div>
-                <div className="w-full bg-gray-50 h-2 rounded-full overflow-hidden border border-gray-200">
+                <div className="w-full bg-gray-50 h-2 rounded-full overflow-hidden border border-[var(--color-border-light)]">
                   <div 
-                    className="bg-gradient-to-r from-[var(--color-occult-purple)] to-[var(--color-occult-purple-light)] h-full rounded-full transition-all duration-500" 
+                    className="bg-gradient-to-r from-[var(--color-gold-primary)] to-[var(--color-gold-hover)] h-full rounded-full transition-all duration-500" 
                     style={{ width: `${percentToNext}%` }}
                   ></div>
                 </div>
               </div>
 
-              <div className="pt-2 border-t border-gray-200/60 font-sans text-xs space-y-2">
+              <div className="pt-2 border-t border-[var(--color-border-light)]/60 font-sans text-xs space-y-2">
                 <div className="flex justify-between text-slate-gray text-xs">
                   <span>Completed Modules:</span>
-                  <span className="font-semibold text-gray-900 font-mono">{totalCompletedModules}</span>
+                  <span className="font-semibold text-[var(--color-text-heading)] font-mono">{totalCompletedModules}</span>
                 </div>
                 <div className="flex justify-between text-slate-gray text-xs">
                   <span>Written Notes:</span>
-                  <span className="font-semibold text-gray-900 font-mono">{totalNotesWritten}</span>
+                  <span className="font-semibold text-[var(--color-text-heading)] font-mono">{totalNotesWritten}</span>
                 </div>
                 <div className="flex justify-between text-slate-gray text-xs">
                   <span>Cryptographic Certs:</span>
-                  <span className="font-semibold text-gray-900 font-mono">{currentUser.certificates.length}</span>
+                  <span className="font-semibold text-[var(--color-text-heading)] font-mono">{currentUser.certificates.length}</span>
                 </div>
               </div>
             </div>
 
             {/* Central Unified events channel simulator visualizer */}
-            <div className="bg-gray-50 border border-gray-200 rounded-lg p-5 space-y-4">
-              <div className="flex items-center justify-between border-b border-gray-200 pb-2.5">
+            <div className="bg-gray-50 border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+              <div className="flex items-center justify-between border-b border-[var(--color-border-light)] pb-2.5">
                 <div className="flex items-center space-x-2">
                   <span className="h-1.5 w-1.5 rounded-full bg-orange-500 animate-ping"></span>
                   <h4 className="text-[10px] uppercase text-slate-gray font-mono tracking-wider font-extrabold">Unified Event Gateway Log</h4>
@@ -473,9 +473,9 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
               <p className="text-[10px] text-slate-gray font-sans leading-relaxed">
                 Watch how taking actions dynamically pushes to central analytical models, informing teachers, updating admin counters, and correcting AI recommendations.
               </p>
-              <div className="space-y-2 bg-white/65 p-2.5 rounded-lg border border-gray-200 max-h-48 overflow-y-auto custom-scrollbar font-mono text-[9px]">
+              <div className="space-y-2 bg-white/65 p-2.5 rounded-lg border border-[var(--color-border-light)] max-h-48 overflow-y-auto custom-scrollbar font-mono text-[9px]">
                 {eventLogs.map((log) => (
-                  <div key={log.id} className="border-b border-gray-200/50 pb-2 last:border-0 last:pb-0">
+                  <div key={log.id} className="border-b border-[var(--color-border-light)]/50 pb-2 last:border-0 last:pb-0">
                     <div className="flex items-center justify-between text-[#ef4444]">
                       <span className="font-black text-[var(--color-occult-magenta)]">{log.name}</span>
                       <span className="text-slate-gray text-[8px]">{log.timestamp}</span>
@@ -492,10 +492,10 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
       )}
 
       {studentTab === 'path' && (
-        <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-6 space-y-8">
-          <div className="border-b border-gray-200/60 pb-4 text-center max-w-xl mx-auto space-y-2">
+        <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-6 space-y-8">
+          <div className="border-b border-[var(--color-border-light)]/60 pb-4 text-center max-w-xl mx-auto space-y-2">
             <Trophy className="w-10 h-10 text-ink-black mx-auto animate-pulse" />
-            <h3 className="text-xl font-bold font-sans text-gray-900">Your Lineage Spiritual Path Progression</h3>
+            <h3 className="text-xl font-bold font-sans text-[var(--color-text-heading)]">Your Lineage Spiritual Path Progression</h3>
             <p className="text-xs text-slate-gray font-sans leading-relaxed">
               Every video, transcript reflection, custom summary, or quiz attempt pushes your status within the Sanatan Gurukul registry network.
             </p>
@@ -512,8 +512,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 key={p.id} 
                 className={`p-5 rounded-lg border transition-all ${
                   p.active 
-                    ? 'bg-gradient-to-b from-[#1c0d0a]/60 to-[#11131c]/60 border-gray-300 shadow-none shadow-orange-950/20' 
-                    : 'bg-gray-50/40 border-gray-200 opacity-60'
+                    ? 'bg-gradient-to-b from-[#1c0d0a]/60 to-[#11131c]/60 border-[var(--color-border-light)] shadow-none shadow-orange-950/20' 
+                    : 'bg-gray-50/40 border-[var(--color-border-light)] opacity-60'
                 }`}
               >
                 <div className="flex items-center justify-between">
@@ -529,7 +529,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
             ))}
           </div>
 
-          <div className="bg-white/50 p-5 rounded-lg border border-gray-200 max-w-lg mx-auto text-center space-y-1 text-xs">
+          <div className="bg-white/50 p-5 rounded-lg border border-[var(--color-border-light)] max-w-lg mx-auto text-center space-y-1 text-xs">
             <span className="font-sans text-slate-gray block font-bold">💎 Cryptographic Lineage Records Guarded Securely</span>
             <p className="text-slate-gray leading-relaxed font-sans">
               Our backends synchronize these milestones inside your registry account profile instantly. Earn and redeem siddhi credits for complete certifications.
@@ -537,7 +537,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
           </div>
 
           {/* Siddhi Certifications & Lineage Honors */}
-          <div className="space-y-4 pt-6 border-t border-gray-200">
+          <div className="space-y-4 pt-6 border-t border-[var(--color-border-light)]">
             <div className="flex items-center space-x-2">
               <Award className="w-5 h-5 text-ink-black" />
               <h4 className="text-xs uppercase text-slate-gray font-mono tracking-widest font-bold">
@@ -568,7 +568,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                       className={`p-4 rounded-lg border transition-all flex flex-col justify-between ${
                         isCompleted 
                           ? 'bg-purple-50/40 border-yellow-500/30' 
-                          : 'bg-white/50 border-gray-200'
+                          : 'bg-white/50 border-[var(--color-border-light)]'
                       }`}
                     >
                       <div className="space-y-2">
@@ -588,7 +588,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                             <span>Lessons: {completedCount} / {totalCount}</span>
                             <span>{percent}%</span>
                           </div>
-                          <div className="w-full bg-gray-50 h-1 rounded-full overflow-hidden border border-gray-200">
+                          <div className="w-full bg-gray-50 h-1 rounded-full overflow-hidden border border-[var(--color-border-light)]">
                             <div 
                               className={`h-full rounded-full transition-all duration-300 ${isCompleted ? 'bg-emerald-500' : 'bg-orange-500'}`}
                               style={{ width: `${percent}%` }}
@@ -597,7 +597,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                         </div>
                       </div>
 
-                      <div className="mt-4 pt-3 border-t border-gray-200/60 flex items-center justify-between">
+                      <div className="mt-4 pt-3 border-t border-[var(--color-border-light)]/60 flex items-center justify-between">
                         {isCompleted && cert ? (
                           <>
                             <span className="text-[9px] font-mono text-ink-black">Issued at present lineage</span>
@@ -609,7 +609,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                                   onNavigate('profile');
                                 }
                               }}
-                              className="px-3 py-1.5 bg-gradient-to-r from-yellow-600 to-[var(--color-occult-purple-light)] hover:from-yellow-500 hover:to-amber-400 text-black text-[10px] font-sans uppercase tracking-wider font-bold rounded-lg cursor-pointer transition-all"
+                              className="px-3 py-1.5 bg-gradient-to-r from-yellow-600 to-[var(--color-gold-hover)] hover:from-yellow-500 hover:to-amber-400 text-black text-[10px] font-sans uppercase tracking-wider font-bold rounded-lg cursor-pointer transition-all"
                             >
                               Claim Honors
                             </button>
@@ -619,7 +619,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                             <span className="text-[9px] font-mono text-slate-gray font-sans">Achieve 100% to claim certificate</span>
                             <button
                               disabled
-                              className="px-3 py-1 bg-gray-50 border border-gray-200 text-gray-550 text-[10px] font-sans uppercase tracking-wider font-bold rounded-lg cursor-not-allowed"
+                              className="px-3 py-1 bg-gray-50 border border-[var(--color-border-light)] text-gray-550 text-[10px] font-sans uppercase tracking-wider font-bold rounded-lg cursor-not-allowed"
                             >
                               Locked
                             </button>
@@ -639,8 +639,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
           
           {/* Left Column Syllabus chapters list - 1/3 width */}
-          <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 h-fit space-y-4">
-            <h4 className="text-xs uppercase text-slate-gray font-mono tracking-widest font-extrabold border-b border-gray-200 pb-2.5">
+          <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 h-fit space-y-4">
+            <h4 className="text-xs uppercase text-slate-gray font-mono tracking-widest font-extrabold border-b border-[var(--color-border-light)] pb-2.5">
               My Sacred Playlists
             </h4>
 
@@ -663,8 +663,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                       }}
                       className={`p-3.5 rounded-lg border transition-all cursor-pointer ${
                         isSelected 
-                          ? 'bg-purple-50 border-gray-300 text-gray-900' 
-                          : 'bg-gray-50/60 border-transparent hover:border-gray-200 text-slate-gray hover:text-gray-900'
+                          ? 'bg-purple-50 border-[var(--color-border-light)] text-[var(--color-text-heading)]' 
+                          : 'bg-gray-50/60 border-transparent hover:border-[var(--color-border-light)] text-slate-gray hover:text-[var(--color-text-heading)]'
                       }`}
                     >
                       <h5 className="font-bold text-xs truncate font-sans">{c.title}</h5>
@@ -680,7 +680,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
 
             {/* SYLLABUS RAIL DETAIL inside selected course */}
             {selectedCourse && (
-              <div className="pt-4 border-t border-gray-200 text-left">
+              <div className="pt-4 border-t border-[var(--color-border-light)] text-left">
                 <span className="text-[9px] uppercase tracking-wider text-slate-gray font-mono block font-extrabold mb-3">CONCURRENT SYLLABUS</span>
                 <div className="space-y-3">
                   {selectedCourse.chapters.map((ch) => (
@@ -700,7 +700,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                               }}
                               className={`w-full text-left p-2.5 rounded-lg text-[11px] transition-all flex items-center justify-between font-sans ${
                                 isPlayingThis 
-                                  ? 'bg-orange-600/10 border border-gray-200 text-[var(--color-occult-purple)]' 
+                                  ? 'bg-orange-600/10 border border-[var(--color-border-light)] text-[var(--color-gold-primary)]' 
                                   : 'bg-gray-50 hover:bg-gray-50 text-ink-black'
                               }`}
                             >
@@ -725,7 +725,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
               <div className="space-y-6">
                 
                 {/* Visual Fake Video Player Canvas */}
-                <div className="bg-paper-whitelack/90 border border-gray-200 rounded-lg overflow-hidden shadow-none relative">
+                <div className="bg-paper-whitelack/90 border border-[var(--color-border-light)] rounded-lg overflow-hidden shadow-none relative">
                   <div className="aspect-video w-full flex flex-col items-center justify-center relative p-6">
                     
                     {/* Flow Particles */}
@@ -734,7 +734,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                     <div className="z-10 text-center space-y-4 max-w-md">
                       <Tv className="w-12 h-12 text-ink-black mx-auto animate-bounce" />
                       <div className="space-y-1">
-                        <span className="text-[9px] uppercase tracking-widest text-[#f97316] font-mono bg-purple-50 border border-gray-200 px-2.5 py-0.5 rounded-full">
+                        <span className="text-[9px] uppercase tracking-widest text-[#f97316] font-mono bg-purple-50 border border-[var(--color-border-light)] px-2.5 py-0.5 rounded-full">
                           {selectedCourse.category} Active Lecture
                         </span>
                         <h4 className="text-sm sm:text-base font-black text-ink-black font-sans leading-snug">{activeModule.title}</h4>
@@ -750,7 +750,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                             setIsPlaying(!isPlaying);
                             dispatchEvent(isPlaying ? 'VIDEO_PAUSED' : 'VIDEO_PLAYING', { moduleTitle: activeModule.title, timeSeconds: videoTime });
                           }}
-                          className="px-6 py-2 bg-gradient-to-r from-[var(--color-occult-purple)] to-[var(--color-occult-purple-light)] hover:from-orange-500 hover:to-amber-400 text-gray-900 font-sans font-bold text-xs uppercase tracking-widest rounded-lg transition shadow shadow-orange-950/30 cursor-pointer"
+                          className="px-6 py-2 bg-gradient-to-r from-[var(--color-gold-primary)] to-[var(--color-gold-hover)] hover:from-orange-500 hover:to-amber-400 text-[var(--color-text-heading)] font-sans font-bold text-xs uppercase tracking-widest rounded-lg transition shadow shadow-orange-950/30 cursor-pointer"
                         >
                           {isPlaying ? 'PAUSE RECIPROCATION' : 'RESUME CHANTING'}
                         </button>
@@ -772,7 +772,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                       </div>
                     </div>
 
-                    <div className="absolute bottom-2 inset-x-4 h-1.5 bg-gray-50 rounded-full overflow-hidden border border-gray-200">
+                    <div className="absolute bottom-2 inset-x-4 h-1.5 bg-gray-50 rounded-full overflow-hidden border border-[var(--color-border-light)]">
                       <div 
                         className="bg-orange-500 h-full rounded-full transition-all duration-300" 
                         style={{ width: `${(videoTime / activeModule.durationSeconds) * 100}%` }}
@@ -785,8 +785,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   
                   {/* Notes Builder */}
-                  <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
-                    <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-gray-200 pb-2">
+                  <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+                    <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-[var(--color-border-light)] pb-2">
                       ✏️ Study Reflections & Shastras Notes
                     </h4>
                     
@@ -796,12 +796,12 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                         onChange={(e) => setPlayerNoteText(e.target.value)}
                         placeholder="Log insight resonance or technical parameters of this time frame..."
                         rows={3}
-                        className="w-full bg-white border border-gray-200 p-2.5 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:ring-1 focus:ring-orange-600 focus:ring-offset-0 placeholder-gray-600 font-sans"
+                        className="w-full bg-white border border-[var(--color-border-light)] p-2.5 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:ring-1 focus:ring-orange-600 focus:ring-offset-0 placeholder-gray-600 font-sans"
                       ></textarea>
 
                       <button
                         type="submit"
-                        className="w-full py-2 bg-orange-600 hover:bg-orange-500 text-gray-900 rounded-lg text-xs font-sans font-bold tracking-widest uppercase transition cursor-pointer"
+                        className="w-full py-2 bg-orange-600 hover:bg-orange-500 text-[var(--color-text-heading)] rounded-lg text-xs font-sans font-bold tracking-widest uppercase transition cursor-pointer"
                       >
                         Commit Note in Registry
                       </button>
@@ -809,8 +809,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                   </div>
 
                   {/* Lecture Interactive Transcript and context */}
-                  <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
-                    <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-gray-200 pb-2">
+                  <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+                    <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-[var(--color-border-light)] pb-2">
                       📖 Sankalp Transcripts translation
                     </h4>
                     
@@ -830,7 +830,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
 
               </div>
             ) : (
-              <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 p-12 rounded-lg text-center">
+              <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] p-12 rounded-lg text-center">
                 <p className="text-xs text-slate-gray">Pick active module playlists to start viewing sessions.</p>
               </div>
             )}
@@ -840,12 +840,12 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
       )}
 
       {studentTab === 'ai-mentor' && (
-        <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 md:p-6 grid grid-cols-1 lg:grid-cols-3 gap-6 relative overflow-hidden">
+        <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 md:p-6 grid grid-cols-1 lg:grid-cols-3 gap-6 relative overflow-hidden">
           <ThreeCelestialCanvas color="#ea580c" particleCount={50} className="absolute inset-0 opacity-10 pointer-events-none" />
           
           {/* Left panel: Quick prompt ideas - 1/3 width */}
-          <div className="space-y-4 lg:border-r lg:border-gray-200 lg:pr-5">
-            <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-gray-200 pb-2 flex items-center space-x-2">
+          <div className="space-y-4 lg:border-r lg:border-[var(--color-border-light)] lg:pr-5">
+            <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-[var(--color-border-light)] pb-2 flex items-center space-x-2">
               <BrainCircuit className="w-4 h-4 text-slate-gray" />
               <span>Sankalp Custom Prompt Topics</span>
             </h4>
@@ -863,14 +863,14 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 <button
                   key={id}
                   onClick={() => setAiPrompt(item.query)}
-                  className="w-full text-left p-2.5 bg-white/80 hover:bg-gray-50 text-orange-600 hover:text-orange-700 text-[11px] font-sans rounded-lg border border-gray-200 transition-all cursor-pointer leading-snug"
+                  className="w-full text-left p-2.5 bg-white/80 hover:bg-gray-50 text-orange-600 hover:text-orange-700 text-[11px] font-sans rounded-lg border border-[var(--color-border-light)] transition-all cursor-pointer leading-snug"
                 >
                   {item.label}
                 </button>
               ))}
             </div>
 
-            <div className="bg-bone/15 p-4 rounded-lg border border-gray-200">
+            <div className="bg-bone/15 p-4 rounded-lg border border-[var(--color-border-light)]">
               <span className="text-[9px] font-black tracking-widest text-slate-gray uppercase font-mono block">Lineage grounding enabled</span>
               <p className="text-[10px] text-slate-gray leading-relaxed font-sans mt-1">
                 Sankalp AI Guru maps queries with your current user progress and written notes to answer personally!
@@ -879,10 +879,10 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
           </div>
 
           {/* Right Panel: Active Chat Thread - 2/3 width */}
-          <div className="lg:col-span-2 flex flex-col justify-between h-[550px] bg-white/80 border border-gray-200 rounded-lg overflow-hidden p-4 relative z-10">
+          <div className="lg:col-span-2 flex flex-col justify-between h-[550px] bg-white/80 border border-[var(--color-border-light)] rounded-lg overflow-hidden p-4 relative z-10">
             
             {/* Header */}
-            <div className="flex items-center justify-between border-b border-gray-200 pb-2.5">
+            <div className="flex items-center justify-between border-b border-[var(--color-border-light)] pb-2.5">
               <div className="flex items-center space-x-2">
                 <Sparkles className="w-4 h-4 text-ink-black animate-pulse" />
                 <div>
@@ -908,8 +908,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 >
                   <div className={`max-w-xl p-3.5 rounded-lg text-xs leading-relaxed font-sans ${
                     msg.sender === 'seeker' 
-                      ? 'bg-orange-600/15 border border-gray-200 text-ink-black' 
-                      : 'bg-gray-50 border border-gray-200 text-gray-800'
+                      ? 'bg-orange-600/15 border border-[var(--color-border-light)] text-ink-black' 
+                      : 'bg-gray-50 border border-[var(--color-border-light)] text-[var(--color-text-heading)]'
                   }`}>
                     <div className="flex items-center justify-between text-[9px] font-mono mb-1.5 border-b border-gray-900/50 pb-1">
                       <span className="font-bold uppercase tracking-wider">{msg.sender === 'seeker' ? 'YOU (Sadhak)' : '🕉️ SANKALP GURU'}</span>
@@ -926,7 +926,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
 
               {aiLoading && (
                 <div className="flex justify-start animate-pulse">
-                  <div className="bg-gray-50 border border-gray-200 p-3.5 rounded-lg text-xs text-slate-gray font-mono">
+                  <div className="bg-gray-50 border border-[var(--color-border-light)] p-3.5 rounded-lg text-xs text-slate-gray font-mono">
                     🌌 Invoking celestial neural parameters ... Wait a brief turn.
                   </div>
                 </div>
@@ -936,19 +936,19 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
             {/* Form inputs */}
             <form 
               onSubmit={(e) => { e.preventDefault(); handleQueryGuru(aiPrompt); }}
-              className="flex gap-2 pt-3 border-t border-gray-200"
+              className="flex gap-2 pt-3 border-t border-[var(--color-border-light)]"
             >
               <input
                 type="text"
                 value={aiPrompt}
                 onChange={(e) => setAiPrompt(e.target.value)}
                 placeholder="Ask coordinates rules, astrological elements, sandhi commentaries ..."
-                className="flex-1 bg-gray-50 border border-gray-200 p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:ring-1 focus:ring-orange-600 focus:ring-offset-0 placeholder-gray-650"
+                className="flex-1 bg-gray-50 border border-[var(--color-border-light)] p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:ring-1 focus:ring-orange-600 focus:ring-offset-0 placeholder-gray-650"
               />
               <button
                 type="submit"
                 disabled={aiLoading}
-                className="px-5 py-3 bg-gradient-to-r from-[var(--color-occult-purple)] to-[var(--color-occult-purple-light)] hover:from-orange-500 hover:to-amber-400 text-gray-900 rounded-lg text-xs font-sans font-bold tracking-wider uppercase transition cursor-pointer flex items-center space-x-1"
+                className="px-5 py-3 bg-gradient-to-r from-[var(--color-gold-primary)] to-[var(--color-gold-hover)] hover:from-orange-500 hover:to-amber-400 text-[var(--color-text-heading)] rounded-lg text-xs font-sans font-bold tracking-wider uppercase transition cursor-pointer flex items-center space-x-1"
               >
                 <Send className="w-3.5 h-3.5" />
               </button>
@@ -960,15 +960,15 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
       )}
 
       {studentTab === 'referrals' && (
-        <div className="bg-white border border-gray-200 rounded-lg p-6 relative overflow-hidden space-y-6 shadow-none">
+        <div className="bg-white border border-[var(--color-border-light)] rounded-lg p-6 relative overflow-hidden space-y-6 shadow-none">
           <ThreeCelestialCanvas color="#f59e0b" particleCount={60} className="absolute inset-0 opacity-15 pointer-events-none" />
           
-          <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6 border-b border-gray-200 pb-6">
+          <div className="relative z-10 flex flex-col md:flex-row items-center justify-between gap-6 border-b border-[var(--color-border-light)] pb-6">
             <div className="space-y-2 text-center md:text-left">
-              <span className="px-2.5 py-0.5 bg-[var(--color-occult-purple)]/10 border border-gray-200 rounded-full text-[9px] font-bold text-slate-gray uppercase tracking-widest font-mono">
+              <span className="px-2.5 py-0.5 bg-[var(--color-gold-primary)]/10 border border-[var(--color-border-light)] rounded-full text-[9px] font-bold text-slate-gray uppercase tracking-widest font-mono">
                 Lineage Propagation System
               </span>
-              <h3 className="text-xl sm:text-2xl font-black text-gray-900 font-sans tracking-normal">
+              <h3 className="text-xl sm:text-2xl font-black text-[var(--color-text-heading)] font-sans tracking-normal">
                 Vedic Invitation & Siddhi Credits
               </h3>
               <p className="text-xs sm:text-sm text-gray-450 leading-relaxed font-sans max-w-xl text-ink-black">
@@ -976,28 +976,28 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
               </p>
             </div>
 
-            <div className="bg-white/80 border border-gray-200 p-5 rounded-lg text-center w-full md:w-56 shrink-0 shadow-none font-mono">
+            <div className="bg-white/80 border border-[var(--color-border-light)] p-5 rounded-lg text-center w-full md:w-56 shrink-0 shadow-none font-mono">
               <span className="text-[9px] text-[#f97316] uppercase tracking-widest block font-bold">YOUR UNIQUE REF ID</span>
-              <p className="text-base font-extrabold text-gray-900 font-mono uppercase tracking-widest mt-1.5 select-all hover:text-slate-gray p-1.5 bg-gray-50 rounded-lg">GURUKUL-{currentUser.id.substring(5).toUpperCase()}</p>
+              <p className="text-base font-extrabold text-[var(--color-text-heading)] font-mono uppercase tracking-widest mt-1.5 select-all hover:text-slate-gray p-1.5 bg-gray-50 rounded-lg">GURUKUL-{currentUser.id.substring(5).toUpperCase()}</p>
               <span className="text-[9.5px] text-slate-gray block mt-1.5">Click to copy invitation code</span>
             </div>
           </div>
 
           <div className="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-6">
             
-            <div className="bg-white/50 p-4 rounded-lg border border-gray-200">
+            <div className="bg-white/50 p-4 rounded-lg border border-[var(--color-border-light)]">
               <span className="text-[10px] text-slate-gray font-mono tracking-widest uppercase">INVITED DEFEATS</span>
-              <p className="text-ink-blackxl font-black text-gray-900 mt-1 font-sans">4 Seekers</p>
+              <p className="text-ink-blackxl font-black text-[var(--color-text-heading)] mt-1 font-sans">4 Seekers</p>
               <p className="text-[11px] text-[#ca8a04] mt-1 font-sans">Successful registrations completed</p>
             </div>
 
-            <div className="bg-white/50 p-4 rounded-lg border border-gray-200">
+            <div className="bg-white/50 p-4 rounded-lg border border-[var(--color-border-light)]">
               <span className="text-[10px] text-slate-gray font-mono tracking-widest uppercase">CUMULATIVE EARNINGS</span>
-              <p className="text-ink-blackxl font-black text-gray-900 mt-1 font-mono">₹4,800</p>
+              <p className="text-ink-blackxl font-black text-[var(--color-text-heading)] mt-1 font-mono">₹4,800</p>
               <p className="text-[11px] text-ink-black mt-1 font-sans">Authorized cash payouts pending</p>
             </div>
 
-            <div className="bg-white/50 p-4 rounded-lg border border-gray-200">
+            <div className="bg-white/50 p-4 rounded-lg border border-[var(--color-border-light)]">
               <span className="text-[10px] text-slate-gray font-mono tracking-widest uppercase">SIDDHI ENERGY CREDITS</span>
               <p className="text-ink-blackxl font-black text-honey-gold mt-1 font-sans">300 Credits</p>
               <p className="text-[11px] text-[var(--color-occult-magenta)] mt-1 font-sans">Redeemable towards elite certifications</p>
@@ -1014,7 +1014,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 });
                 dispatchEvent('INVITATION_LINK_COPIED', { refCode: `GURUKUL-${currentUser.id.substring(5).toUpperCase()}` });
               }}
-              className="px-6 py-3 bg-gradient-to-r from-[var(--color-occult-purple)] to-[var(--color-occult-purple-light)] hover:from-orange-500 hover:to-amber-400 text-gray-900 font-sans font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-none shadow-orange-950/40 text-center cursor-pointer flex-1"
+              className="px-6 py-3 bg-gradient-to-r from-[var(--color-gold-primary)] to-[var(--color-gold-hover)] hover:from-orange-500 hover:to-amber-400 text-[var(--color-text-heading)] font-sans font-bold text-xs uppercase tracking-wider rounded-lg transition-all shadow-none shadow-orange-950/40 text-center cursor-pointer flex-1"
             >
               Copy Sacred invitation link
             </button>
@@ -1023,7 +1023,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 onAddNotification({ title: '🔮 Credits Redirection', text: 'Celestial credits redeemed toward next syllabus module successfully!' });
                 dispatchEvent('CREDITS_REDEEMED', { amt: 150 });
               }}
-              className="px-6 py-3 bg-gray-50 border border-gray-200 hover:border-gray-200 text-slate-gray font-sans font-bold text-xs uppercase tracking-wider rounded-lg transition-all text-center cursor-pointer hover:bg-bone/15 flex-1"
+              className="px-6 py-3 bg-gray-50 border border-[var(--color-border-light)] hover:border-[var(--color-border-light)] text-slate-gray font-sans font-bold text-xs uppercase tracking-wider rounded-lg transition-all text-center cursor-pointer hover:bg-bone/15 flex-1"
             >
               Redeem Credits towards Certifications
             </button>
@@ -1038,8 +1038,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             
             {/* Quiz Engine */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
-              <div className="flex items-center justify-between border-b border-gray-200 pb-3">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+              <div className="flex items-center justify-between border-b border-[var(--color-border-light)] pb-3">
                 <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold">
                   🕉️ Quiz Engine & Mock Exams
                 </h4>
@@ -1054,7 +1054,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
               {!quizActive ? (
                 <div className="text-center py-6 space-y-4">
                   <p className="text-xs text-slate-gray font-sans">Assess your knowledge in traditional Sanskrit Sandhi Rules and Matchmaking parameters.</p>
-                  <div className="bg-gray-50/40 border border-gray-200 rounded-lg p-3.5 text-[10px] text-[var(--color-occult-purple)] text-left font-sans leading-relaxed">
+                  <div className="bg-gray-50/40 border border-[var(--color-border-light)] rounded-lg p-3.5 text-[10px] text-[var(--color-gold-primary)] text-left font-sans leading-relaxed">
                     <strong>Rule Registry:</strong> Correct answers yield +1 point. Incorrect answers apply a negative marking penalty of -0.25 points.
                   </div>
                   <button 
@@ -1064,17 +1064,17 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                       setQuizSubmitted(false);
                       setQuizAnswers({});
                     }}
-                    className="px-6 py-2.5 bg-gradient-to-r from-[var(--color-occult-purple)] to-[var(--color-occult-purple-light)] text-gray-900 rounded-lg text-xs font-sans font-bold uppercase tracking-wider cursor-pointer hover:from-orange-500 hover:to-amber-400"
+                    className="px-6 py-2.5 bg-gradient-to-r from-[var(--color-gold-primary)] to-[var(--color-gold-hover)] text-[var(--color-text-heading)] rounded-lg text-xs font-sans font-bold uppercase tracking-wider cursor-pointer hover:from-orange-500 hover:to-amber-400"
                   >
                     Start Vedic Assessment
                   </button>
                 </div>
               ) : quizSubmitted ? (
                 <div className="space-y-4">
-                  <div className="bg-gray-50 border border-gray-200 p-4 rounded-lg text-center">
+                  <div className="bg-gray-50 border border-[var(--color-border-light)] p-4 rounded-lg text-center">
                     <h5 className="text-sm font-bold text-ink-black font-sans">Assessment Finished!</h5>
                     <p className="text-[10px] text-slate-gray font-mono mt-1">Registry ledger updated successfully</p>
-                    <div className="text-xl font-bold font-sans text-gray-900 mt-3">
+                    <div className="text-xl font-bold font-sans text-[var(--color-text-heading)] mt-3">
                       Score: {
                         Object.entries(quizAnswers).reduce((score, [qId, ans]) => {
                           const correctAnswers: {[key: number]: number} = { 0: 2, 1: 0, 2: 1 };
@@ -1091,7 +1091,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                       { q: "Which house governs Karma and Career in standard Kundli?", choices: ["10th House", "9th House", "1st House", "5th House"], correct: 0, desc: "The Karma Sthana is the 10th house from the Lagna." },
                       { q: "Rigveda is categorized into how many Mandalas?", choices: ["8 Mandalas", "10 Mandalas", "12 Mandalas", "108 Mandalas"], correct: 1, desc: "Rigveda has exactly 10 books or Mandalas containing Vedic hymns." }
                     ].map((item, idx) => (
-                      <div key={idx} className="bg-white p-3 rounded-lg border border-gray-200">
+                      <div key={idx} className="bg-white p-3 rounded-lg border border-[var(--color-border-light)]">
                         <p className="font-sans font-semibold text-ink-black">{idx+1}. {item.q}</p>
                         <p className="text-[10px] text-[#22c55e] mt-1 font-mono">Answer: {item.choices[item.correct]}</p>
                         <p className="text-[10px] text-gray-450 mt-1 font-sans">{item.desc}</p>
@@ -1101,7 +1101,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
 
                   <button 
                     onClick={() => setQuizActive(false)}
-                    className="w-full py-2 bg-gray-50 border border-gray-200 text-slate-gray rounded-lg text-xs font-sans uppercase tracking-wider cursor-pointer hover:bg-bone/15"
+                    className="w-full py-2 bg-gray-50 border border-[var(--color-border-light)] text-slate-gray rounded-lg text-xs font-sans uppercase tracking-wider cursor-pointer hover:bg-bone/15"
                   >
                     Reset & Go Back
                   </button>
@@ -1131,8 +1131,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                                 }}
                                 className={`w-full text-left p-3 rounded-lg text-xs transition-all flex items-center justify-between font-sans ${
                                   isSelected 
-                                    ? 'bg-orange-600/10 border border-gray-200 text-[var(--color-occult-purple)] font-bold' 
-                                    : 'bg-white hover:bg-gray-50 border border-gray-200 text-ink-black'
+                                    ? 'bg-orange-600/10 border border-[var(--color-border-light)] text-[var(--color-gold-primary)] font-bold' 
+                                    : 'bg-white hover:bg-gray-50 border border-[var(--color-border-light)] text-ink-black'
                                 }`}
                               >
                                 <span>{choice}</span>
@@ -1145,7 +1145,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                     );
                   })()}
 
-                  <div className="flex justify-between items-center pt-3 border-t border-gray-200">
+                  <div className="flex justify-between items-center pt-3 border-t border-[var(--color-border-light)]">
                     <button
                       onClick={() => {
                         const nextQ = quizCurrentQuestion + 1;
@@ -1157,7 +1157,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                           onAddNotification({ title: '📝 Test Registry Sync', text: 'Vedic Quiz marks recorded on the analytics ledger!' });
                         }
                       }}
-                      className="px-5 py-2 bg-orange-600 text-gray-900 text-xs font-sans font-bold tracking-widest uppercase rounded-lg cursor-pointer hover:bg-orange-500 ml-auto"
+                      className="px-5 py-2 bg-orange-600 text-[var(--color-text-heading)] text-xs font-sans font-bold tracking-widest uppercase rounded-lg cursor-pointer hover:bg-orange-500 ml-auto"
                     >
                       {quizCurrentQuestion === 2 ? 'Submit Assessment' : 'Save & Next'}
                     </button>
@@ -1167,12 +1167,12 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
             </div>
 
             {/* Assignments Portal */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
-              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-gray-200 pb-3">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-[var(--color-border-light)] pb-3">
                 📝 Assignments & Teacher Evaluations
               </h4>
               
-              <div className="bg-gray-50 border border-gray-200 p-3.5 rounded-lg space-y-2 text-xs font-sans">
+              <div className="bg-gray-50 border border-[var(--color-border-light)] p-3.5 rounded-lg space-y-2 text-xs font-sans">
                 <div className="flex justify-between font-semibold">
                   <span className="text-ink-black">Assignment #3: Ashtakoot Matching Coding Logic</span>
                   <span className="text-honey-gold font-mono text-[10px]">Deadline: 4 Hours Left</span>
@@ -1180,14 +1180,14 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 <p className="text-[10px] text-slate-gray leading-relaxed">
                   Upload a text file implementing the 36-guna matching algorithm coordinates parameters.
                 </p>
-                <div className="text-[10px] text-[#ca8a04] bg-bone/15 p-2 rounded border border-gray-200 mt-1">
+                <div className="text-[10px] text-[#ca8a04] bg-bone/15 p-2 rounded border border-[var(--color-border-light)] mt-1">
                   <strong>Rubrics:</strong> Astrological logic coordinates: 50%. Accuracy: 30%. Clean coding layout: 20%.
                 </div>
               </div>
 
               {!assignmentSubmitted ? (
                 <div className="space-y-3">
-                  <div className="flex items-center justify-center border-2 border-dashed border-gray-200 rounded-lg p-6 bg-white/50">
+                  <div className="flex items-center justify-center border-2 border-dashed border-[var(--color-border-light)] rounded-lg p-6 bg-white/50">
                     <div className="text-center space-y-2">
                       <FileText className="w-8 h-8 text-slate-gray mx-auto" />
                       <input 
@@ -1195,7 +1195,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                         placeholder="e.g. ashtakoot_grader.js"
                         value={assignmentFile}
                         onChange={(e) => setAssignmentFile(e.target.value)}
-                        className="bg-gray-50 border border-gray-200 p-2 rounded-lg text-xs text-ink-black text-center w-56 focus:outline-none"
+                        className="bg-gray-50 border border-[var(--color-border-light)] p-2 rounded-lg text-xs text-ink-black text-center w-56 focus:outline-none"
                       />
                       <p className="text-[9px] text-slate-gray font-mono block">Input file name to simulate secure upload</p>
                     </div>
@@ -1208,13 +1208,13 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                       dispatchEvent('ASSIGNMENT_SUBMITTED', { fileName: assignmentFile });
                       onAddNotification({ title: '📝 Assignment Uploaded', text: `Your code ${assignmentFile} has been successfully locked for teacher evaluation.` });
                     }}
-                    className="w-full py-2 bg-gradient-to-r from-[var(--color-occult-purple)] to-[var(--color-occult-purple-light)] text-gray-900 rounded-lg text-xs font-sans font-bold tracking-widest uppercase cursor-pointer"
+                    className="w-full py-2 bg-gradient-to-r from-[var(--color-gold-primary)] to-[var(--color-gold-hover)] text-[var(--color-text-heading)] rounded-lg text-xs font-sans font-bold tracking-widest uppercase cursor-pointer"
                   >
                     Submit Assignment Draft
                   </button>
                 </div>
               ) : (
-                <div className="bg-gray-50 border border-gray-200 p-5 rounded-lg text-center space-y-3">
+                <div className="bg-gray-50 border border-[var(--color-border-light)] p-5 rounded-lg text-center space-y-3">
                   <CheckCircle className="w-8 h-8 text-ink-black mx-auto" />
                   <h5 className="text-xs font-bold text-ink-black font-sans">Assignment Locked & Verified!</h5>
                   <p className="text-[10px] text-slate-gray font-mono">File: {assignmentFile}</p>
@@ -1225,7 +1225,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                       setAssignmentSubmitted(false);
                       setAssignmentFile('');
                     }}
-                    className="px-4 py-1.5 bg-gray-50 hover:bg-bone/15 text-slate-gray text-[10px] font-sans uppercase tracking-widest rounded-lg border border-gray-200 cursor-pointer"
+                    className="px-4 py-1.5 bg-gray-50 hover:bg-bone/15 text-slate-gray text-[10px] font-sans uppercase tracking-widest rounded-lg border border-[var(--color-border-light)] cursor-pointer"
                   >
                     Replace Submission
                   </button>
@@ -1235,8 +1235,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
           </div>
 
           {/* Coding Labs Sandbox */}
-          <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
-            <div className="flex items-center justify-between border-b border-gray-200 pb-3">
+          <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+            <div className="flex items-center justify-between border-b border-[var(--color-border-light)] pb-3">
               <div className="flex items-center space-x-2">
                 <Terminal className="w-4 h-4 text-slate-gray" />
                 <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold">
@@ -1252,7 +1252,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 <textarea
                   value={codeSnippet}
                   onChange={(e) => setCodeSnippet(e.target.value)}
-                  className="w-full h-44 bg-white border border-gray-200 p-3 rounded-lg text-xs font-mono text-amber-100 focus:outline-none focus:ring-1 focus:ring-orange-600 focus:ring-offset-0 leading-normal"
+                  className="w-full h-44 bg-white border border-[var(--color-border-light)] p-3 rounded-lg text-xs font-mono text-amber-100 focus:outline-none focus:ring-1 focus:ring-orange-600 focus:ring-offset-0 leading-normal"
                 ></textarea>
                 <button
                   onClick={() => {
@@ -1269,7 +1269,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                       setCodeOutput(`COMPILATION ERROR: ${err.message}`);
                     }
                   }}
-                  className="w-full py-2 bg-gradient-to-r from-[var(--color-occult-purple)] to-[var(--color-occult-purple-light)] text-gray-900 rounded-lg text-xs font-sans font-bold tracking-widest uppercase cursor-pointer"
+                  className="w-full py-2 bg-gradient-to-r from-[var(--color-gold-primary)] to-[var(--color-gold-hover)] text-[var(--color-text-heading)] rounded-lg text-xs font-sans font-bold tracking-widest uppercase cursor-pointer"
                 >
                   Run Sandbox Script Compiler
                 </button>
@@ -1277,7 +1277,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
 
               <div className="flex flex-col justify-between space-y-2">
                 <span className="text-[9px] text-slate-gray font-mono block">Output Logs Console:</span>
-                <div className="flex-1 bg-paper-whitelack p-3.5 rounded-lg border border-gray-200 font-mono text-[10px] text-ink-black overflow-y-auto h-44 leading-relaxed whitespace-pre">
+                <div className="flex-1 bg-paper-whitelack p-3.5 rounded-lg border border-[var(--color-border-light)] font-mono text-[10px] text-ink-black overflow-y-auto h-44 leading-relaxed whitespace-pre">
                   {codeOutput || "awaiting execution logs ..."}
                 </div>
               </div>
@@ -1288,14 +1288,14 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
 
       {/* LIVE CLASSES TAB */}
       {studentTab === 'live-classes' && (
-        <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 md:p-6 space-y-6">
-          <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 border-b border-gray-200 pb-4">
+        <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 md:p-6 space-y-6">
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 border-b border-[var(--color-border-light)] pb-4">
             <div>
-              <span className="px-2.5 py-0.5 bg-red-500/10 border border-gray-200 rounded-full text-[9px] font-bold text-burgundy uppercase tracking-widest font-mono flex items-center w-fit space-x-1 animate-pulse">
+              <span className="px-2.5 py-0.5 bg-red-500/10 border border-[var(--color-border-light)] rounded-full text-[9px] font-bold text-burgundy uppercase tracking-widest font-mono flex items-center w-fit space-x-1 animate-pulse">
                 <Radio className="w-3 h-3" />
                 <span>Live Broadcast</span>
               </span>
-              <h3 className="text-lg font-bold font-sans text-gray-900 mt-1">Upanishad Bhashya & Vedas Mantras Chanting</h3>
+              <h3 className="text-lg font-bold font-sans text-[var(--color-text-heading)] mt-1">Upanishad Bhashya & Vedas Mantras Chanting</h3>
               <p className="text-xs text-slate-gray font-sans">Lineage broadcast channels monitored by Guru Devs</p>
             </div>
             
@@ -1310,8 +1310,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
               }}
               className={`px-5 py-2.5 rounded-lg text-xs font-sans font-bold uppercase tracking-wider transition cursor-pointer ${
                 joinedLiveClass 
-                  ? 'bg-red-700/20 text-red-300 border border-gray-200 hover:bg-red-700 hover:text-gray-900'
-                  : 'bg-gradient-to-r from-[var(--color-occult-purple)] to-[var(--color-occult-purple-light)] text-gray-900 hover:from-orange-500 hover:to-amber-400 shadow-none'
+                  ? 'bg-red-700/20 text-red-300 border border-[var(--color-border-light)] hover:bg-red-700 hover:text-[var(--color-text-heading)]'
+                  : 'bg-gradient-to-r from-[var(--color-gold-primary)] to-[var(--color-gold-hover)] text-[var(--color-text-heading)] hover:from-orange-500 hover:to-amber-400 shadow-none'
               }`}
             >
               {joinedLiveClass ? 'Disconnect Satsang Stream' : 'Join Live Satsang'}
@@ -1322,7 +1322,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
               {/* Virtual Broadcast Video feeds */}
               <div className="lg:col-span-2 space-y-4">
-                <div className="bg-paper-whitelack aspect-video rounded-lg border border-gray-200 overflow-hidden relative flex flex-col items-center justify-center p-6">
+                <div className="bg-paper-whitelack aspect-video rounded-lg border border-[var(--color-border-light)] overflow-hidden relative flex flex-col items-center justify-center p-6">
                   <ThreeCelestialCanvas color="#f59e0b" particleCount={40} className="absolute inset-0 opacity-15 pointer-events-none" />
                   
                   {satsangReaction && (
@@ -1338,26 +1338,26 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                   </div>
 
                   {/* Watermark overlay */}
-                  <div className="absolute top-4 right-4 text-[9px] text-gray-900/10 font-mono tracking-widest uppercase select-none pointer-events-none font-bold">
+                  <div className="absolute top-4 right-4 text-[9px] text-[var(--color-text-heading)]/10 font-mono tracking-widest uppercase select-none pointer-events-none font-bold">
                     {currentUser.name} - SECURED CHANNEL
                   </div>
 
                   {/* Left bottom: hand status */}
                   {handRaised && (
-                    <div className="absolute bottom-4 left-4 bg-orange-950 border border-gray-300 px-3 py-1 rounded-lg text-[9px] text-[var(--color-occult-purple)] font-sans animate-pulse">
+                    <div className="absolute bottom-4 left-4 bg-orange-950 border border-[var(--color-border-light)] px-3 py-1 rounded-lg text-[9px] text-[var(--color-gold-primary)] font-sans animate-pulse">
                       ✋ Hand raised to ask query
                     </div>
                   )}
 
                   {/* Controls bar */}
-                  <div className="absolute bottom-4 right-4 flex items-center space-x-2 bg-paper-whitelack/80 p-1.5 rounded-lg border border-gray-200">
+                  <div className="absolute bottom-4 right-4 flex items-center space-x-2 bg-paper-whitelack/80 p-1.5 rounded-lg border border-[var(--color-border-light)]">
                     <button 
                       onClick={() => {
                         setHandRaised(!handRaised);
                         dispatchEvent('RAISE_HAND_TOGGLE', { state: !handRaised });
                       }}
                       className={`p-1.5 rounded text-[10px] font-sans cursor-pointer ${
-                        handRaised ? 'bg-orange-600 text-gray-900' : 'text-slate-gray hover:text-gray-900'
+                        handRaised ? 'bg-orange-600 text-[var(--color-text-heading)]' : 'text-slate-gray hover:text-[var(--color-text-heading)]'
                       }`}
                     >
                       ✋ Ask Doubt
@@ -1366,7 +1366,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 </div>
 
                 {/* Handouts and Reactions */}
-                <div className="flex flex-wrap items-center justify-between gap-4 bg-gray-50/60 p-4 rounded-lg border border-gray-200">
+                <div className="flex flex-wrap items-center justify-between gap-4 bg-gray-50/60 p-4 rounded-lg border border-[var(--color-border-light)]">
                   <div className="flex items-center space-x-2">
                     <span className="text-[10px] font-mono text-slate-gray mr-2">SEND REACTIONS:</span>
                     {['🕉️', '🙏', '🔥', '👏', '✨'].map((emoji) => (
@@ -1386,13 +1386,13 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
 
                   <div className="flex items-center space-x-2">
                     <Download className="w-4 h-4 text-slate-gray" />
-                    <span className="text-[11px] font-sans text-[var(--color-occult-purple)]">Rigveda_Mandala1_Chanting.pdf (Handout)</span>
+                    <span className="text-[11px] font-sans text-[var(--color-gold-primary)]">Rigveda_Mandala1_Chanting.pdf (Handout)</span>
                     <button 
                       onClick={() => {
                         dispatchEvent('HANDOUT_DOWNLOADED', { file: 'Rigveda_Mandala1_Chanting.pdf' });
                         onAddNotification({ title: '📄 Handout Saved', text: 'Rigveda study PDF saved to local storage!' });
                       }}
-                      className="px-2 py-1 bg-gray-50 border border-gray-200 text-ink-black text-[10px] font-sans rounded cursor-pointer hover:text-gray-900"
+                      className="px-2 py-1 bg-gray-50 border border-[var(--color-border-light)] text-ink-black text-[10px] font-sans rounded cursor-pointer hover:text-[var(--color-text-heading)]"
                     >
                       Download
                     </button>
@@ -1401,15 +1401,15 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
               </div>
 
               {/* Chat thread column */}
-              <div className="bg-white/80 border border-gray-200 rounded-lg p-4 flex flex-col justify-between h-[450px]">
-                <div className="border-b border-gray-200 pb-2 flex items-center justify-between">
+              <div className="bg-white/80 border border-[var(--color-border-light)] rounded-lg p-4 flex flex-col justify-between h-[450px]">
+                <div className="border-b border-[var(--color-border-light)] pb-2 flex items-center justify-between">
                   <span className="text-[10px] font-mono text-slate-gray font-extrabold uppercase">SATSANG SANGHA CHAT</span>
                   <span className="text-[8px] text-ink-black font-mono">18 seeker active</span>
                 </div>
 
                 <div className="flex-1 overflow-y-auto space-y-2.5 my-3 pr-1 custom-scrollbar text-[11px]">
                   {liveChatMessages.map((msg, idx) => (
-                    <div key={idx} className="bg-gray-50/60 p-2 rounded border border-gray-200/50">
+                    <div key={idx} className="bg-gray-50/60 p-2 rounded border border-[var(--color-border-light)]/50">
                       <span className="text-slate-gray font-sans font-bold block">{msg.sender}</span>
                       <p className="text-ink-black mt-0.5 leading-relaxed font-sans">{msg.text}</p>
                     </div>
@@ -1424,23 +1424,23 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                     dispatchEvent('LIVE_CHAT_DISPATCH', { msg: newLiveMessage });
                     setNewLiveMessage('');
                   }}
-                  className="flex gap-1.5 pt-2.5 border-t border-gray-200"
+                  className="flex gap-1.5 pt-2.5 border-t border-[var(--color-border-light)]"
                 >
                   <input
                     type="text"
                     value={newLiveMessage}
                     onChange={(e) => setNewLiveMessage(e.target.value)}
                     placeholder="Type message to the Sangha..."
-                    className="flex-1 bg-gray-50 border border-gray-200 px-3 py-2 rounded-lg text-xs text-ink-black focus:outline-none placeholder-gray-650"
+                    className="flex-1 bg-gray-50 border border-[var(--color-border-light)] px-3 py-2 rounded-lg text-xs text-ink-black focus:outline-none placeholder-gray-650"
                   />
-                  <button type="submit" className="px-3 bg-orange-600 hover:bg-orange-500 text-gray-900 rounded-lg text-xs font-sans font-bold uppercase cursor-pointer border-0">
+                  <button type="submit" className="px-3 bg-orange-600 hover:bg-orange-500 text-[var(--color-text-heading)] rounded-lg text-xs font-sans font-bold uppercase cursor-pointer border-0">
                     Send
                   </button>
                 </form>
               </div>
             </div>
           ) : (
-            <div className="bg-gray-50/60 border border-gray-200 p-12 rounded-lg text-center space-y-3">
+            <div className="bg-gray-50/60 border border-[var(--color-border-light)] p-12 rounded-lg text-center space-y-3">
               <Radio className="w-10 h-10 text-gray-650 mx-auto" />
               <h4 className="text-sm font-bold text-ink-black font-sans">Satsang stream offline/unconnected</h4>
               <p className="text-xs text-slate-gray font-sans">Click 'Join Live Satsang' above to initialize connection with live broadcasting networks.</p>
@@ -1454,8 +1454,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
         <div className="space-y-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
             {/* Create Ticket Panel */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
-              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-gray-200 pb-3">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-[var(--color-border-light)] pb-3">
                 🎫 Launch Support & Complaints Registry
               </h4>
 
@@ -1467,7 +1467,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                     placeholder="e.g. Astro-chart generator computation error"
                     value={newTicketSubject}
                     onChange={(e) => setNewTicketSubject(e.target.value)}
-                    className="w-full bg-white border border-gray-200 p-2.5 rounded-lg text-xs text-ink-black focus:outline-none"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-2.5 rounded-lg text-xs text-ink-black focus:outline-none"
                   />
                 </div>
 
@@ -1476,7 +1476,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                   <textarea
                     rows={4}
                     placeholder="Explain parameters coordinates or transaction IDs if applicable..."
-                    className="w-full bg-white border border-gray-200 p-2.5 rounded-lg text-xs text-ink-black focus:outline-none font-sans"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-2.5 rounded-lg text-xs text-ink-black focus:outline-none font-sans"
                   ></textarea>
                 </div>
 
@@ -1497,7 +1497,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                       text: `Ticket ${newTck.id} created. Gurukul Admins will resolve it soon.`
                     });
                   }}
-                  className="w-full py-2 bg-gradient-to-r from-[var(--color-occult-purple)] to-[var(--color-occult-purple-light)] text-gray-900 rounded-lg text-xs font-sans font-bold tracking-widest uppercase cursor-pointer border-0"
+                  className="w-full py-2 bg-gradient-to-r from-[var(--color-gold-primary)] to-[var(--color-gold-hover)] text-[var(--color-text-heading)] rounded-lg text-xs font-sans font-bold tracking-widest uppercase cursor-pointer border-0"
                 >
                   Register Help Ticket
                 </button>
@@ -1505,16 +1505,16 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
             </div>
 
             {/* Existing Tickets Logs */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
-              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-gray-200 pb-3">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-[var(--color-border-light)] pb-3">
                 📂 Active Tickets & Logs
               </h4>
 
               <div className="space-y-2 max-h-80 overflow-y-auto pr-1">
                 {supportTickets.map((tck) => (
-                  <div key={tck.id} className="bg-white border border-gray-200 p-3.5 rounded-lg flex items-center justify-between gap-4">
+                  <div key={tck.id} className="bg-white border border-[var(--color-border-light)] p-3.5 rounded-lg flex items-center justify-between gap-4">
                     <div>
-                      <span className="text-[9px] text-[var(--color-occult-purple-light)] font-mono block">{tck.id} | Registered on {tck.date}</span>
+                      <span className="text-[9px] text-[var(--color-gold-hover)] font-mono block">{tck.id} | Registered on {tck.date}</span>
                       <h5 className="font-sans text-xs font-bold text-ink-black mt-1 line-clamp-1">{tck.subject}</h5>
                     </div>
                     <span className="bg-amber-950/60 border border-amber-900/30 text-[var(--color-occult-magenta)] text-[8px] font-mono tracking-widest font-black uppercase px-2 py-0.5 rounded">
@@ -1527,8 +1527,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
           </div>
 
           {/* FAQs and Knowledge base */}
-          <div className="bg-gray-50 border border-gray-200 rounded-lg p-5 space-y-3">
-            <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-gray-200 pb-2">
+          <div className="bg-gray-50 border border-[var(--color-border-light)] rounded-lg p-5 space-y-3">
+            <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-[var(--color-border-light)] pb-2">
               📖 Knowledge Base FAQ & Shastras Desk
             </h4>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
@@ -1537,8 +1537,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 { q: "Where can I view invoices?", a: "Go to 'Settings & Security' tab. Under 'Payment Logs & Invoices' section, click to download receipts." },
                 { q: "Is the WebRTC Satsang encrypted?", a: "Yes. All live satsangs use encrypted secure lineage channels to protect direct gurudev communications." }
               ].map((faq, idx) => (
-                <div key={idx} className="bg-white/65 p-3 rounded-lg border border-gray-200">
-                  <span className="font-sans font-bold text-[var(--color-occult-purple)] block">{faq.q}</span>
+                <div key={idx} className="bg-white/65 p-3 rounded-lg border border-[var(--color-border-light)]">
+                  <span className="font-sans font-bold text-[var(--color-gold-primary)] block">{faq.q}</span>
                   <p className="text-[11px] text-slate-gray leading-relaxed font-sans mt-1">{faq.a}</p>
                 </div>
               ))}
@@ -1553,19 +1553,19 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             
             {/* Profile update */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4 lg:col-span-2">
-              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-gray-200 pb-3">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4 lg:col-span-2">
+              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-[var(--color-border-light)] pb-3">
                 👤 Seeker Registry Credentials Profile
               </h4>
               
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-sans">
                 <div className="space-y-1">
                   <label className="text-[10px] text-slate-gray font-mono block">SEEKER NAME:</label>
-                  <input type="text" defaultValue={currentUser.name} className="w-full bg-white border border-gray-200 p-2.5 rounded-lg text-ink-black focus:outline-none" />
+                  <input type="text" defaultValue={currentUser.name} className="w-full bg-white border border-[var(--color-border-light)] p-2.5 rounded-lg text-ink-black focus:outline-none" />
                 </div>
                 <div className="space-y-1">
                   <label className="text-[10px] text-slate-gray font-mono block">SECURED EMAIL REGISTRY:</label>
-                  <input type="text" defaultValue={currentUser.email} disabled className="w-full bg-gray-50 border border-gray-200 p-2.5 rounded-lg text-slate-gray cursor-not-allowed focus:outline-none font-mono" />
+                  <input type="text" defaultValue={currentUser.email} disabled className="w-full bg-gray-50 border border-[var(--color-border-light)] p-2.5 rounded-lg text-slate-gray cursor-not-allowed focus:outline-none font-mono" />
                 </div>
               </div>
 
@@ -1574,20 +1574,20 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                   onAddNotification({ title: '👤 Profile registry sync', text: 'Your seeker profile changes were recorded in database ledger!' });
                   dispatchEvent('PROFILE_UPDATED', { name: currentUser.name });
                 }}
-                className="px-5 py-2.5 bg-gradient-to-r from-[var(--color-occult-purple)] to-[var(--color-occult-purple-light)] text-gray-900 rounded-lg text-xs font-sans font-bold tracking-widest uppercase cursor-pointer hover:from-orange-500 border-0"
+                className="px-5 py-2.5 bg-gradient-to-r from-[var(--color-gold-primary)] to-[var(--color-gold-hover)] text-[var(--color-text-heading)] rounded-lg text-xs font-sans font-bold tracking-widest uppercase cursor-pointer hover:from-orange-500 border-0"
               >
                 Sync Registry Data
               </button>
             </div>
 
             {/* Subscriptions & Invoices */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
-              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-gray-200 pb-3">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold border-b border-[var(--color-border-light)] pb-3">
                 💳 Payment Logs & Subscriptions
               </h4>
 
               <div className="space-y-2 text-xs">
-                <div className="bg-white border border-gray-200 p-3 rounded-lg flex items-center justify-between">
+                <div className="bg-white border border-[var(--color-border-light)] p-3 rounded-lg flex items-center justify-between">
                   <div>
                     <span className="font-sans font-bold text-ink-black block">Vedic Astrology Full Track</span>
                     <span className="text-[9px] text-[#f97316] font-mono">₹1,999 (Tuition Paid)</span>
@@ -1597,13 +1597,13 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                       dispatchEvent('INVOICE_DOWNLOADED', { billingId: 'INV-401' });
                       onAddNotification({ title: '📄 Invoice Downloaded', text: 'Invoice INV-401.pdf has been saved.' });
                     }}
-                    className="p-1.5 bg-gray-50 border border-gray-200 hover:border-gray-200 text-slate-gray rounded cursor-pointer"
+                    className="p-1.5 bg-gray-50 border border-[var(--color-border-light)] hover:border-[var(--color-border-light)] text-slate-gray rounded cursor-pointer"
                   >
                     <Download className="w-3.5 h-3.5" />
                   </button>
                 </div>
 
-                <div className="bg-white border border-gray-200 p-3 rounded-lg flex items-center justify-between">
+                <div className="bg-white border border-[var(--color-border-light)] p-3 rounded-lg flex items-center justify-between">
                   <div>
                     <span className="font-sans font-bold text-ink-black block">Sanskrit Chanting Sandhi Lessons</span>
                     <span className="text-[9px] text-slate-gray font-mono">Gratis (Lineage complimentary)</span>
@@ -1615,8 +1615,8 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
           </div>
 
           {/* Devices & Sessions Registry */}
-          <div className="bg-gray-50 border border-gray-200 rounded-lg p-5 space-y-4">
-            <div className="flex items-center space-x-2 border-b border-gray-200 pb-3">
+          <div className="bg-gray-50 border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+            <div className="flex items-center space-x-2 border-b border-[var(--color-border-light)] pb-3">
               <ShieldCheck className="w-4 h-4 text-ink-black" />
               <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-extrabold">
                 🛡️ Device Sessions Map & Audits Registry (Anti-Credential Sharing)
@@ -1633,7 +1633,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 { dev: "Mobile Android Client App", ip: "103.220.44.18", loc: "New Delhi, IN", active: false },
                 { dev: "Tablet Chrome browser", ip: "103.220.45.105", loc: "Varanasi, IN", active: false }
               ].map((item, idx) => (
-                <div key={idx} className="bg-white p-3.5 rounded-lg border border-gray-200 flex flex-col justify-between">
+                <div key={idx} className="bg-white p-3.5 rounded-lg border border-[var(--color-border-light)] flex flex-col justify-between">
                   <div>
                     <span className="text-ink-black font-bold block">{item.dev}</span>
                     <span className="text-[10px] text-slate-gray block mt-1">IP: {item.ip}</span>

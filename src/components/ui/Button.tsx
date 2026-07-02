@@ -28,13 +28,13 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     },
     ref
   ) => {
-    const baseStyles = 'inline-flex items-center justify-center rounded-lg font-semibold transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2';
+    const baseStyles = 'inline-flex items-center justify-center rounded-full font-semibold transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2';
     
     const variants = {
-      primary: 'bg-[var(--color-occult-purple)] text-white hover:bg-[var(--color-occult-purple-light)] shadow-sm focus:ring-[var(--color-occult-purple)]',
-      secondary: 'bg-[var(--color-occult-purple-very-light)] text-[var(--color-occult-purple-light)] hover:bg-[#e9d5ff] focus:ring-[var(--color-occult-purple-light)]',
-      outline: 'border border-gray-300 bg-white text-gray-700 hover:bg-gray-50 focus:ring-gray-300',
-      ghost: 'bg-transparent text-gray-600 hover:bg-gray-100 hover:text-gray-900 focus:ring-gray-200',
+      primary: 'bg-[var(--color-gold-primary)] text-white hover:bg-[var(--color-gold-hover)] shadow-sm focus:ring-[var(--color-gold-primary)]',
+      secondary: 'bg-[var(--color-dark-brown)] text-white hover:bg-black focus:ring-[var(--color-dark-brown)]',
+      outline: 'border border-[var(--color-dark-brown)] bg-transparent text-[var(--color-text-heading)] hover:bg-black/5 focus:ring-[var(--color-dark-brown)]',
+      ghost: 'bg-transparent text-[var(--color-text-body)] hover:bg-black/5 hover:text-[var(--color-text-heading)] focus:ring-gray-200',
     };
 
     const sizes = {

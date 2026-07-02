@@ -293,7 +293,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
     };
 
     return (
-      <svg viewBox="0 0 320 320" className="w-full max-w-[320px] aspect-square border border-gray-300 bg-white rounded-lg text-[var(--color-occult-purple)]ditorial-gold font-sans mx-auto p-2">
+      <svg viewBox="0 0 320 320" className="w-full max-w-[320px] aspect-square border border-[var(--color-border-light)] bg-white rounded-lg text-[var(--color-gold-primary)]ditorial-gold font-sans mx-auto p-2">
         <rect x="10" y="10" width="300" height="300" fill="none" stroke="#eed37f" strokeWidth="2" strokeOpacity="0.45" />
         <line x1="10" y1="10" x2="310" y2="310" stroke="#eed37f" strokeWidth="1.5" strokeOpacity="0.4" />
         <line x1="10" y1="310" x2="310" y2="10" stroke="#eed37f" strokeWidth="1.5" strokeOpacity="0.4" />
@@ -355,7 +355,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
     }
 
     return (
-      <div className="grid grid-cols-4 w-full max-w-[320px] aspect-square border border-gray-300 bg-gray-50 rounded-lg text-[10px] text-[var(--color-occult-purple)]ditorial-gold font-sans">
+      <div className="grid grid-cols-4 w-full max-w-[320px] aspect-square border border-[var(--color-border-light)] bg-gray-50 rounded-lg text-[10px] text-[var(--color-gold-primary)]ditorial-gold font-sans">
         {squares.map(sq => {
           const signPlanets = mappedPlacements[sq.rashiNum] || [];
           const rashiString = [
@@ -367,19 +367,19 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
           const isLagna = rashiString === lagnaRashiName;
 
           return (
-            <div key={sq.rashiNum} className={`${sq.grid} border border-gray-200 p-2 flex flex-col justify-between bg-white hover:bg-white transition-all relative`}>
+            <div key={sq.rashiNum} className={`${sq.grid} border border-[var(--color-border-light)] p-2 flex flex-col justify-between bg-white hover:bg-white transition-all relative`}>
               <div className="flex items-center justify-between">
                 <span className="text-[10px] text-gray-700 font-semibold">{sq.name}</span>
                 <span className="text-[8px] text-[var(--color-occult-magenta)]/50 font-mono">{sq.rashiNum}</span>
               </div>
               <div className="flex flex-col gap-1 text-left">
                 {isLagna && (
-                  <span className="text-[8px] font-bold text-[var(--color-occult-purple)]ditorial-gold bg-whitember-500/10 border border-amber-500/20 px-1 py-0.2 rounded w-fit">
+                  <span className="text-[8px] font-bold text-[var(--color-gold-primary)]ditorial-gold bg-whitember-500/10 border border-amber-500/20 px-1 py-0.2 rounded w-fit">
                     ASC
                   </span>
                 )}
                 {signPlanets.map((planetName, pIdx) => (
-                  <span key={pIdx} className="text-[10px] font-semibold text-gray-900 font-sans block">
+                  <span key={pIdx} className="text-[10px] font-semibold text-[var(--color-text-heading)] font-sans block">
                     {PLANET_SHORT[planetName] || planetName.substring(0, 2)}
                   </span>
                 ))}
@@ -388,9 +388,9 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
           );
         })}
 
-        <div className="col-span-2 row-span-2 border border-gray-200 flex flex-col items-center justify-center bg-white p-1 text-center select-none">
-          <span className="text-xl text-[var(--color-occult-purple)]ditorial-gold">ॐ</span>
-          <span className="text-[8px] tracking-widest text-gray-900/50 uppercase font-mono font-bold mt-1 block">
+        <div className="col-span-2 row-span-2 border border-[var(--color-border-light)] flex flex-col items-center justify-center bg-white p-1 text-center select-none">
+          <span className="text-xl text-[var(--color-gold-primary)]ditorial-gold">ॐ</span>
+          <span className="text-[8px] tracking-widest text-[var(--color-text-heading)]/50 uppercase font-mono font-bold mt-1 block">
             {chartDivision} GRID
           </span>
         </div>
@@ -405,7 +405,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
 
     // Fixed coords in East Indian system (Aries always on top middle or standard clockwise, wait, standard Odisha/Bengal uses clockwise or counter-clockwise fixed box layouts)
     return (
-      <svg viewBox="0 0 320 320" className="w-full max-w-[320px] aspect-square border border-gray-300 bg-white rounded-lg text-[var(--color-occult-purple)]ditorial-gold font-sans mx-auto p-2">
+      <svg viewBox="0 0 320 320" className="w-full max-w-[320px] aspect-square border border-[var(--color-border-light)] bg-white rounded-lg text-[var(--color-gold-primary)]ditorial-gold font-sans mx-auto p-2">
         {/* Main box */}
         <rect x="10" y="10" width="300" height="300" fill="none" stroke="#eed37f" strokeWidth="2" strokeOpacity="0.45" />
 
@@ -433,23 +433,23 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
   };
 
   return (
-    <div className="space-y-12 pb-16 text-left selection:bg-orange-600/30 selection:text-gray-900" id="kundli-chart-generator-page">
+    <div className="space-y-12 pb-16 text-left selection:bg-orange-600/30 selection:text-[var(--color-text-heading)]" id="kundli-chart-generator-page">
 
       {/* 1. Hero Section */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-white via-gray-50 to-white border-b border-gray-200 py-16 px-4 sm:px-6 text-center rounded-lg">
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-7xl h-full pointer-events-none overflow-hidden">
+      <section className="relative overflow-hidden bg-gradient-to-b from-white via-gray-50 to-white border-b border-[var(--color-border-light)] py-16 px-4 sm:px-6 text-center rounded-lg">
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full   h-full pointer-events-none overflow-hidden">
           <div className="absolute top-10 left-1/4 w-96 h-96 rounded-full bg-orange-600/5 blur-3xl animate-pulse"></div>
           <div className="absolute bottom-10 right-1/4 w-96 h-96 rounded-full bg-whitember-500/5 blur-3xl animate-pulse"></div>
         </div>
 
         <div className="max-w-4xl mx-auto relative z-10 space-y-4">
-          <span className="inline-flex items-center space-x-1.5 px-3 py-1.5 bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-full text-[10px] font-sans font-bold text-[var(--color-occult-purple)]ditorial-gold tracking-wider uppercase mb-2">
+          <span className="inline-flex items-center space-x-1.5 px-3 py-1.5 bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-full text-[10px] font-sans font-bold text-[var(--color-gold-primary)]ditorial-gold tracking-wider uppercase mb-2">
             Siddhantic Astronomical calculations
           </span>
-          <h1 className="text-[var(--color-occult-purple)]ditorial-goldxl sm:text-4xl lg:text-5xl font-sans font-bold text-gray-900 uppercase tracking-tight leading-none">
+          <h1 className="text-[var(--color-gold-primary)]ditorial-goldxl sm:text-4xl lg:text-5xl font-sans font-bold text-[var(--color-text-heading)] uppercase tracking-tight leading-none">
             Sacred Vedic Kundli Chart Generator
           </h1>
-          <p className="text-sm max-w-2xl mx-auto text-gray-500 font-sans leading-relaxed">
+          <p className="text-sm max-w-2xl mx-auto text-[var(--color-text-body)] font-sans leading-relaxed">
             Plot exhaustive, lineage-certified Astro maps (Rashi, Navamsa, Moon dashboards) rooted in high-fidelity Lahiri geocentric algorithms. Merge classical wisdom with deep predictive Vedic AI intelligence.
           </p>
         </div>
@@ -458,29 +458,29 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
 
         {/* 2. Birth Details Form */}
-        <div className="lg:col-span-4 bg-white/90 border border-gray-200 rounded-lg p-6 shadow-none space-y-5">
-          <div className="flex items-center space-x-2 border-b border-gray-200 pb-3">
-            <Compass className="w-4 h-4 text-gray-900 animate-spin-slow" />
-            <h3 className="text-sm font-sans font-bold text-[var(--color-occult-purple)]ditorial-gold uppercase tracking-wider">Birth Coordinates Portal</h3>
+        <div className="lg:col-span-4 bg-white/90 border border-[var(--color-border-light)] rounded-lg p-6 shadow-none space-y-5">
+          <div className="flex items-center space-x-2 border-b border-[var(--color-border-light)] pb-3">
+            <Compass className="w-4 h-4 text-[var(--color-text-heading)] animate-spin-slow" />
+            <h3 className="text-sm font-sans font-bold text-[var(--color-gold-primary)]ditorial-gold uppercase tracking-wider">Birth Coordinates Portal</h3>
           </div>
 
           <div className="space-y-4 text-xs">
             <div>
-              <label className="text-gray-500 block mb-1 font-sans">Sadhak Name</label>
+              <label className="text-[var(--color-text-body)] block mb-1 font-sans">Sadhak Name</label>
               <div className="relative">
                 <User className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--color-occult-magenta)]" />
                 <input
                   type="text"
                   value={seekerName}
                   onChange={(e) => setSeekerName(e.target.value)}
-                  className="w-full bg-white text-gray-900 pl-9 pr-3 py-2 rounded-lg border border-gray-200 focus:outline-none focus:border-purple-200"
+                  className="w-full bg-white text-[var(--color-text-heading)] pl-9 pr-3 py-2 rounded-lg border border-[var(--color-border-light)] focus:outline-none focus:border-purple-200"
                   placeholder="Enter Name"
                 />
               </div>
             </div>
 
             <div>
-              <label className="text-gray-500 block mb-1 font-sans">Birth City Search</label>
+              <label className="text-[var(--color-text-body)] block mb-1 font-sans">Birth City Search</label>
               <div className="relative">
                 <MapPin className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--color-occult-magenta)]" />
                 <input
@@ -488,18 +488,18 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                   value={cityInput}
                   onChange={(e) => handleCitySearch(e.target.value)}
                   placeholder={birthCity || "Search City (e.g. Varanasi, London)"}
-                  className="w-full bg-white text-gray-900 pl-9 pr-3 py-2 rounded-lg border border-gray-200 focus:outline-none focus:border-purple-200"
+                  className="w-full bg-white text-[var(--color-text-heading)] pl-9 pr-3 py-2 rounded-lg border border-[var(--color-border-light)] focus:outline-none focus:border-purple-200"
                 />
-                {searchingCity && <RefreshCw className="absolute right-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-[var(--color-occult-purple)]ditorial-gold animate-spin" />}
+                {searchingCity && <RefreshCw className="absolute right-3 top-1/2 -translate-y-1/2 w-3.5 h-3.5 text-[var(--color-gold-primary)]ditorial-gold animate-spin" />}
               </div>
 
               {suggestions.length > 0 && (
-                <div className="bg-gray-50 border border-gray-200 rounded-lg mt-1 max-h-44 overflow-y-auto z-40 relative shadow-none py-1 text-left text-[11px]">
+                <div className="bg-gray-50 border border-[var(--color-border-light)] rounded-lg mt-1 max-h-44 overflow-y-auto z-40 relative shadow-none py-1 text-left text-[11px]">
                   {suggestions.map((item, idx) => (
                     <button
                       key={idx}
                       onClick={() => handleSelectSuggestion(item)}
-                      className="w-full px-3 py-2 hover:bg-purple-50 text-gray-900 hover:text-[var(--color-occult-purple)]ditorial-gold text-left transition-all border-b border-purple-100"
+                      className="w-full px-3 py-2 hover:bg-purple-50 text-[var(--color-text-heading)] hover:text-[var(--color-gold-primary)]ditorial-gold text-left transition-all border-b border-purple-100"
                     >
                       {item.display_name}
                     </button>
@@ -510,64 +510,64 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
 
             <div className="grid grid-cols-2 gap-4">
               <div>
-                <label className="text-gray-500 block mb-1 font-sans">Birth Date</label>
+                <label className="text-[var(--color-text-body)] block mb-1 font-sans">Birth Date</label>
                 <input
                   type="date"
                   value={birthDate}
                   onChange={(e) => setBirthDate(e.target.value)}
-                  className="w-full bg-white text-gray-900 px-3 py-2 rounded-lg border border-gray-200 focus:outline-none font-sans"
+                  className="w-full bg-white text-[var(--color-text-heading)] px-3 py-2 rounded-lg border border-[var(--color-border-light)] focus:outline-none font-sans"
                 />
               </div>
               <div>
-                <label className="text-gray-500 block mb-1 font-sans">Birth Time (TOB)</label>
+                <label className="text-[var(--color-text-body)] block mb-1 font-sans">Birth Time (TOB)</label>
                 <input
                   type="time"
                   value={birthTime}
                   onChange={(e) => setBirthTime(e.target.value)}
-                  className="w-full bg-white text-gray-900 px-3 py-2 rounded-lg border border-gray-200 focus:outline-none font-sans"
+                  className="w-full bg-white text-[var(--color-text-heading)] px-3 py-2 rounded-lg border border-[var(--color-border-light)] focus:outline-none font-sans"
                 />
               </div>
             </div>
 
             <div className="grid grid-cols-3 gap-2 font-mono">
               <div>
-                <label className="text-gray-500 block mb-1 font-sans">Lat</label>
+                <label className="text-[var(--color-text-body)] block mb-1 font-sans">Lat</label>
                 <input
                   type="number"
                   step="any"
                   value={lat}
                   onChange={(e) => setLat(parseFloat(e.target.value))}
-                  className="w-full bg-white text-gray-900 px-2 py-2 rounded-lg border border-gray-200 focus:outline-none"
+                  className="w-full bg-white text-[var(--color-text-heading)] px-2 py-2 rounded-lg border border-[var(--color-border-light)] focus:outline-none"
                 />
               </div>
               <div>
-                <label className="text-gray-500 block mb-1 font-sans">Lng</label>
+                <label className="text-[var(--color-text-body)] block mb-1 font-sans">Lng</label>
                 <input
                   type="number"
                   step="any"
                   value={lng}
                   onChange={(e) => setLng(parseFloat(e.target.value))}
-                  className="w-full bg-white text-gray-900 px-2 py-2 rounded-lg border border-gray-200 focus:outline-none"
+                  className="w-full bg-white text-[var(--color-text-heading)] px-2 py-2 rounded-lg border border-[var(--color-border-light)] focus:outline-none"
                 />
               </div>
               <div>
-                <label className="text-gray-500 block mb-1 font-sans">Offset</label>
+                <label className="text-[var(--color-text-body)] block mb-1 font-sans">Offset</label>
                 <input
                   type="number"
                   step="any"
                   value={timezone}
                   onChange={(e) => setTimezone(parseFloat(e.target.value))}
-                  className="w-full bg-white text-gray-900 px-2 py-2 rounded-lg border border-gray-200 focus:outline-none"
+                  className="w-full bg-white text-[var(--color-text-heading)] px-2 py-2 rounded-lg border border-[var(--color-border-light)] focus:outline-none"
                 />
               </div>
             </div>
 
             <div>
-              <label className="text-gray-500 block mb-1 font-sans">Gender Aspect</label>
+              <label className="text-[var(--color-text-body)] block mb-1 font-sans">Gender Aspect</label>
               <select
                 value={gender}
                 onChange={(e) => setGender(e.target.value)}
-                className="w-full bg-white text-gray-900 px-3 py-2 rounded-lg border border-gray-200 focus:outline-none"
+                className="w-full bg-white text-[var(--color-text-heading)] px-3 py-2 rounded-lg border border-[var(--color-border-light)] focus:outline-none"
               >
                 <option value="Male">Male (Purusha)</option>
                 <option value="Female">Female (Prakriti)</option>
@@ -580,7 +580,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
           <button
             onClick={handleCompute}
             disabled={computing}
-            className="w-full py-3.5 bg-[var(--color-occult-purple)] hover:from-orange-500 hover:to-amber-400 text-gray-900 font-sans font-bold tracking-widest text-xs uppercase rounded-lg shadow-none flex items-center justify-center space-x-2 transition-all cursor-pointer"
+            className="w-full py-3.5 bg-[var(--color-gold-primary)] hover:from-orange-500 hover:to-amber-400 text-[var(--color-text-heading)] font-sans font-bold tracking-widest text-xs uppercase rounded-lg shadow-none flex items-center justify-center space-x-2 transition-all cursor-pointer"
           >
             {computing ? (
               <>
@@ -597,16 +597,16 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
         </div>
 
         {/* Right workspace panel holding visual charts & analyses */}
-        <div className="lg:col-span-8 bg-white/80 border border-gray-200 rounded-lg p-6 shadow-none space-y-8">
+        <div className="lg:col-span-8 bg-white/80 border border-[var(--color-border-light)] rounded-lg p-6 shadow-none space-y-8">
 
           {chartData ? (
             <div className="space-y-8">
 
               {/* Header division selectors & chart styles */}
-              <div className="flex flex-wrap items-center justify-between gap-4 border-b border-gray-200 pb-4">
+              <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[var(--color-border-light)] pb-4">
                 <div className="flex items-center space-x-2">
-                  <span className="text-[11px] text-gray-500 font-sans">Division Chart:</span>
-                  <div className="flex bg-white border border-gray-200 rounded-lg p-0.5 text-[10px] font-bold">
+                  <span className="text-[11px] text-[var(--color-text-body)] font-sans">Division Chart:</span>
+                  <div className="flex bg-white border border-[var(--color-border-light)] rounded-lg p-0.5 text-[10px] font-bold">
                     {[
                       { id: 'D1', label: 'D1 Lagna' },
                       { id: 'D9', label: 'D9 Navamsa' },
@@ -615,7 +615,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                       <button
                         key={div.id}
                         onClick={() => setChartDivision(div.id as any)}
-                        className={`px-3 py-1 rounded transition-all cursor-pointer ${chartDivision === div.id ? 'bg-orange-600 text-gray-900' : 'text-gray-500 hover:text-gray-900'
+                        className={`px-3 py-1 rounded transition-all cursor-pointer ${chartDivision === div.id ? 'bg-orange-600 text-[var(--color-text-heading)]' : 'text-[var(--color-text-body)] hover:text-[var(--color-text-heading)]'
                           }`}
                       >
                         {div.label}
@@ -625,8 +625,8 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                 </div>
 
                 <div className="flex items-center space-x-2">
-                  <span className="text-[11px] text-gray-500 font-sans">Visual Layout style:</span>
-                  <div className="flex bg-white border border-gray-200 rounded-lg p-0.5 text-[10px] font-bold">
+                  <span className="text-[11px] text-[var(--color-text-body)] font-sans">Visual Layout style:</span>
+                  <div className="flex bg-white border border-[var(--color-border-light)] rounded-lg p-0.5 text-[10px] font-bold">
                     {[
                       { id: 'North', label: 'North Style' },
                       { id: 'South', label: 'South Style' },
@@ -635,7 +635,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                       <button
                         key={style.id}
                         onClick={() => setChartStyle(style.id as any)}
-                        className={`px-3 py-1 rounded transition-all cursor-pointer ${chartStyle === style.id ? 'bg-orange-600 text-gray-900' : 'text-gray-500 hover:text-gray-900'
+                        className={`px-3 py-1 rounded transition-all cursor-pointer ${chartStyle === style.id ? 'bg-orange-600 text-[var(--color-text-heading)]' : 'text-[var(--color-text-body)] hover:text-[var(--color-text-heading)]'
                           }`}
                       >
                         {style.label}
@@ -658,24 +658,24 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
 
                   {/* Summary coordinates checklist and quick lookups */}
                   <div className="text-left space-y-4 max-w-sm">
-                    <div className="bg-white p-4 rounded-lg border border-gray-200 space-y-1">
-                      <span className="text-[9px] uppercase tracking-wider text-[var(--color-occult-purple)]ditorial-gold font-mono block">SACRED PLACEMENT KEY</span>
-                      <h4 className="text-xs font-sans font-bold text-gray-900 leading-snug">
+                    <div className="bg-white p-4 rounded-lg border border-[var(--color-border-light)] space-y-1">
+                      <span className="text-[9px] uppercase tracking-wider text-[var(--color-gold-primary)]ditorial-gold font-mono block">SACRED PLACEMENT KEY</span>
+                      <h4 className="text-xs font-sans font-bold text-[var(--color-text-heading)] leading-snug">
                         Chakra: {chartDivision === 'D1' ? "Lagna Kundli (Birth)" : chartDivision === 'D9' ? "Navamsa (marriage/essence)" : "Chandra Lagnam (Mental profile)"}
                       </h4>
-                      <p className="text-[10.5px] text-gray-500 leading-relaxed font-sans">
+                      <p className="text-[10.5px] text-[var(--color-text-body)] leading-relaxed font-sans">
                         Sadhak **{seekerName}** has their Sidereal lagna ascendant degrees set at **{chartData.lagnaDegree?.toFixed(2)}°** inside the sign **{chartData.lagnaRashi}** ({RASHI_SANSKRIT[chartData.lagnaRashi]}).
                       </p>
                     </div>
 
                     <div className="grid grid-cols-2 gap-3 text-center">
-                      <div className="bg-orange-950/15 border border-gray-200 p-3 rounded-lg">
-                        <span className="text-[9px] text-gray-500 uppercase tracking-widest block font-sans">Ascendant Log</span>
-                        <span className="text-[11px] font-bold text-gray-900 block mt-1">{chartData.lagnaRashi}</span>
+                      <div className="bg-orange-950/15 border border-[var(--color-border-light)] p-3 rounded-lg">
+                        <span className="text-[9px] text-[var(--color-text-body)] uppercase tracking-widest block font-sans">Ascendant Log</span>
+                        <span className="text-[11px] font-bold text-[var(--color-text-heading)] block mt-1">{chartData.lagnaRashi}</span>
                       </div>
-                      <div className="bg-orange-950/15 border border-gray-200 p-3 rounded-lg">
-                        <span className="text-[9px] text-gray-500 uppercase tracking-widest block font-sans">Moon Nakshatra</span>
-                        <span className="text-[11px] font-bold text-gray-900 block mt-1">{chartData.nakshatra}</span>
+                      <div className="bg-orange-950/15 border border-[var(--color-border-light)] p-3 rounded-lg">
+                        <span className="text-[9px] text-[var(--color-text-body)] uppercase tracking-widest block font-sans">Moon Nakshatra</span>
+                        <span className="text-[11px] font-bold text-[var(--color-text-heading)] block mt-1">{chartData.nakshatra}</span>
                       </div>
                     </div>
                   </div>
@@ -685,11 +685,11 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
 
               {/* 7. Planetary Positions Table */}
               <div className="space-y-3">
-                <h4 className="text-xs font-sans font-bold text-[var(--color-occult-purple)] uppercase tracking-widest">Planetary Longitude & Constellation Coordinates</h4>
-                <div className="overflow-x-auto border border-gray-200 rounded-lg bg-white">
-                  <table className="w-full border-collapse text-left text-xs text-gray-800">
+                <h4 className="text-xs font-sans font-bold text-[var(--color-gold-primary)] uppercase tracking-widest">Planetary Longitude & Constellation Coordinates</h4>
+                <div className="overflow-x-auto border border-[var(--color-border-light)] rounded-lg bg-white">
+                  <table className="w-full border-collapse text-left text-xs text-[var(--color-text-heading)]">
                     <thead>
-                      <tr className="border-b border-gray-200 bg-gray-50 text-[10px] uppercase font-mono tracking-wider text-[var(--color-occult-purple)]">
+                      <tr className="border-b border-[var(--color-border-light)] bg-gray-50 text-[10px] uppercase font-mono tracking-wider text-[var(--color-gold-primary)]">
                         <th className="px-4 py-3">Planet</th>
                         <th className="px-4 py-3">Longitude</th>
                         <th className="px-4 py-3">Zodiac Sign</th>
@@ -702,10 +702,10 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                     <tbody className="divide-y divide-gray-200 font-sans">
                       {Object.entries(chartData.planetPositions || {}).map(([planet, details]: [string, any]) => (
                         <tr key={planet} className="hover:bg-gray-50 transition-colors">
-                          <td className="px-4 py-2.5 font-semibold text-gray-900 font-sans">{planet}</td>
+                          <td className="px-4 py-2.5 font-semibold text-[var(--color-text-heading)] font-sans">{planet}</td>
                           <td className="px-4 py-2.5 font-mono">{details.longitude?.toFixed(2)}°</td>
-                          <td className="px-4 py-2.5 text-[var(--color-occult-purple)] font-medium">{details.rashi}</td>
-                          <td className="px-4 py-2.5 text-gray-800">{details.nakshatra}</td>
+                          <td className="px-4 py-2.5 text-[var(--color-gold-primary)] font-medium">{details.rashi}</td>
+                          <td className="px-4 py-2.5 text-[var(--color-text-heading)]">{details.nakshatra}</td>
                           <td className="px-4 py-2.5 font-mono text-center">{details.pada}</td>
                           <td className="px-4 py-2.5 font-mono">{details.speed?.toFixed(3)}</td>
                           <td className="px-4 py-2.5">
@@ -723,12 +723,12 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
 
               {/* 8. Nakshatra Analysis */}
               <div className="bg-white border border-purple-100 rounded-lg p-5 space-y-3">
-                <span className="text-[9px] uppercase font-mono text-[var(--color-occult-purple)] tracking-wider font-bold">Janma Nakshatra Analysis (Birth Star)</span>
+                <span className="text-[9px] uppercase font-mono text-[var(--color-gold-primary)] tracking-wider font-bold">Janma Nakshatra Analysis (Birth Star)</span>
                 <div className="flex items-start space-x-3 text-xs leading-relaxed">
-                  <Star className="w-5 h-5 text-[var(--color-occult-purple)] mt-1 shrink-0" />
+                  <Star className="w-5 h-5 text-[var(--color-gold-primary)] mt-1 shrink-0" />
                   <div className="space-y-1">
-                    <h5 className="font-sans font-bold text-gray-900">Ruler Star: {chartData.nakshatra} (Pada {chartData.nakshatraPada})</h5>
-                    <p className="text-gray-500">
+                    <h5 className="font-sans font-bold text-[var(--color-text-heading)]">Ruler Star: {chartData.nakshatra} (Pada {chartData.nakshatraPada})</h5>
+                    <p className="text-[var(--color-text-body)]">
                       Your life force represents the biological energies of {chartData.nakshatra} constellation. Characterized by intellectual agility, high intuitive perception, and protective instincts. The archetype energy is governed by the deities of stellar forces, prompting dynamic achievements mid-career.
                     </p>
                   </div>
@@ -737,12 +737,12 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
 
               {/* 9. Ascendant Analysis */}
               <div className="bg-white border border-purple-100 rounded-lg p-5 space-y-3">
-                <span className="text-[9px] uppercase font-mono text-[var(--color-occult-purple)]ditorial-gold tracking-wider font-bold">Birth lagna Profile (Ascendant)</span>
+                <span className="text-[9px] uppercase font-mono text-[var(--color-gold-primary)]ditorial-gold tracking-wider font-bold">Birth lagna Profile (Ascendant)</span>
                 <div className="flex items-start space-x-3 text-xs leading-relaxed">
-                  <Compass className="w-5 h-5 text-[var(--color-occult-purple)]ditorial-gold mt-1 shrink-0" />
+                  <Compass className="w-5 h-5 text-[var(--color-gold-primary)]ditorial-gold mt-1 shrink-0" />
                   <div className="space-y-1">
-                    <h5 className="font-sans font-bold text-gray-900">Ascendant Lord: {chartData.lagnaRashi}</h5>
-                    <p className="text-gray-500">
+                    <h5 className="font-sans font-bold text-[var(--color-text-heading)]">Ascendant Lord: {chartData.lagnaRashi}</h5>
+                    <p className="text-[var(--color-text-body)]">
                       The ascendant rising on the eastern horizon indicates an outer path aligning with focus, stability, and intellectual growth. It forms your structural demeanor, presenting an individual who seeks grounded conclusions and spiritual truth before materialism.
                     </p>
                   </div>
@@ -751,7 +751,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
 
               {/* 10. House Analysis */}
               <div className="space-y-3">
-                <h4 className="text-xs font-sans font-bold text-[var(--color-occult-purple)]ditorial-gold uppercase tracking-widest">12 Bhava (House Map) Analysis</h4>
+                <h4 className="text-xs font-sans font-bold text-[var(--color-gold-primary)]ditorial-gold uppercase tracking-widest">12 Bhava (House Map) Analysis</h4>
                 <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4 text-xs font-sans">
                   {[
                     { id: 1, title: "1st House: Tanu Bhava (Self)", lord: chartData.lagnaRashi, spec: "Aura, Vitality & Disposition" },
@@ -767,11 +767,11 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                     { id: 11, title: "11th House: Labha Bhava (Profits)", lord: "Rahu Aspect", spec: "Cash flow, Networks & Wishes" },
                     { id: 12, title: "12th House: Vyaya Bhava (Solitude)", lord: "Jupiter Aspect", spec: "Losses, Moksha & Sound Sleep" }
                   ].map(b => (
-                    <div key={b.id} className="p-3 bg-white border border-purple-100 rounded-lg space-y-1 shadow-inner hover:border-gray-200 transition-all text-left">
-                      <span className="text-[10px] font-bold text-[var(--color-occult-purple)]ditorial-gold block">Bhava {b.id}</span>
-                      <h5 className="font-semibold text-gray-900 text-[11px] leading-tight">{b.title}</h5>
+                    <div key={b.id} className="p-3 bg-white border border-purple-100 rounded-lg space-y-1 shadow-inner hover:border-[var(--color-border-light)] transition-all text-left">
+                      <span className="text-[10px] font-bold text-[var(--color-gold-primary)]ditorial-gold block">Bhava {b.id}</span>
+                      <h5 className="font-semibold text-[var(--color-text-heading)] text-[11px] leading-tight">{b.title}</h5>
                       <p className="text-[9.5px] text-[var(--color-occult-magenta)]/70">{b.lord}</p>
-                      <p className="text-[9.5px] text-gray-500 leading-snug">{b.spec}</p>
+                      <p className="text-[9.5px] text-[var(--color-text-body)] leading-snug">{b.spec}</p>
                     </div>
                   ))}
                 </div>
@@ -780,23 +780,23 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
               {/* 11. Dasha Timeline */}
               <div className="space-y-4">
                 <div className="flex items-center justify-between border-b border-purple-100 pb-2">
-                  <h4 className="text-xs font-sans font-bold text-[var(--color-occult-purple)]ditorial-gold uppercase tracking-widest">Vimshottari Mahadasha Lifespan Timeline (120 Years)</h4>
-                  <span className="text-[10px] text-gray-500 italic">Starting birth nakshatra offset</span>
+                  <h4 className="text-xs font-sans font-bold text-[var(--color-gold-primary)]ditorial-gold uppercase tracking-widest">Vimshottari Mahadasha Lifespan Timeline (120 Years)</h4>
+                  <span className="text-[10px] text-[var(--color-text-body)] italic">Starting birth nakshatra offset</span>
                 </div>
 
                 <div className="space-y-2 max-h-64 overflow-y-auto pr-1">
                   {chartData.dashaSummary?.map((node: any, idx: number) => (
-                    <div key={idx} className="p-3.5 bg-white/70 border border-purple-100 hover:border-gray-200 rounded-lg flex items-center justify-between transition-colors">
+                    <div key={idx} className="p-3.5 bg-white/70 border border-purple-100 hover:border-[var(--color-border-light)] rounded-lg flex items-center justify-between transition-colors">
                       <div className="flex items-center space-x-3 text-xs leading-none">
                         <div className="w-2.5 h-2.5 rounded-full bg-orange-500 animate-pulse" />
                         <div>
-                          <h5 className="font-sans font-bold text-gray-900">{node.lord} Mahadasha</h5>
-                          <p className="text-[10px] text-gray-500 mt-1 font-mono">Duration: {node.duration} years</p>
+                          <h5 className="font-sans font-bold text-[var(--color-text-heading)]">{node.lord} Mahadasha</h5>
+                          <p className="text-[10px] text-[var(--color-text-body)] mt-1 font-mono">Duration: {node.duration} years</p>
                         </div>
                       </div>
                       <div className="text-right text-xs">
-                        <span className="text-[var(--color-occult-purple)]ditorial-gold font-mono font-bold">Starts: {node.start}</span>
-                        <p className="text-[9.5px] text-gray-500 italic mt-0.5">Micro-climate: {node.lord === 'Saturn' ? 'Lessons of Discipline' : 'Wealth & Prosperity propagation'}</p>
+                        <span className="text-[var(--color-gold-primary)]ditorial-gold font-mono font-bold">Starts: {node.start}</span>
+                        <p className="text-[9.5px] text-[var(--color-text-body)] italic mt-0.5">Micro-climate: {node.lord === 'Saturn' ? 'Lessons of Discipline' : 'Wealth & Prosperity propagation'}</p>
                       </div>
                     </div>
                   ))}
@@ -808,7 +808,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
 
                 {/* Natal Yogas */}
                 <div className="bg-white border border-emerald-500/10 rounded-lg p-5 shadow-none">
-                  <div className="flex items-center space-x-2 text-[var(--color-occult-purple)]merald-500 border-b border-emerald-500/10 pb-3 mb-4">
+                  <div className="flex items-center space-x-2 text-[var(--color-gold-primary)]merald-500 border-b border-emerald-500/10 pb-3 mb-4">
                     <Award className="w-4 h-4" />
                     <h4 className="text-xs font-sans font-bold uppercase tracking-widest">Auspicious Natal Yogas Mapped</h4>
                   </div>
@@ -816,8 +816,8 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                   <div className="space-y-3 text-xs">
                     {chartData.detectedYogas?.map((yoga: any, idx: number) => (
                       <div key={idx} className="p-3 bg-emerald-950/[0.04] border border-emerald-500/15 rounded-lg space-y-1">
-                        <span className="font-sans font-bold text-[var(--color-occult-purple)]merald-400">{yoga.name}</span>
-                        <p className="text-[11px] text-gray-900 leading-relaxed font-sans">{yoga.description}</p>
+                        <span className="font-sans font-bold text-[var(--color-gold-primary)]merald-400">{yoga.name}</span>
+                        <p className="text-[11px] text-[var(--color-text-heading)] leading-relaxed font-sans">{yoga.description}</p>
                       </div>
                     ))}
                   </div>
@@ -834,7 +834,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                     {chartData.detectedDoshas?.map((dosha: any, idx: number) => (
                       <div key={idx} className="p-3 bg-red-950/[0.04] border border-red-500/15 rounded-lg space-y-1">
                         <span className="font-sans font-bold text-red-500">{dosha.name}</span>
-                        <p className="text-[11px] text-gray-900 leading-relaxed font-sans">{dosha.description}</p>
+                        <p className="text-[11px] text-[var(--color-text-heading)] leading-relaxed font-sans">{dosha.description}</p>
                       </div>
                     ))}
                   </div>
@@ -844,7 +844,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
 
               {/* 14, 15, 16, 17, 18. Domain Analysis Multi-Fields */}
               <div className="space-y-4">
-                <div className="flex flex-wrap border-b border-gray-200 gap-2 pb-1 text-xs">
+                <div className="flex flex-wrap border-b border-[var(--color-border-light)] gap-2 pb-1 text-xs">
                   {[
                     { id: 'personality', label: '🧠 Personality & Temperament' },
                     { id: 'wealth', label: '💰 Wealth & Assets' },
@@ -855,7 +855,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                     <button
                       key={tab.id}
                       onClick={() => setActiveAnalysisField(tab.id as any)}
-                      className={`py-2 px-3 border border-transparent font-sans font-semibold tracking-wide rounded-t-lg transition-all cursor-pointer ${activeAnalysisField === tab.id ? 'bg-white shadow-sm border border-gray-100 text-[var(--color-occult-purple)]ditorial-gold border-gray-200 border-t border-x' : 'text-gray-500 hover:text-gray-900'
+                      className={`py-2 px-3 border border-transparent font-sans font-semibold tracking-wide rounded-t-lg transition-all cursor-pointer ${activeAnalysisField === tab.id ? 'bg-white shadow-sm border border-[var(--color-border-light)] text-[var(--color-gold-primary)]ditorial-gold border-[var(--color-border-light)] border-t border-x' : 'text-[var(--color-text-body)] hover:text-[var(--color-text-heading)]'
                         }`}
                     >
                       {tab.label}
@@ -865,27 +865,27 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
 
                 <div className="p-5 bg-white/90 border border-purple-100 rounded-lg text-xs leading-relaxed space-y-3 font-sans">
                   {activeAnalysisField === 'personality' && (
-                    <p className="text-gray-500">
+                    <p className="text-[var(--color-text-body)]">
                       Guided by your Moon sign **{chartData.moonSign}**, your mental constitution (Manas) indicates deep scholarly capability, steady determination, and high emotional sensitivity. You find supreme happiness in intellectual pursuits, maintaining a peaceful exterior posture even under significant transit stress.
                     </p>
                   )}
                   {activeAnalysisField === 'wealth' && (
-                    <p className="text-gray-500">
+                    <p className="text-[var(--color-text-body)]">
                       The coordinates of your 2nd house (Dhana Bhava) suggest steady capital accumulation supported by scholarly skills. Avoid speculative trading during periods of Mercury retrograde. Focus on building real-estate or structured trusts for long-term estate security.
                     </p>
                   )}
                   {activeAnalysisField === 'career' && (
-                    <p className="text-gray-500">
+                    <p className="text-[var(--color-text-body)]">
                       The 10th house parameters support professional routes related to administrative leadership, education, research, communication, or counsel. Alignment is superior with fields where your analytical skills are utilized regularly to conquer strategic obstacles.
                     </p>
                   )}
                   {activeAnalysisField === 'marriage' && (
-                    <p className="text-gray-500">
+                    <p className="text-[var(--color-text-body)]">
                       Evaluation of your 7th house indicates supportive, caring relationships. Compatibility with partners whose moon signs reside in friendly constellations like Scorpio, Pisces, or Taurus is exceptionally fortified. Practice healthy transparency to cement relationship parameters.
                     </p>
                   )}
                   {activeAnalysisField === 'health' && (
-                    <p className="text-gray-500">
+                    <p className="text-[var(--color-text-body)]">
                       Prevailing biological energies suggest fine mental stamina, but advice is given to safeguard throat, vocal, and digestive channels. Dedicate 20 minutes daily for yogic breathing (Pranayama) to activate clean metabolic frequencies and pacify nervous exhaustion.
                     </p>
                   )}
@@ -893,10 +893,10 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
               </div>
 
               {/* 19. Download Kundli PDF */}
-              <div className="bg-gradient-to-r from-[var(--color-occult-purple-very-light)] to-amber-950/20 border border-gray-200 rounded-lg p-6 text-center space-y-4">
+              <div className="bg-gradient-to-r from-[var(--color-cream-bg)] to-amber-950/20 border border-[var(--color-border-light)] rounded-lg p-6 text-center space-y-4">
                 <div className="max-w-md mx-auto space-y-1.5">
-                  <h4 className="text-sm font-sans font-bold text-gray-900 uppercase tracking-widest">Download Sacred Jyotish Kundli Report</h4>
-                  <p className="text-[11px] text-gray-500 leading-relaxed font-sans">
+                  <h4 className="text-sm font-sans font-bold text-[var(--color-text-heading)] uppercase tracking-widest">Download Sacred Jyotish Kundli Report</h4>
+                  <p className="text-[11px] text-[var(--color-text-body)] leading-relaxed font-sans">
                     Save a mathematically certified, fully translated PDF horoscope report containing planets, charts, and traditional lineage remedies.
                   </p>
                 </div>
@@ -904,7 +904,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                 <button
                   onClick={triggerPDFDownloadSimulation}
                   disabled={exportingPDF}
-                  className="inline-flex items-center space-x-2 px-6 py-2.5 bg-gradient-to-r from-amber-600 to-orange-500 hover:from-amber-500 hover:to-orange-400 text-gray-900 font-sans font-bold text-xs uppercase tracking-wider rounded-lg cursor-pointer transition-all active:scale-95 disabled:opacity-40"
+                  className="inline-flex items-center space-x-2 px-6 py-2.5 bg-gradient-to-r from-amber-600 to-orange-500 hover:from-amber-500 hover:to-orange-400 text-[var(--color-text-heading)] font-sans font-bold text-xs uppercase tracking-wider rounded-lg cursor-pointer transition-all active:scale-95 disabled:opacity-40"
                 >
                   {exportingPDF ? (
                     <>
@@ -920,27 +920,27 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                 </button>
 
                 {pdfSuccessMessage && (
-                  <p className="text-xs text-[var(--color-occult-purple)]merald-400 font-sans font-bold animate-pulse mt-2">{pdfSuccessMessage}</p>
+                  <p className="text-xs text-[var(--color-gold-primary)]merald-400 font-sans font-bold animate-pulse mt-2">{pdfSuccessMessage}</p>
                 )}
               </div>
 
               {/* AI Shastra consultations integration */}
-              <div className="bg-gradient-to-br from-[#120703] to-[#1a0c06] border border-gray-200 rounded-lg p-5 space-y-4">
-                <div className="flex items-center justify-between border-b border-gray-200 pb-3">
+              <div className="bg-gradient-to-br from-[#120703] to-[#1a0c06] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+                <div className="flex items-center justify-between border-b border-[var(--color-border-light)] pb-3">
                   <div className="flex items-center space-x-2">
-                    <Sparkles className="w-4 h-4 text-[var(--color-occult-purple)]ditorial-gold animate-pulse" />
-                    <h4 className="text-xs font-sans font-bold text-[var(--color-occult-purple)]ditorial-gold uppercase tracking-widest">Sankalp Vedic AI Guru Interpretation</h4>
+                    <Sparkles className="w-4 h-4 text-[var(--color-gold-primary)]ditorial-gold animate-pulse" />
+                    <h4 className="text-xs font-sans font-bold text-[var(--color-gold-primary)]ditorial-gold uppercase tracking-widest">Sankalp Vedic AI Guru Interpretation</h4>
                   </div>
-                  <span className="text-[9.5px] px-2 py-0.5 bg-orange-700/10 text-[var(--color-occult-purple)]ditorial-gold font-bold uppercase rounded border border-gray-200">Lineage Certified AI</span>
+                  <span className="text-[9.5px] px-2 py-0.5 bg-orange-700/10 text-[var(--color-gold-primary)]ditorial-gold font-bold uppercase rounded border border-[var(--color-border-light)]">Lineage Certified AI</span>
                 </div>
 
                 <div className="space-y-4 text-xs">
                   <div>
-                    <label className="text-gray-500 block mb-1 font-sans">Focus Area for Astrology consultation</label>
+                    <label className="text-[var(--color-text-body)] block mb-1 font-sans">Focus Area for Astrology consultation</label>
                     <select
                       value={aiFocusArea}
                       onChange={(e) => setAiFocusArea(e.target.value)}
-                      className="w-full bg-white text-gray-900 px-3 py-2 rounded-lg border border-gray-200 focus:outline-none"
+                      className="w-full bg-white text-[var(--color-text-heading)] px-3 py-2 rounded-lg border border-[var(--color-border-light)] focus:outline-none"
                     >
                       <option value="General Life, Career & Spiritual Growth">General Life, Career & Spiritual Growth</option>
                       <option value="Finance, Wealth Prosperity & Assets">Finance, Wealth Prosperity & Assets</option>
@@ -952,7 +952,7 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                   <button
                     onClick={handleConsultGuru}
                     disabled={loadingAI}
-                    className="w-full py-2.5 bg-gray-50 border border-gray-300 hover:bg-[#2a170f] text-[var(--color-occult-purple)]ditorial-gold font-sans font-bold tracking-wider text-xs uppercase rounded-lg flex items-center justify-center space-x-2 transition-all cursor-pointer"
+                    className="w-full py-2.5 bg-gray-50 border border-[var(--color-border-light)] hover:bg-[#2a170f] text-[var(--color-gold-primary)]ditorial-gold font-sans font-bold tracking-wider text-xs uppercase rounded-lg flex items-center justify-center space-x-2 transition-all cursor-pointer"
                   >
                     {loadingAI ? (
                       <>
@@ -961,14 +961,14 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                       </>
                     ) : (
                       <>
-                        <Sparkles className="w-3.5 h-3.5 text-[var(--color-occult-purple)]ditorial-gold" />
+                        <Sparkles className="w-3.5 h-3.5 text-[var(--color-gold-primary)]ditorial-gold" />
                         <span>GENERATE DEEP GURU INTERPRETATION</span>
                       </>
                     )}
                   </button>
 
                   {aiReport && (
-                    <div className="p-4 bg-white border border-gray-200 rounded-lg leading-relaxed text-gray-900 font-sans whitespace-pre-line text-xs max-h-80 overflow-y-auto">
+                    <div className="p-4 bg-white border border-[var(--color-border-light)] rounded-lg leading-relaxed text-[var(--color-text-heading)] font-sans whitespace-pre-line text-xs max-h-80 overflow-y-auto">
                       {aiReport}
                     </div>
                   )}
@@ -976,29 +976,29 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
               </div>
 
               {/* Ashta-Koota Marriage Partner Gunas tool */}
-              <div className="bg-white border border-gray-200 rounded-lg p-5 space-y-4">
-                <div className="flex items-center space-x-2 border-b border-gray-200 pb-2.5">
-                  <Heart className="w-4 h-4 text-gray-900 animate-pulse" />
-                  <h4 className="text-xs font-sans font-bold text-[var(--color-occult-purple)]ditorial-gold uppercase tracking-widest">Ashta-Koota Gunas Marriage Compatibility Matcher</h4>
+              <div className="bg-white border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+                <div className="flex items-center space-x-2 border-b border-[var(--color-border-light)] pb-2.5">
+                  <Heart className="w-4 h-4 text-[var(--color-text-heading)] animate-pulse" />
+                  <h4 className="text-xs font-sans font-bold text-[var(--color-gold-primary)]ditorial-gold uppercase tracking-widest">Ashta-Koota Gunas Marriage Compatibility Matcher</h4>
                 </div>
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
                   <div>
-                    <label className="text-gray-500 block mb-1 font-sans">Seeker's Rashi (Fixed from birth)</label>
+                    <label className="text-[var(--color-text-body)] block mb-1 font-sans">Seeker's Rashi (Fixed from birth)</label>
                     <input
                       type="text"
                       value={chartData.moonSign}
                       disabled
-                      className="w-full bg-white/50 text-gray-500 px-3 py-2 rounded-lg border border-purple-100 font-sans"
+                      className="w-full bg-white/50 text-[var(--color-text-body)] px-3 py-2 rounded-lg border border-purple-100 font-sans"
                     />
                   </div>
 
                   <div>
-                    <label className="text-gray-500 block mb-1 font-sans">Partner's Moon Rashi (Evaluate)</label>
+                    <label className="text-[var(--color-text-body)] block mb-1 font-sans">Partner's Moon Rashi (Evaluate)</label>
                     <select
                       value={partnerRashi}
                       onChange={(e) => setPartnerRashi(e.target.value)}
-                      className="w-full bg-white text-gray-900 px-3 py-2 rounded-lg border border-gray-200 focus:outline-none focus:border-purple-200"
+                      className="w-full bg-white text-[var(--color-text-heading)] px-3 py-2 rounded-lg border border-[var(--color-border-light)] focus:outline-none focus:border-purple-200"
                     >
                       {RASHI_ABBREVIATIONS.map(r => (
                         <option key={r} value={r}>{r}</option>
@@ -1010,18 +1010,18 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
                 <button
                   onClick={handleEvaluateMatchmaking}
                   disabled={matchingLoading}
-                  className="py-2 px-5 bg-orange-600 hover:bg-orange-500 text-gray-900 font-sans font-bold tracking-wider text-xs uppercase rounded-lg transition-all cursor-pointer"
+                  className="py-2 px-5 bg-orange-600 hover:bg-orange-500 text-[var(--color-text-heading)] font-sans font-bold tracking-wider text-xs uppercase rounded-lg transition-all cursor-pointer"
                 >
                   {matchingLoading ? "EVALUATING GUNAS..." : "MATCH PARTNER GUNAS"}
                 </button>
 
                 {matchingPoints !== null && (
-                  <div className="p-3.5 bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg space-y-1.5 text-xs text-left">
+                  <div className="p-3.5 bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg space-y-1.5 text-xs text-left">
                     <div className="flex items-center justify-between">
-                      <span className="font-semibold text-[var(--color-occult-purple)]ditorial-gold">Total Gunas Match Score:</span>
-                      <strong className="text-gray-900">{matchingPoints}/36 Gunas</strong>
+                      <span className="font-semibold text-[var(--color-gold-primary)]ditorial-gold">Total Gunas Match Score:</span>
+                      <strong className="text-[var(--color-text-heading)]">{matchingPoints}/36 Gunas</strong>
                     </div>
-                    <p className="text-gray-500 leading-normal italic font-sans">{matchingNotes}</p>
+                    <p className="text-[var(--color-text-body)] leading-normal italic font-sans">{matchingNotes}</p>
                   </div>
                 )}
               </div>
@@ -1029,10 +1029,10 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
             </div>
           ) : (
             <div className="h-96 flex flex-col items-center justify-center space-y-3 text-center">
-              <Compass className="w-12 h-12 text-gray-900/30 animate-spin-slow" />
+              <Compass className="w-12 h-12 text-[var(--color-text-heading)]/30 animate-spin-slow" />
               <div className="space-y-1">
-                <h4 className="text-sm font-sans font-bold text-gray-900">No chart calculated yet.</h4>
-                <p className="text-xs text-gray-500 max-w-xs mx-auto leading-relaxed font-sans">
+                <h4 className="text-sm font-sans font-bold text-[var(--color-text-heading)]">No chart calculated yet.</h4>
+                <p className="text-xs text-[var(--color-text-body)] max-w-xs mx-auto leading-relaxed font-sans">
                   Configure your birth details inside the portal on the left side, then click the calculation button to load the planetary chart alignments.
                 </p>
               </div>
@@ -1044,13 +1044,13 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
       </div>
 
       {/* 20. Frequently Asked Questions */}
-      <section className="bg-white border border-gray-200 rounded-lg p-6 text-xs text-left space-y-4">
-        <h3 className="text-sm font-sans font-bold text-[var(--color-occult-purple)]ditorial-gold uppercase tracking-widest border-b border-purple-100 pb-2">Lineage Shastra FAQ</h3>
+      <section className="bg-white border border-[var(--color-border-light)] rounded-lg p-6 text-xs text-left space-y-4">
+        <h3 className="text-sm font-sans font-bold text-[var(--color-gold-primary)]ditorial-gold uppercase tracking-widest border-b border-purple-100 pb-2">Lineage Shastra FAQ</h3>
         <div className="space-y-4">
           {FAQS.map((faq, idx) => (
             <div key={idx} className="space-y-1">
-              <h5 className="font-bold text-gray-900 font-sans">• {faq.q}</h5>
-              <p className="text-gray-500 leading-relaxed pl-3 font-sans">{faq.a}</p>
+              <h5 className="font-bold text-[var(--color-text-heading)] font-sans">• {faq.q}</h5>
+              <p className="text-[var(--color-text-body)] leading-relaxed pl-3 font-sans">{faq.a}</p>
             </div>
           ))}
         </div>
@@ -1058,31 +1058,31 @@ export default function KundliChartView({ currentUser }: KundliChartViewProps) {
 
       {/* 21. Related Astrology Tools */}
       <section className="space-y-4 text-left">
-        <h4 className="text-xs font-sans font-bold text-[var(--color-occult-purple)]ditorial-gold uppercase tracking-widest">Explore Alternate Astronomical modules</h4>
+        <h4 className="text-xs font-sans font-bold text-[var(--color-gold-primary)]ditorial-gold uppercase tracking-widest">Explore Alternate Astronomical modules</h4>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 text-xs font-sans">
           {[
             { tag: "Positions", title: "Planetary Positions Terminal", url: "/astrology/planetary-positions", desc: "Live ticks and retrograde trackers." },
             { tag: "Panchang", title: "Digital Panchang platform", url: "/astrology/panchang-muhurat", desc: "Abhijit hours and marriage Muhurat finders." },
             { tag: "Numerology", title: "Chald-Vedic Numerology", url: "/astrology/numerology", desc: "Calculate your radical life path numbers." }
           ].map((item, idx) => (
-            <div key={idx} className="p-4 bg-white border border-purple-100 rounded-lg space-y-1.5 hover:border-gray-200 transition-all">
-              <span className="text-[9.5px] uppercase tracking-wider text-[var(--color-occult-purple)]ditorial-gold font-mono block">{item.tag}</span>
-              <h5 className="font-bold text-gray-900 text-xs block">{item.title}</h5>
-              <p className="text-[10.5px] text-gray-500 leading-snug">{item.desc}</p>
+            <div key={idx} className="p-4 bg-white border border-purple-100 rounded-lg space-y-1.5 hover:border-[var(--color-border-light)] transition-all">
+              <span className="text-[9.5px] uppercase tracking-wider text-[var(--color-gold-primary)]ditorial-gold font-mono block">{item.tag}</span>
+              <h5 className="font-bold text-[var(--color-text-heading)] text-xs block">{item.title}</h5>
+              <p className="text-[10.5px] text-[var(--color-text-body)] leading-snug">{item.desc}</p>
             </div>
           ))}
         </div>
       </section>
 
       {/* 22. CTA Section */}
-      <section className="bg-gradient-to-r from-white to-white border border-gray-200 rounded-lg p-6 text-center space-y-4">
+      <section className="bg-gradient-to-r from-white to-white border border-[var(--color-border-light)] rounded-lg p-6 text-center space-y-4">
         <div className="max-w-md mx-auto space-y-1.5 text-center">
-          <h4 className="text-sm font-sans font-bold text-[var(--color-occult-purple)]ditorial-gold uppercase tracking-wider">Want customized personal horoscopy analysis?</h4>
-          <p className="text-[11px] text-gray-500 leading-normal font-sans">
+          <h4 className="text-sm font-sans font-bold text-[var(--color-gold-primary)]ditorial-gold uppercase tracking-wider">Want customized personal horoscopy analysis?</h4>
+          <p className="text-[11px] text-[var(--color-text-body)] leading-normal font-sans">
             Schedule an intensive virtual Zoom consultation with revered astrologer gurus from वाराणसी and explore your karmic remedies in detail.
           </p>
         </div>
-        <button className="px-5 py-2 bg-[var(--color-occult-purple)] text-gray-900 font-sans font-bold text-xs uppercase tracking-wider rounded-lg hover:scale-105 duration-250 transition-all cursor-pointer">
+        <button className="px-5 py-2 bg-[var(--color-gold-primary)] text-[var(--color-text-heading)] font-sans font-bold text-xs uppercase tracking-wider rounded-lg hover:scale-105 duration-250 transition-all cursor-pointer">
           APPOINT SACRED GURU
         </button>
       </section>

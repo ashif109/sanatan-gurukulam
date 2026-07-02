@@ -1890,8 +1890,9 @@ async function handleDatabaseSelfHeal() {
       } else {
         console.log("🕉️ Database check: Courses are already aligned with Sanatan Gurukul or empty. No wipe needed.");
       }
-    } catch (e) {
-      console.error("⚠️ Error running database self-heal check:", e, "\nFalling back to local in-memory store.");
+    } catch (e: any) {
+      const msg = e.details || e.message || String(e);
+      console.warn(`⚠️ Database check failed: ${msg}. Falling back to local in-memory store.`);
       adminDb = null;
     }
   }

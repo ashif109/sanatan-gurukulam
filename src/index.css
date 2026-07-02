@@ -2,108 +2,48 @@
 @import "tailwindcss";
 
 @theme {
-  /* Occult Gurukul Colors */
-  --color-occult-bg: #f9f9fb;
-  --color-occult-purple: #3b1e5a;
-  --color-occult-purple-light: #5e2ca5;
-  --color-occult-purple-very-light: #f3e8ff;
-  --color-occult-text-main: #1f2937;
-  --color-occult-text-muted: #6b7280;
-  --color-occult-gold: #f59e0b;
-  --color-occult-magenta: #e11d48;
-  --color-occult-header: #ffffff;
-  --color-occult-card: #ffffff;
+  /* Divine Gold Colors */
+  --color-gold-primary: #C6811A;
+  --color-gold-hover: #A66A12;
+  --color-dark-brown: #201208;
+  --color-cream-bg: #FDF7EC;
+  --color-card-white: #FFFFFF;
+  --color-text-heading: #1A1A1A;
+  --color-text-body: #6B6B6B;
+  --color-border-light: #ECE3D4;
+  --color-success-green: #2E9E5B;
+  --color-star-yellow: #F5A623;
+  --color-price-gray: #A0A0A0;
 
+  /* Typography */
   --font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
   --font-serif: 'Playfair Display', ui-serif, Georgia, serif;
 }
 
 @layer base {
   body {
-    background-color: var(--color-occult-bg);
-    color: var(--color-occult-text-main);
+    background-color: var(--color-cream-bg);
+    color: var(--color-text-body);
     font-family: var(--font-sans);
     font-weight: 400;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--color-text-heading);
+    font-family: var(--font-serif);
   }
 }
 
 @layer components {
-  /* Buttons */
-  .aw-btn-primary {
-    background-color: var(--color-occult-purple-light);
-    color: white;
-    border-radius: 6px;
-    padding: 10px 24px;
-    font-weight: 600;
-    transition: background-color 0.2s ease;
-    border: none;
-    cursor: pointer;
-  }
-  .aw-btn-primary:hover {
-    background-color: var(--color-occult-purple);
-  }
 
-  .aw-btn-secondary {
-    background-color: transparent;
-    color: var(--color-occult-purple-light);
-    border: 1px solid var(--color-occult-purple-light);
-    border-radius: 6px;
-    padding: 10px 24px;
-    font-weight: 600;
-    transition: all 0.2s ease;
-    cursor: pointer;
-  }
-  .aw-btn-secondary:hover {
-    background-color: var(--color-occult-purple-very-light);
-  }
+}
 
-  .aw-btn-outline-white {
-    background-color: transparent;
-    color: white;
-    border: 1px solid white;
-    border-radius: 6px;
-    padding: 10px 24px;
-    font-weight: 600;
-    transition: all 0.2s ease;
-    cursor: pointer;
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
   }
-  .aw-btn-outline-white:hover {
-    background-color: rgba(255, 255, 255, 0.1);
-  }
-
-  .aw-btn-ghost {
-    background-color: transparent;
-    color: inherit;
-    border: none;
-    padding: 8px 16px;
-    font-weight: 500;
-    cursor: pointer;
-    border-radius: 6px;
-  }
-  .aw-btn-ghost:hover {
-    background-color: rgba(0,0,0,0.05);
-  }
-
-  .aw-card-white {
-    background-color: var(--color-occult-card);
-    border: 1px solid #e5e7eb;
-    border-radius: 12px;
-    padding: 24px;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-  }
-
-  .aw-card-dark {
-    background-color: var(--color-occult-purple);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 12px;
-    padding: 24px;
-    color: white;
-  }
-
-  .aw-card-light-purple {
-    background-color: var(--color-occult-purple-very-light);
-    border: 1px solid #e9d5ff;
-    border-radius: 12px;
-    padding: 24px;
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
   }
 }

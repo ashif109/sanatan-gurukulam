@@ -22,7 +22,7 @@ export default function AuthModal() {
       <div className="bg-white max-w-md w-full rounded-3xl shadow-2xl overflow-hidden relative animate-in fade-in zoom-in-95 duration-300">
         
         {/* Header pattern */}
-        <div className="h-32 bg-[var(--color-occult-purple)] relative overflow-hidden flex flex-col items-center justify-center">
+        <div className="h-32 bg-[var(--color-gold-primary)] relative overflow-hidden flex flex-col items-center justify-center">
           <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_white_1px,_transparent_1px)] bg-[length:20px_20px]"></div>
           <Sparkles className="w-8 h-8 text-amber-300 mb-2 z-10" />
           <h2 className="text-xl font-serif font-bold text-white z-10">
@@ -43,12 +43,12 @@ export default function AuthModal() {
             <div>
               <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Full Name</label>
               <div className="relative">
-                <UserIcon className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-600" />
+                <UserIcon className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--color-text-body)]" />
                 <input 
                   type="text" 
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  className="w-full bg-gray-50 border border-gray-200 rounded-xl pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-occult-purple)]/50 focus:border-[var(--color-occult-purple)]"
+                  className="w-full bg-gray-50 border border-[var(--color-border-light)] rounded-xl pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-gold-primary)]/50 focus:border-[var(--color-gold-primary)]"
                   placeholder="Your Name"
                   required
                 />
@@ -59,12 +59,12 @@ export default function AuthModal() {
           <div>
             <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Email Address</label>
             <div className="relative">
-              <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-600" />
+              <Mail className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--color-text-body)]" />
               <input 
                 type="email" 
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="w-full bg-gray-50 border border-gray-200 rounded-xl pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-occult-purple)]/50 focus:border-[var(--color-occult-purple)]"
+                className="w-full bg-gray-50 border border-[var(--color-border-light)] rounded-xl pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-gold-primary)]/50 focus:border-[var(--color-gold-primary)]"
                 placeholder="you@example.com"
                 required
               />
@@ -74,12 +74,12 @@ export default function AuthModal() {
           <div>
             <label className="block text-xs font-bold text-gray-700 uppercase tracking-wider mb-2">Password</label>
             <div className="relative">
-              <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-600" />
+              <Lock className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-[var(--color-text-body)]" />
               <input 
                 type="password" 
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
-                className="w-full bg-gray-50 border border-gray-200 rounded-xl pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-occult-purple)]/50 focus:border-[var(--color-occult-purple)]"
+                className="w-full bg-gray-50 border border-[var(--color-border-light)] rounded-xl pl-10 pr-4 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-[var(--color-gold-primary)]/50 focus:border-[var(--color-gold-primary)]"
                 placeholder="••••••••"
                 required
               />
@@ -93,38 +93,38 @@ export default function AuthModal() {
               <button
                 type="button"
                 onClick={() => setRole('student')}
-                className={`py-2 px-1 rounded-lg text-xs font-semibold border transition-all ${role === 'student' ? 'bg-[var(--color-occult-purple)] text-white border-transparent shadow-md' : 'bg-gray-50 text-gray-600 border-gray-200 hover:bg-gray-100'}`}
+                className={`py-2 px-1 rounded-lg text-xs font-semibold border transition-all ${role === 'student' ? 'bg-[var(--color-gold-primary)] text-white border-transparent shadow-md' : 'bg-gray-50 text-[var(--color-text-body)] border-[var(--color-border-light)] hover:bg-gray-100'}`}
               >
                 Student
               </button>
               <button
                 type="button"
                 onClick={() => setRole('instructor')}
-                className={`py-2 px-1 rounded-lg text-xs font-semibold border transition-all ${role === 'instructor' ? 'bg-[var(--color-occult-purple)] text-white border-transparent shadow-md' : 'bg-gray-50 text-gray-600 border-gray-200 hover:bg-gray-100'}`}
+                className={`py-2 px-1 rounded-lg text-xs font-semibold border transition-all ${role === 'instructor' ? 'bg-[var(--color-gold-primary)] text-white border-transparent shadow-md' : 'bg-gray-50 text-[var(--color-text-body)] border-[var(--color-border-light)] hover:bg-gray-100'}`}
               >
                 Guru
               </button>
               <button
                 type="button"
                 onClick={() => setRole('admin')}
-                className={`py-2 px-1 rounded-lg text-xs font-semibold border transition-all ${role === 'admin' ? 'bg-red-600 text-white border-transparent shadow-md' : 'bg-gray-50 text-gray-600 border-gray-200 hover:bg-gray-100'}`}
+                className={`py-2 px-1 rounded-lg text-xs font-semibold border transition-all ${role === 'admin' ? 'bg-red-600 text-white border-transparent shadow-md' : 'bg-gray-50 text-[var(--color-text-body)] border-[var(--color-border-light)] hover:bg-gray-100'}`}
               >
                 Admin
               </button>
             </div>
           </div>
 
-          <button type="submit" className="w-full py-3 bg-[var(--color-occult-purple)] hover:bg-[var(--color-occult-purple-light)] text-white rounded-xl text-sm font-bold tracking-wide shadow-lg shadow-[var(--color-occult-purple)]/30 transition-all active:scale-[0.98] mt-4">
+          <button type="submit" className="w-full py-3 bg-[var(--color-gold-primary)] hover:bg-[var(--color-gold-hover)] text-white rounded-xl text-sm font-bold tracking-wide shadow-lg shadow-[var(--color-gold-primary)]/30 transition-all active:scale-[0.98] mt-4">
             {authView === 'login' ? 'Enter Sanctuary' : 'Create Sacred Account'}
           </button>
         </form>
 
-        <div className="px-8 py-5 bg-gray-50 border-t border-gray-100 text-center">
-          <p className="text-sm text-gray-600">
+        <div className="px-8 py-5 bg-gray-50 border-t border-[var(--color-border-light)] text-center">
+          <p className="text-sm text-[var(--color-text-body)]">
             {authView === 'login' ? "Don't have an account? " : "Already initiated? "}
             <button 
               onClick={() => setAuthView(authView === 'login' ? 'signup' : 'login')}
-              className="text-[var(--color-occult-purple)] font-bold hover:underline"
+              className="text-[var(--color-gold-primary)] font-bold hover:underline"
             >
               {authView === 'login' ? 'Sign Up' : 'Log In'}
             </button>

@@ -36,10 +36,10 @@ const RamShalakaView: React.FC<RamShalakaViewProps> = ({ language }) => {
     setResult(null);
     setIsAnimating(true);
     setAnimatingSequence([]);
-    
+
     let step = 0;
     const sequenceIndices: number[] = [];
-    
+
     for (let i = 0; i < 25; i++) {
       sequenceIndices.push((res.selectedCellIndex + (i * 9)) % 225);
     }
@@ -47,7 +47,7 @@ const RamShalakaView: React.FC<RamShalakaViewProps> = ({ language }) => {
     const interval = setInterval(() => {
       setAnimatingSequence(prev => [...prev, sequenceIndices[step]]);
       step++;
-      
+
       if (step >= 25) {
         clearInterval(interval);
         setTimeout(() => {
@@ -65,21 +65,21 @@ const RamShalakaView: React.FC<RamShalakaViewProps> = ({ language }) => {
   };
 
   return (
-    <div className="w-full max-w-7xl mx-auto px-4 py-8 sm:px-6 lg:px-8">
+    <div className="w-full   mx-auto px-4 py-8 sm:px-6 lg:px-8">
       <div className="text-center mb-10">
         <h1 className="text-3xl sm:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-orange-500 to-red-600 mb-4 font-serif">
           {language === 'hi' ? 'श्री राम शलाका प्रश्नावली' : 'Shri Ram Shalaka Prashnavali'}
         </h1>
         <p className="text-lg text-gray-400 max-w-3xl mx-auto italic">
-          {language === 'hi' 
-            ? 'अपनी आँखें बंद करें, प्रभु श्रीराम का स्मरण करें, अपने मन में एक स्पष्ट प्रश्न सोचें, और नीचे दिए गए चक्र में कहीं भी क्लिक करें।' 
+          {language === 'hi'
+            ? 'अपनी आँखें बंद करें, प्रभु श्रीराम का स्मरण करें, अपने मन में एक स्पष्ट प्रश्न सोचें, और नीचे दिए गए चक्र में कहीं भी क्लिक करें।'
             : 'Close your eyes, remember Lord Rama, hold a clear question in your mind, and tap anywhere on the grid below.'}
         </p>
       </div>
 
       <AnimatePresence mode="wait">
         {!result ? (
-          <motion.div 
+          <motion.div
             key="grid"
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -97,13 +97,13 @@ const RamShalakaView: React.FC<RamShalakaViewProps> = ({ language }) => {
                   </div>
                 </div>
               )}
-              
+
               <div className="grid grid-cols-15 gap-1 sm:gap-1.5 md:gap-2">
                 {grid.map((syllable, i) => {
                   const isHighlighted = animatingSequence.includes(i);
                   const isFirst = animatingSequence[0] === i;
                   return (
-                    <motion.div 
+                    <motion.div
                       key={i}
                       whileHover={{ scale: isAnimating ? 1 : 1.2, zIndex: 10 }}
                       onHoverStart={() => !isAnimating && setHoveredCell(i)}
@@ -113,10 +113,10 @@ const RamShalakaView: React.FC<RamShalakaViewProps> = ({ language }) => {
                         w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 flex items-center justify-center 
                         text-xs sm:text-sm md:text-base font-medium font-serif cursor-pointer
                         transition-all duration-300 rounded-sm
-                        ${isFirst ? 'bg-orange-500 text-white scale-125 shadow-[0_0_15px_rgba(249,115,22,0.8)] z-20' : 
-                          isHighlighted ? 'bg-orange-400/80 text-white scale-110 shadow-[0_0_10px_rgba(251,146,60,0.6)] z-10' : 
-                          hoveredCell === i ? 'bg-orange-600/30 text-orange-200 border border-orange-500/50' :
-                          'bg-white/5 text-gray-300 border border-white/5 hover:border-orange-500/50'}
+                        ${isFirst ? 'bg-orange-500 text-white scale-125 shadow-[0_0_15px_rgba(249,115,22,0.8)] z-20' :
+                          isHighlighted ? 'bg-orange-400/80 text-white scale-110 shadow-[0_0_10px_rgba(251,146,60,0.6)] z-10' :
+                            hoveredCell === i ? 'bg-orange-600/30 text-orange-200 border border-orange-500/50' :
+                              'bg-white/5 text-gray-300 border border-white/5 hover:border-orange-500/50'}
                       `}
                     >
                       {syllable}
@@ -137,10 +137,10 @@ const RamShalakaView: React.FC<RamShalakaViewProps> = ({ language }) => {
                 <Sparkles className="w-5 h-5 mr-2 group-hover:animate-pulse" />
                 {language === 'hi' ? 'प्रभु स्वयं मार्गदर्शन करें' : 'Let Ram Guide Me'}
               </motion.button>
-              <p className="text-xs text-gray-500 flex items-center gap-1">
+              <p className="text-xs text-[var(--color-text-body)] flex items-center gap-1">
                 <AlertCircle className="w-3 h-3" />
-                {language === 'hi' 
-                  ? 'यह एक पूर्णतः प्रामाणिक 15x15 राम शलाका चक्र है।' 
+                {language === 'hi'
+                  ? 'यह एक पूर्णतः प्रामाणिक 15x15 राम शलाका चक्र है।'
                   : 'This is a mathematically authentic 15x15 Ram Shalaka grid.'}
               </p>
             </div>
@@ -153,11 +153,11 @@ const RamShalakaView: React.FC<RamShalakaViewProps> = ({ language }) => {
             className="w-full max-w-4xl mx-auto"
           >
             <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 border border-orange-500/30 shadow-2xl">
-              
+
               {/* Decorative background elements */}
               <div className="absolute top-0 right-0 -mr-20 -mt-20 w-64 h-64 rounded-full bg-orange-500/10 blur-3xl"></div>
               <div className="absolute bottom-0 left-0 -ml-20 -mb-20 w-64 h-64 rounded-full bg-red-600/10 blur-3xl"></div>
-              
+
               <div className="relative p-8 sm:p-12">
                 <div className="flex justify-center mb-6">
                   <span className="px-4 py-1.5 rounded-full bg-orange-500/20 text-orange-400 font-medium text-sm tracking-wide border border-orange-500/30 flex items-center gap-2">

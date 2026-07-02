@@ -326,7 +326,7 @@ export default function GuruPortal({
   };
 
   return (
-    <div className="space-y-6 text-gray-900 pb-12 animate-in fade-in duration-300">
+    <div className="space-y-6 text-[var(--color-text-heading)] pb-12 animate-in fade-in duration-300">
       
       {/* Platform Header matching visual schemas */}
       <div className="relative border-b border-bone pb-6">
@@ -336,7 +336,7 @@ export default function GuruPortal({
             <span className="px-2.5 py-0.5 bg-yellow-500/10 border border-yellow-500/20 rounded-full text-[9px] font-bold text-[#eab308] uppercase tracking-widest font-mono">
               Venerable Guru Dashboard
             </span>
-            <h2 className="text-2xl sm:text-3xl font-extrabold font-sans tracking-tight mt-1 bg-gradient-to-r from-amber-200 via-yellow-400 to-[var(--color-occult-purple-light)] bg-clip-text text-transparent">
+            <h2 className="text-2xl sm:text-3xl font-extrabold font-sans tracking-tight mt-1 bg-gradient-to-r from-amber-200 via-yellow-400 to-[var(--color-gold-hover)] bg-clip-text text-transparent">
               Gurukul Educator Command
             </h2>
             <p className="text-slate-gray text-xs sm:text-sm font-sans mt-1 max-w-2xl">
@@ -352,7 +352,7 @@ export default function GuruPortal({
         </div>
 
         {/* Navigation Selector Tabs */}
-        <div className="flex flex-wrap gap-1.5 mt-6 border-t border-gray-200/65 pt-4">
+        <div className="flex flex-wrap gap-1.5 mt-6 border-t border-[var(--color-border-light)]/65 pt-4">
           {[
             { id: 'dashboard', label: 'Guru Console', icon: Compass },
             { id: 'creation-studio', label: 'Course Creation Studio', icon: PlusCircle },
@@ -370,7 +370,7 @@ export default function GuruPortal({
                 className={`flex items-center space-x-2 px-4 py-2.5 rounded-lg text-xs font-sans tracking-wide transition-all cursor-pointer ${
                   active 
                     ? 'bg-gradient-to-r from-amber-500 to-yellow-600 text-black font-extrabold shadow-none shadow-yellow-950/40' 
-                    : 'bg-gray-50 border border-gray-200/80 text-slate-gray hover:text-gray-900 hover:border-yellow-500/10'
+                    : 'bg-gray-50 border border-[var(--color-border-light)]/80 text-slate-gray hover:text-[var(--color-text-heading)] hover:border-yellow-500/10'
                 }`}
               >
                 <IconComp className={`w-3.5 h-3.5 ${active ? 'text-black' : 'text-honey-gold'}`} />
@@ -381,7 +381,7 @@ export default function GuruPortal({
 
           <button
             onClick={() => onNavigate('logout')}
-            className="flex items-center space-x-2 px-4 py-2.5 rounded-lg text-xs font-sans tracking-wide transition-all cursor-pointer bg-dusty-rose border border-gray-200/25 text-burgundy hover:bg-red-600 hover:text-gray-900 sm:ml-auto"
+            className="flex items-center space-x-2 px-4 py-2.5 rounded-lg text-xs font-sans tracking-wide transition-all cursor-pointer bg-dusty-rose border border-[var(--color-border-light)]/25 text-burgundy hover:bg-red-600 hover:text-[var(--color-text-heading)] sm:ml-auto"
           >
             <LogOut className="w-3.5 h-3.5 animate-pulse" />
             <span>Log Out</span>
@@ -397,12 +397,12 @@ export default function GuruPortal({
           <div className="lg:col-span-2 space-y-6">
             
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 font-sans">
-              <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 p-5 rounded-lg">
+              <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] p-5 rounded-lg">
                 <span className="text-[10px] text-slate-gray uppercase tracking-widest font-mono">My Combined Scholar Pool</span>
-                <p className="text-ink-blackxl font-black text-gray-900 mt-1.5">340 Seekers</p>
+                <p className="text-ink-blackxl font-black text-[var(--color-text-heading)] mt-1.5">340 Seekers</p>
                 <span className="text-[#22c55e] text-xs font-bold mt-1 block">↑ 12% Month Increase</span>
               </div>
-              <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 p-5 rounded-lg space-y-2">
+              <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] p-5 rounded-lg space-y-2">
                 <span className="text-[10px] text-slate-gray uppercase tracking-widest font-mono">My Dakshina Revenue Ledger</span>
                 <div className="flex justify-between items-baseline">
                   <p className="text-2xl font-black text-honey-gold font-sans">₹12,400</p>
@@ -422,7 +422,7 @@ export default function GuruPortal({
                   Request Payout Settlement
                 </button>
               </div>
-              <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 p-5 rounded-lg">
+              <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] p-5 rounded-lg">
                 <span className="text-[10px] text-slate-gray uppercase tracking-widest font-mono">Avg Scholar Satisfaction</span>
                 <p className="text-ink-blackxl font-black text-[#ca8a04] mt-1.5 font-sans">4.9 ★</p>
                 <span className="text-[#22c55e] text-xs font-bold mt-1 block">Traditional satisfactory index</span>
@@ -430,8 +430,8 @@ export default function GuruPortal({
             </div>
 
             {/* Platform Approved Courses table */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
-              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-widest font-bold border-b border-gray-200 pb-2">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
+              <h4 className="text-xs uppercase text-slate-gray font-mono tracking-widest font-bold border-b border-[var(--color-border-light)] pb-2">
                 My Published Spiritual Tracks
               </h4>
 
@@ -440,7 +440,7 @@ export default function GuruPortal({
                   <p className="text-xs text-slate-gray text-center py-6">No custom draft tracks found. Visit the Creation Studio!</p>
                 ) : (
                   myCourses.map(c => (
-                    <div key={c.id} className="bg-gray-50/40 border border-gray-200 rounded-lg p-4 flex flex-col sm:flex-row items-center justify-between gap-4 font-sans">
+                    <div key={c.id} className="bg-gray-50/40 border border-[var(--color-border-light)] rounded-lg p-4 flex flex-col sm:flex-row items-center justify-between gap-4 font-sans">
                       <div className="flex items-center space-x-3.5">
                         <img src={c.thumbnail} className="w-16 h-12 object-cover rounded-md" />
                         <div>
@@ -470,8 +470,8 @@ export default function GuruPortal({
           <div className="space-y-6 animate-in slide-in-from-right-3">
 
             {/* Guru events pipeline simulation tracker */}
-            <div className="bg-gray-50 border border-gray-200 rounded-lg p-5 space-y-4 font-sans">
-              <div className="flex items-center justify-between border-b border-gray-200 pb-2.5">
+            <div className="bg-gray-50 border border-[var(--color-border-light)] rounded-lg p-5 space-y-4 font-sans">
+              <div className="flex items-center justify-between border-b border-[var(--color-border-light)] pb-2.5">
                 <div className="flex items-center space-x-2">
                   <span className="h-1.5 w-1.5 rounded-full bg-yellow-500 animate-ping"></span>
                   <h4 className="text-[10px] uppercase text-[#eab308] font-mono tracking-wider font-extrabold">Guru Secure Action logs</h4>
@@ -483,7 +483,7 @@ export default function GuruPortal({
               </p>
               <div className="space-y-2 bg-gray-50/60 p-3 rounded-lg border border-yellow-500/5 max-h-48 overflow-y-auto font-mono text-[9.5px]">
                 {guruEventBus.map((bus) => (
-                  <div key={bus.id} className="border-b border-gray-200/50 pb-2 last:border-0 last:pb-0">
+                  <div key={bus.id} className="border-b border-[var(--color-border-light)]/50 pb-2 last:border-0 last:pb-0">
                     <div className="flex justify-between text-yellow-500 font-bold text-[9px]">
                       <span>EVENT_DISPATCH</span>
                       <span>{bus.timestamp}</span>
@@ -495,7 +495,7 @@ export default function GuruPortal({
             </div>
 
             {/* Fast Stats Insight Card details */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-3">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-3">
               <span className="text-[9px] uppercase tracking-widest text-[#f97316] font-mono font-bold block">Educator Lineage Status</span>
               <p className="text-xs text-ink-black font-sans leading-relaxed">
                 Lineage scholars are authorized to submit courses to advanced astrology systems and linguistics chanting databases. Secure verification codes protect all submitted curricula.
@@ -511,8 +511,8 @@ export default function GuruPortal({
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 animate-in border-box duration-250">
           
           {/* Main creation module formulary - 2/3 width */}
-          <div className="lg:col-span-2 bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 sm:p-6 space-y-6">
-            <h3 className="text-base sm:text-lg font-bold font-sans text-gray-900">Vedic Course Drafting & Submission Pipeline</h3>
+          <div className="lg:col-span-2 bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 sm:p-6 space-y-6">
+            <h3 className="text-base sm:text-lg font-bold font-sans text-[var(--color-text-heading)]">Vedic Course Drafting & Submission Pipeline</h3>
             <p className="text-xs text-slate-gray font-sans">Compose the layout structure of your study tracks and transmit them directly to the super admin team for catalog verification and approval.</p>
 
             <form onSubmit={handleSubmitCourseDraft} className="space-y-6 font-sans max-w-2xl text-xs">
@@ -525,7 +525,7 @@ export default function GuruPortal({
                     value={courseTitle}
                     onChange={(e) => setCourseTitle(e.target.value)}
                     placeholder="e.g. Traditional Parashari Jyotish Principles"
-                    className="w-full bg-white border border-gray-200 p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:border-yellow-500/20"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:border-yellow-500/20"
                     required
                   />
                 </div>
@@ -534,7 +534,7 @@ export default function GuruPortal({
                   <select
                     value={courseCat}
                     onChange={(e) => setCourseCat(e.target.value)}
-                    className="w-full bg-white border border-gray-200 p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:border-yellow-500/20"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:border-yellow-500/20"
                   >
                     <option value="Astrology & Jyotish">Astrology & Jyotish</option>
                     <option value="Linguistics & Chanting">Linguistics & Chanting</option>
@@ -550,7 +550,7 @@ export default function GuruPortal({
                   onChange={(e) => setCourseDesc(e.target.value)}
                   placeholder="Outline syllabus structure, historical lineages, and preflight requirements."
                   rows={3}
-                  className="w-full bg-white border border-gray-200 p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:border-yellow-500/20 font-sans"
+                  className="w-full bg-white border border-[var(--color-border-light)] p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:border-yellow-500/20 font-sans"
                   required
                 ></textarea>
               </div>
@@ -562,7 +562,7 @@ export default function GuruPortal({
                     type="number" 
                     value={coursePrice}
                     onChange={(e) => setCoursePrice(Number(e.target.value))}
-                    className="w-full bg-white border border-gray-200 p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:border-yellow-500/20"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:border-yellow-500/20"
                     required
                   />
                 </div>
@@ -571,7 +571,7 @@ export default function GuruPortal({
                   <select
                     value={courseDifficulty}
                     onChange={(e) => setCourseDifficulty(e.target.value as any)}
-                    className="w-full bg-white border border-gray-200 p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:border-yellow-500/20"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:border-yellow-500/20"
                   >
                     <option value="Beginner">Beginner level</option>
                     <option value="Intermediate">Intermediate scholar</option>
@@ -587,7 +587,7 @@ export default function GuruPortal({
                   onChange={(e) => setHighlightsText(e.target.value)}
                   placeholder="e.g. Learn traditional matchmaking formulas&#10;Comprehensive natal charts calculations handbook"
                   rows={2}
-                  className="w-full bg-white border border-gray-200 p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:border-yellow-500/20 font-sans"
+                  className="w-full bg-white border border-[var(--color-border-light)] p-3 rounded-lg text-xs sm:text-sm text-ink-black focus:outline-none focus:border-yellow-500/20 font-sans"
                 ></textarea>
               </div>
 
@@ -606,7 +606,7 @@ export default function GuruPortal({
                       <div 
                         key={tImg.name}
                         onClick={() => { setCourseThumbnail(tImg.url); setCustomThumbnail(''); }}
-                        className={`cursor-pointer rounded-lg overflow-hidden border-2 transition-all relative ${isActive ? 'border-yellow-500 shadow-none' : 'border-gray-200 hover:border-gray-300'}`}
+                        className={`cursor-pointer rounded-lg overflow-hidden border-2 transition-all relative ${isActive ? 'border-yellow-500 shadow-none' : 'border-[var(--color-border-light)] hover:border-[var(--color-border-light)]'}`}
                       >
                         <img src={tImg.url} className="h-16 w-full object-cover" />
                         <span className="absolute bottom-0 inset-x-0 bg-paper-whitelack/70 text-[9px] text-center text-ink-black py-0.5">{tImg.name}</span>
@@ -620,14 +620,14 @@ export default function GuruPortal({
                     value={customThumbnail}
                     onChange={(e) => setCustomThumbnail(e.target.value)}
                     placeholder="Or enter a custom image URL..."
-                    className="w-full bg-white border border-gray-200 p-2.5 rounded-lg text-xs text-ink-black focus:outline-none focus:border-yellow-500/20 mt-1.5"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-2.5 rounded-lg text-xs text-ink-black focus:outline-none focus:border-yellow-500/20 mt-1.5"
                   />
                 </div>
               </div>
 
               {/* Dynamic Chapters & Lecture Modules Builder */}
-              <div className="border-t border-gray-200 pt-5 space-y-6">
-                <div className="flex items-center justify-between border-b border-gray-200 pb-2">
+              <div className="border-t border-[var(--color-border-light)] pt-5 space-y-6">
+                <div className="flex items-center justify-between border-b border-[var(--color-border-light)] pb-2">
                   <span className="text-xs uppercase text-slate-gray font-mono font-bold block">Curriculum Chapters & Lessons Builder</span>
                   <button
                     type="button"
@@ -643,7 +643,7 @@ export default function GuruPortal({
                 ) : (
                   <div className="space-y-6">
                     {chapters.map((ch, chIdx) => (
-                      <div key={ch.id} className="bg-gray-50/60 border border-gray-200 rounded-lg p-4 space-y-4">
+                      <div key={ch.id} className="bg-gray-50/60 border border-[var(--color-border-light)] rounded-lg p-4 space-y-4">
                         <div className="flex items-center justify-between gap-3">
                           <div className="flex-1">
                             <label className="text-[9px] font-mono text-honey-gold font-bold uppercase tracking-wider block">Chapter {chIdx + 1} Title</label>
@@ -652,7 +652,7 @@ export default function GuruPortal({
                               value={ch.title}
                               onChange={(e) => handleChapterTitleChange(ch.id, e.target.value)}
                               placeholder="e.g. Chapter 01: Elements and Planets"
-                              className="w-full bg-gray-50 border border-gray-200 p-2 rounded-lg text-xs text-ink-black mt-1 focus:outline-none"
+                              className="w-full bg-gray-50 border border-[var(--color-border-light)] p-2 rounded-lg text-xs text-ink-black mt-1 focus:outline-none"
                               required
                             />
                           </div>
@@ -660,7 +660,7 @@ export default function GuruPortal({
                           <button
                             type="button"
                             onClick={() => handleRemoveChapter(ch.id)}
-                            className="px-2 py-2 bg-red-955/20 border border-red-900/30 text-burgundy hover:bg-red-900 hover:text-gray-900 rounded-lg text-[10px] self-end cursor-pointer"
+                            className="px-2 py-2 bg-red-955/20 border border-red-900/30 text-burgundy hover:bg-red-900 hover:text-[var(--color-text-heading)] rounded-lg text-[10px] self-end cursor-pointer"
                             title="Delete Chapter"
                           >
                             Remove
@@ -668,7 +668,7 @@ export default function GuruPortal({
                         </div>
 
                         {/* Modules in chapter */}
-                        <div className="pl-4 border-l border-gray-200 space-y-3">
+                        <div className="pl-4 border-l border-[var(--color-border-light)] space-y-3">
                           <div className="flex items-center justify-between">
                             <span className="text-[9px] uppercase font-mono text-slate-gray">Lecture Modules in Chapter {chIdx + 1}</span>
                             <button
@@ -685,7 +685,7 @@ export default function GuruPortal({
                           ) : (
                             <div className="space-y-3">
                               {ch.modules.map((mod, modIdx) => (
-                                <div key={mod.id} className="bg-gray-50/40 border border-gray-200 p-3 rounded-lg space-y-2">
+                                <div key={mod.id} className="bg-gray-50/40 border border-[var(--color-border-light)] p-3 rounded-lg space-y-2">
                                   <div className="flex items-center justify-between">
                                     <span className="text-[9px] font-mono text-gray-550">Lesson {chIdx + 1}.{modIdx + 1} Details</span>
                                     <button
@@ -704,7 +704,7 @@ export default function GuruPortal({
                                         value={mod.title}
                                         onChange={(e) => handleModuleChange(ch.id, mod.id, 'title', e.target.value)}
                                         placeholder="Lesson Title (e.g. 1.1 Intro to Astrology)"
-                                        className="w-full bg-white border border-gray-200 px-2.5 py-1.5 rounded-lg text-[10px] text-ink-black focus:outline-none"
+                                        className="w-full bg-white border border-[var(--color-border-light)] px-2.5 py-1.5 rounded-lg text-[10px] text-ink-black focus:outline-none"
                                         required
                                       />
                                     </div>
@@ -714,7 +714,7 @@ export default function GuruPortal({
                                         value={mod.durationSeconds / 60}
                                         onChange={(e) => handleModuleChange(ch.id, mod.id, 'durationSeconds', Number(e.target.value) * 60)}
                                         placeholder="Duration in mins"
-                                        className="w-full bg-white border border-gray-200 px-2.5 py-1.5 rounded-lg text-[10px] text-ink-black focus:outline-none font-mono"
+                                        className="w-full bg-white border border-[var(--color-border-light)] px-2.5 py-1.5 rounded-lg text-[10px] text-ink-black focus:outline-none font-mono"
                                         required
                                       />
                                     </div>
@@ -727,7 +727,7 @@ export default function GuruPortal({
                                         value={mod.videoUrl}
                                         onChange={(e) => handleModuleChange(ch.id, mod.id, 'videoUrl', e.target.value)}
                                         placeholder="Video Stream MP4 URL"
-                                        className="flex-1 bg-white border border-gray-200 px-2.5 py-1.5 rounded-lg text-[10px] text-ink-black focus:outline-none font-mono"
+                                        className="flex-1 bg-white border border-[var(--color-border-light)] px-2.5 py-1.5 rounded-lg text-[10px] text-ink-black focus:outline-none font-mono"
                                         required
                                       />
                                       <button
@@ -786,15 +786,15 @@ export default function GuruPortal({
           <div className="space-y-6">
             
             {/* Version control of drafts */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
               <span className="text-[9px] uppercase tracking-widest text-[#f97316] font-mono font-bold block">Draft Version Control Logs</span>
               
               <div className="space-y-3 text-xs">
-                <div className="p-3 bg-gray-50/40 rounded-lg border border-gray-200">
+                <div className="p-3 bg-gray-50/40 rounded-lg border border-[var(--color-border-light)]">
                   <span className="text-[10px] font-mono text-honey-gold font-bold block">V1.0 Initial Draft</span>
                   <p className="text-slate-gray text-[11px] leading-relaxed font-sans mt-1">Syllabus verified, basic video links linked properly inside modules.</p>
                 </div>
-                <div className="p-3 bg-gray-50/40 rounded-lg border border-gray-200">
+                <div className="p-3 bg-gray-50/40 rounded-lg border border-[var(--color-border-light)]">
                   <span className="text-[10px] font-mono text-gray-550 block">V1.1 Quiz Additions</span>
                   <p className="text-slate-gray text-[11px] leading-relaxed font-sans mt-1">Integrated 5 interactive checkout quiz checkpoints to verify student learning.</p>
                 </div>
@@ -802,7 +802,7 @@ export default function GuruPortal({
             </div>
 
             {/* Batch & Subject Builder */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
               <span className="text-[9px] uppercase tracking-widest text-[#f97316] font-mono font-bold block">Batch & Subject Builder</span>
               
               <div className="space-y-3 text-xs">
@@ -812,7 +812,7 @@ export default function GuruPortal({
                     placeholder="New Cohort Batch Name..."
                     value={newBatch}
                     onChange={(e) => setNewBatch(e.target.value)}
-                    className="w-full bg-white border border-gray-200 p-2 rounded text-[11px] text-ink-black focus:outline-none"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-2 rounded text-[11px] text-ink-black focus:outline-none"
                   />
                   <button
                     onClick={() => {
@@ -827,13 +827,13 @@ export default function GuruPortal({
                   </button>
                 </div>
 
-                <div className="space-y-1 pt-2 border-t border-gray-200/65">
+                <div className="space-y-1 pt-2 border-t border-[var(--color-border-light)]/65">
                   <input 
                     type="text" 
                     placeholder="New Subject Category..."
                     value={newSubject}
                     onChange={(e) => setNewSubject(e.target.value)}
-                    className="w-full bg-white border border-gray-200 p-2 rounded text-[11px] text-ink-black focus:outline-none"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-2 rounded text-[11px] text-ink-black focus:outline-none"
                   />
                   <button
                     onClick={() => {
@@ -851,7 +851,7 @@ export default function GuruPortal({
             </div>
 
             {/* Assignments & Quiz Builder */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 space-y-4">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 space-y-4">
               <span className="text-[9px] uppercase tracking-widest text-[#f97316] font-mono font-bold block">Assignment & Quiz Builder</span>
               
               <div className="space-y-3 text-xs">
@@ -862,14 +862,14 @@ export default function GuruPortal({
                     placeholder="New Assignment Title..."
                     value={newAssignTitle}
                     onChange={(e) => setNewAssignTitle(e.target.value)}
-                    className="w-full bg-white border border-gray-200 p-2 rounded text-[11px] text-ink-black focus:outline-none"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-2 rounded text-[11px] text-ink-black focus:outline-none"
                   />
                   <input 
                     type="text" 
                     placeholder="Deadline e.g. July 5, 2026..."
                     value={newAssignDeadline}
                     onChange={(e) => setNewAssignDeadline(e.target.value)}
-                    className="w-full bg-white border border-gray-200 p-2 rounded text-[11px] text-ink-black focus:outline-none"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-2 rounded text-[11px] text-ink-black focus:outline-none"
                   />
                   <button
                     onClick={() => {
@@ -886,21 +886,21 @@ export default function GuruPortal({
                 </div>
 
                 {/* Question Bank Manager */}
-                <div className="space-y-1 pt-2 border-t border-gray-200/65">
+                <div className="space-y-1 pt-2 border-t border-[var(--color-border-light)]/65">
                   <label className="text-[9px] font-mono text-slate-gray">Add to Question Bank Pool:</label>
                   <input 
                     type="text" 
                     placeholder="Vedic Multiple-Choice Question..."
                     value={newQuizQ}
                     onChange={(e) => setNewQuizQ(e.target.value)}
-                    className="w-full bg-white border border-gray-200 p-2 rounded text-[11px] text-ink-black focus:outline-none"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-2 rounded text-[11px] text-ink-black focus:outline-none"
                   />
                   <input 
                     type="text" 
                     placeholder="Correct Choice answer..."
                     value={newQuizA}
                     onChange={(e) => setNewQuizA(e.target.value)}
-                    className="w-full bg-white border border-gray-200 p-2 rounded text-[11px] text-ink-black focus:outline-none"
+                    className="w-full bg-white border border-[var(--color-border-light)] p-2 rounded text-[11px] text-ink-black focus:outline-none"
                   />
                   <button
                     onClick={() => {
@@ -918,7 +918,7 @@ export default function GuruPortal({
             </div>
 
             {/* Sandbox moderation guidelines */}
-            <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 p-5 rounded-lg space-y-3">
+            <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] p-5 rounded-lg space-y-3">
               <span className="text-[9px] uppercase tracking-wider text-slate-gray font-mono block font-bold">Draft approvals guidelines</span>
               <p className="text-xs text-ink-black font-sans leading-relaxed">
                 Ensure draft courses contain high-contrast markdown outline elements and complete traditional explanations. Super administrators evaluate drafts within 24 hours of submission.
@@ -937,7 +937,7 @@ export default function GuruPortal({
           <div className="lg:col-span-2 space-y-6">
             
             {satsangActive ? (
-              <div className="bg-gray-50 border border-[var(--color-occult-purple)]/20 rounded-lg overflow-hidden shadow-none relative">
+              <div className="bg-gray-50 border border-[var(--color-gold-primary)]/20 rounded-lg overflow-hidden shadow-none relative">
                 
                 {/* Simulated Webcam Board Stream */}
                 <div className="aspect-video w-full bg-paper-whitelack/95 flex flex-col items-center justify-center relative p-6">
@@ -946,10 +946,10 @@ export default function GuruPortal({
                   
                   <div className="text-center z-10 space-y-4 max-w-md">
                     <Radio className="w-12 h-12 text-[#eab308] mx-auto animate-bounce" />
-                    <span className="px-3 py-1 bg-rose-600 border border-rose-500 text-gray-900 rounded-full text-[10px] font-bold uppercase tracking-widest animate-pulse select-none">
+                    <span className="px-3 py-1 bg-rose-600 border border-rose-500 text-[var(--color-text-heading)] rounded-full text-[10px] font-bold uppercase tracking-widest animate-pulse select-none">
                       ● TRANSMITTING LIVE SATSANG STREAM
                     </span>
-                    <h4 className="text-sm sm:text-base font-black font-sans text-gray-900">Daily Discourse: Srimad Bhagavad Gita Chapter 2 Analysis</h4>
+                    <h4 className="text-sm sm:text-base font-black font-sans text-[var(--color-text-heading)]">Daily Discourse: Srimad Bhagavad Gita Chapter 2 Analysis</h4>
                     
                     <div className="font-mono text-[9.5px] text-slate-gray">
                       AUDIO CHANNELS: ACTIVE STEREOS | ENROLLED ATTENDEES: 32 GATHERED
@@ -978,7 +978,7 @@ export default function GuruPortal({
                     </button>
                     <button 
                       onClick={stopSatsangChannel}
-                      className="px-4 py-2 bg-rose-600 hover:bg-rose-500 text-gray-900 font-sans font-bold text-[10px] uppercase rounded-lg cursor-pointer"
+                      className="px-4 py-2 bg-rose-600 hover:bg-rose-500 text-[var(--color-text-heading)] font-sans font-bold text-[10px] uppercase rounded-lg cursor-pointer"
                     >
                       Archive and Close satsang
                     </button>
@@ -988,7 +988,7 @@ export default function GuruPortal({
 
               </div>
             ) : (
-              <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 p-12 rounded-lg text-center space-y-4">
+              <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] p-12 rounded-lg text-center space-y-4">
                 <Radio className="w-12 h-12 text-slate-gray mx-auto" />
                 <h4 className="font-sans text-base text-ink-black">Live Spiritual Satsang is closed at present.</h4>
                 <p className="text-xs text-slate-gray max-w-md mx-auto">Open streaming audio channels to interact directly with current class shishyas, run query polls, and see comments live.</p>
@@ -1006,15 +1006,15 @@ export default function GuruPortal({
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 
                 {/* Active Poll status details */}
-                <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 p-5 rounded-lg">
-                  <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-bold mb-3 border-b border-gray-200 pb-2">Active Satsang Poll Status</h4>
+                <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] p-5 rounded-lg">
+                  <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-bold mb-3 border-b border-[var(--color-border-light)] pb-2">Active Satsang Poll Status</h4>
                   <div className="space-y-3 text-xs">
                     <div>
                       <div className="flex justify-between font-sans text-[11px] mb-1 text-ink-black">
                         <span>Mandala 10 (Chanting source option)</span>
                         <span className="font-black font-mono text-honey-gold">{satsangPollVotes.opt1} votes</span>
                       </div>
-                      <div className="w-full bg-white h-2 rounded-full overflow-hidden border border-gray-200">
+                      <div className="w-full bg-white h-2 rounded-full overflow-hidden border border-[var(--color-border-light)]">
                         <div className="bg-amber-500 h-full rounded-full" style={{ width: `${(satsangPollVotes.opt1 / satsangPollVotes.total) * 100}%` }}></div>
                       </div>
                     </div>
@@ -1022,11 +1022,11 @@ export default function GuruPortal({
                 </div>
 
                 {/* Simulated Attendance */}
-                <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 p-5 rounded-lg">
-                  <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-bold mb-3 border-b border-gray-200 pb-2">Gathered Shishyas (Lineage Scholars)</h4>
+                <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] p-5 rounded-lg">
+                  <h4 className="text-xs uppercase text-slate-gray font-mono tracking-wider font-bold mb-3 border-b border-[var(--color-border-light)] pb-2">Gathered Shishyas (Lineage Scholars)</h4>
                   <div className="flex flex-wrap gap-2">
                     {['Maithili S.', 'Ashif A.', 'Rohan S.', 'Devendra P.', 'Komal C.', 'Inder J.'].map((sh, id) => (
-                      <span key={id} className="text-[10px] font-mono px-2.5 py-1 bg-white border border-gray-200 rounded-lg text-ink-black">
+                      <span key={id} className="text-[10px] font-mono px-2.5 py-1 bg-white border border-[var(--color-border-light)] rounded-lg text-ink-black">
                         👤 {sh}
                       </span>
                     ))}
@@ -1039,14 +1039,14 @@ export default function GuruPortal({
           </div>
 
           {/* Satsang Live Scholar Comments Panel - 1/3 width */}
-          <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-4 flex flex-col justify-between h-[450px]">
-            <div className="border-b border-gray-200 pb-2.5">
+          <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-4 flex flex-col justify-between h-[450px]">
+            <div className="border-b border-[var(--color-border-light)] pb-2.5">
               <h4 className="text-xs uppercase text-[#eab308] font-mono tracking-wider font-extrabold">Shishyas Satsang Dialogue</h4>
             </div>
 
             <div className="flex-1 overflow-y-auto space-y-3 my-4 pr-1 custom-scrollbar text-xs">
               {liveComments.map(c => (
-                <div key={c.id} className="bg-white/50 p-2.5 rounded-lg border border-gray-200">
+                <div key={c.id} className="bg-white/50 p-2.5 rounded-lg border border-[var(--color-border-light)]">
                   <div className="flex items-center space-x-1.5 font-bold font-sans mb-1 text-[var(--color-occult-magenta)] text-[10px]">
                     <img src={c.avatar} className="w-5 h-5 rounded-full object-cover" />
                     <span>{c.sender}</span>
@@ -1056,13 +1056,13 @@ export default function GuruPortal({
               ))}
             </div>
 
-            <form onSubmit={handlePostSatsangComment} className="flex gap-2 border-t border-gray-200 pt-3">
+            <form onSubmit={handlePostSatsangComment} className="flex gap-2 border-t border-[var(--color-border-light)] pt-3">
               <input 
                 type="text" 
                 value={newSatsangComment}
                 onChange={(e) => setNewSatsangComment(e.target.value)}
                 placeholder="Send wisdom statement as Guru ..."
-                className="flex-1 bg-white border border-gray-200 p-2.5 rounded-lg text-xs font-sans focus:outline-none focus:border-yellow-500/20"
+                className="flex-1 bg-white border border-[var(--color-border-light)] p-2.5 rounded-lg text-xs font-sans focus:outline-none focus:border-yellow-500/20"
                 disabled={!satsangActive}
               />
               <button 
@@ -1079,17 +1079,17 @@ export default function GuruPortal({
       )}
 
       {guruTab === 'retention' && (
-        <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 sm:p-6 space-y-6">
-          <div className="border-b border-gray-200/65 pb-4 max-w-xl space-y-1.5 text-center md:text-left">
-            <h3 className="text-base sm:text-lg font-bold font-sans text-gray-900">Student Retention & Low-Engagement Alerter</h3>
+        <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 sm:p-6 space-y-6">
+          <div className="border-b border-[var(--color-border-light)]/65 pb-4 max-w-xl space-y-1.5 text-center md:text-left">
+            <h3 className="text-base sm:text-lg font-bold font-sans text-[var(--color-text-heading)]">Student Retention & Low-Engagement Alerter</h3>
             <p className="text-xs text-slate-gray font-sans leading-relaxed">
               Vedic discipline requires compassionate supervision. Track shishyas' course progress and immediately identify stagnating seekers to prompt counselor assistance.
             </p>
           </div>
 
-          <div className="overflow-x-auto shadow-none rounded-lg border border-gray-200">
+          <div className="overflow-x-auto shadow-none rounded-lg border border-[var(--color-border-light)]">
             <table className="w-full text-left text-xs font-sans">
-              <thead className="bg-white/80 font-mono text-[9px] uppercase tracking-wider text-slate-gray border-b border-gray-200">
+              <thead className="bg-white/80 font-mono text-[9px] uppercase tracking-wider text-slate-gray border-b border-[var(--color-border-light)]">
                 <tr>
                   <th className="p-3.5">Seeker Name</th>
                   <th className="p-3.5">Course Understudy</th>
@@ -1144,13 +1144,13 @@ export default function GuruPortal({
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 animate-in hover:border-box">
           
           {/* Main List of course inquiries - 2/3 width */}
-          <div className="lg:col-span-2 bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 sm:p-6 space-y-6">
-            <h3 className="text-base sm:text-lg font-bold font-sans text-gray-900">Course Queries Moderator Panel</h3>
+          <div className="lg:col-span-2 bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 sm:p-6 space-y-6">
+            <h3 className="text-base sm:text-lg font-bold font-sans text-[var(--color-text-heading)]">Course Queries Moderator Panel</h3>
             <p className="text-xs text-slate-gray font-sans leading-relaxed">Seekers drop deep technical questions on your specific curriculum chapters. Resolve these queries clearly to elevate student satisfaction score lines.</p>
 
             <div className="space-y-4">
               {myCourseQueries.map(th => (
-                <div key={th.id} className="bg-white/50 p-4 rounded-lg border border-gray-200 space-y-3 text-xs text-left">
+                <div key={th.id} className="bg-white/50 p-4 rounded-lg border border-[var(--color-border-light)] space-y-3 text-xs text-left">
                   <div className="flex items-center justify-between text-[11px] text-slate-gray font-mono">
                     <span className="font-bold text-[#eab308] font-sans">{th.authorName} (Scholars)</span>
                     <span>{new Date(th.createdAt).toLocaleDateString()}</span>
@@ -1173,12 +1173,12 @@ export default function GuruPortal({
                     </div>
                   )}
 
-                  <div className="flex gap-2 pt-2 border-t border-gray-200/60">
+                  <div className="flex gap-2 pt-2 border-t border-[var(--color-border-light)]/60">
                     <input 
                       type="text" 
                       id={`query-reply-${th.id}`}
                       placeholder="Comment with Vedic wisdom comments or instructions..."
-                      className="flex-1 bg-white border border-gray-200 p-2 rounded-lg text-xs text-ink-black focus:outline-none"
+                      className="flex-1 bg-white border border-[var(--color-border-light)] p-2 rounded-lg text-xs text-ink-black focus:outline-none"
                     />
                     <button 
                       onClick={() => {
@@ -1203,7 +1203,7 @@ export default function GuruPortal({
           </div>
 
           {/* Right panel moderation policies - 1/3 width */}
-          <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-5 h-fit space-y-4">
+          <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-5 h-fit space-y-4">
             <span className="text-[9px] uppercase tracking-widest text-[#f97316] font-mono font-bold block">Sanatana Lineage Guidelines</span>
             <p className="text-xs text-slate-gray leading-relaxed font-sans">
               Provide answers rooted directly in traditional scriptures commentaries (Advaita, Upanisadic, or Sidereal Parashari coordinates charts). Maintain professional traditional reverence. Avoid abbreviated shortcuts.
@@ -1214,14 +1214,14 @@ export default function GuruPortal({
       )}
 
       {guruTab === 'analytics-ai' && (
-        <div className="bg-white shadow-sm border border-gray-100 border border-gray-200 rounded-lg p-6 space-y-6 relative overflow-hidden">
+        <div className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] rounded-lg p-6 space-y-6 relative overflow-hidden">
           <ThreeCelestialCanvas color="#ca8a04" particleCount={50} className="absolute inset-0 opacity-15 pointer-events-none" />
           
-          <div className="relative z-10 border-b border-gray-200/60 pb-4 max-w-xl">
+          <div className="relative z-10 border-b border-[var(--color-border-light)]/60 pb-4 max-w-xl">
             <span className="px-2.5 py-0.5 bg-yellow-500/10 border border-yellow-500/15 rounded-full text-[9px] font-bold text-yellow-400 uppercase tracking-widest font-mono">
               AI Intelligent Advisory Engine
             </span>
-            <h3 className="text-lg font-bold font-sans text-gray-900 mt-1.5">Intelligent Watch Curves and Sales recommendations</h3>
+            <h3 className="text-lg font-bold font-sans text-[var(--color-text-heading)] mt-1.5">Intelligent Watch Curves and Sales recommendations</h3>
             <p className="text-xs text-slate-gray font-sans leading-relaxed mt-1">Our server-side AI analyzes student engagement intervals, quiz score rates, and forum comments to draft recommendations for course revisions.</p>
           </div>
 
@@ -1257,7 +1257,7 @@ export default function GuruPortal({
 
           </div>
 
-          <div className="relative z-10 bg-gray-50/40 p-4 rounded-lg border border-gray-200 max-w-lg mx-auto text-center font-sans text-xs text-slate-gray">
+          <div className="relative z-10 bg-gray-50/40 p-4 rounded-lg border border-[var(--color-border-light)] max-w-lg mx-auto text-center font-sans text-xs text-slate-gray">
             Intelligent recommendations recalculate automatically at Present Brahma Muhurta.
           </div>
 
