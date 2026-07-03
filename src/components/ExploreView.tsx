@@ -166,6 +166,7 @@ export function ExploreView({ courses, onCourseClick, cart, onAddToCart }: Explo
                   <img 
                     src={course.thumbnail} 
                     alt={course.title} 
+                    loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" 
                   />
                   {/* Badges */}
@@ -249,7 +250,7 @@ export function ExploreView({ courses, onCourseClick, cart, onAddToCart }: Explo
            {/* Meditating Figure Overlay */}
            <div className="absolute left-0 bottom-0 opacity-40 md:opacity-100 pointer-events-none mix-blend-screen h-[250px] w-[250px]">
              {/* Using a placeholder SVG or img for the silhouette */}
-             <img src="/vedic_scholar_hero.png" alt="Guidance" className="w-full h-full object-cover object-top opacity-50 grayscale" />
+             <img src="/vedic_scholar_hero.png" alt="Guidance" loading="lazy" className="w-full h-full object-cover object-top opacity-50 grayscale" />
            </div>
            
            <div className="relative z-10 md:ml-48 lg:ml-64 mb-6 md:mb-0 text-center md:text-left flex-1">

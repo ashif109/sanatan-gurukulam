@@ -625,6 +625,7 @@ export default function AdminPanel({ courses, setCourses, currentUser, setCurren
                             <img
                               src={u.avatarUrl}
                               alt={u.name}
+                              loading="lazy"
                               className="w-10 h-10 rounded-full border border-bone object-cover shrink-0"
                               referrerPolicy="no-referrer"
                             />

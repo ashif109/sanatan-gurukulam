@@ -377,7 +377,7 @@ console.log(joinSandhi("देव", "इन्द्र")); // Devendra`);
                 {courses.slice(0, 2).map(c => (
                   <div key={c.id} className="bg-white shadow-sm border border-[var(--color-border-light)] border border-[var(--color-border-light)] hover:border-[var(--color-border-light)] rounded-lg overflow-hidden transition-all duration-300 flex flex-col group h-full">
                     <div className="relative h-28 overflow-hidden">
-                      <img src={c.thumbnail} className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" referrerPolicy="no-referrer" />
+                      <img src={c.thumbnail} alt={`${c.title} thumbnail`} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition-all duration-500" referrerPolicy="no-referrer" />
                       <div className="absolute inset-0 bg-gradient-to-t from-[#11131c] via-transparent to-transparent"></div>
                       <span className="absolute top-2.5 right-2.5 bg-orange-950/80 border border-[var(--color-border-light)] text-slate-gray text-[8px] font-mono tracking-widest uppercase px-2 py-0.5 rounded-md font-semibold select-none">
                         {c.category}

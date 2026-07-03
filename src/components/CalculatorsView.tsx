@@ -168,7 +168,7 @@ export function CalculatorsView({ onNavigate }: CalculatorsViewProps) {
               <div className={`relative h-64 w-full overflow-hidden ${calc.bg} p-6 flex items-center justify-center`}>
                 {/* Fallback image styling for premium feel */}
                 <div className="absolute inset-0 opacity-60 mix-blend-overlay group-hover:scale-110 transition-transform duration-700">
-                  <img src={calc.image} alt={calc.title} className="w-full h-full object-cover" />
+                  <img src={calc.image} alt={calc.title} loading="lazy" className="w-full h-full object-cover" />
                 </div>
                 <div className="absolute top-4 left-4 bg-gradient-to-r from-orange-500 to-amber-500 text-white text-[10px] font-bold px-3 py-1.5 rounded-full uppercase tracking-wider shadow-md backdrop-blur-md z-10">
                   {calc.badge}
@@ -272,11 +272,11 @@ export function CalculatorsView({ onNavigate }: CalculatorsViewProps) {
         <div className="bg-gradient-to-r from-[#B46714] via-[#D4A017] to-[#F59E0B] rounded-[32px] p-8 lg:p-12 flex flex-col md:flex-row items-center justify-between relative overflow-hidden text-white shadow-2xl min-h-[220px]">
           {/* Meditating Figure Overlay */}
           <div className="absolute left-0 bottom-0 opacity-40 mix-blend-overlay h-[300px] w-[300px] pointer-events-none">
-            <img src="/bg%20image.png" alt="Decoration" className="w-full h-full object-cover" />
+            <img src="/bg%20image.png" alt="Decoration" loading="lazy" className="w-full h-full object-cover" />
           </div>
 
           <div className="absolute top-0 right-0 opacity-30 mix-blend-overlay h-full w-[400px] pointer-events-none">
-            <img src="/bg%20image.png" alt="Decoration" className="w-full h-full object-cover" />
+            <img src="/bg%20image.png" alt="Decoration" loading="lazy" className="w-full h-full object-cover" />
           </div>
 
           <div className="relative z-10 flex-1 md:pr-10 text-center md:text-left mb-8 md:mb-0">

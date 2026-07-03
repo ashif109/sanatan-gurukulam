@@ -179,6 +179,7 @@ export default function GurusView({ currentUser, onAddNotification }: GurusViewP
                     <img
                       src={guru.avatar}
                       alt={guru.name}
+                      loading="lazy"
                       className="w-12 h-12 rounded-full border border-[var(--color-border-light)] object-cover shrink-0"
                     />
                     <div className="truncate">

@@ -178,7 +178,7 @@ export default function HomeView({ onNavigate, language }: HomeViewProps) {
             <Card key={course.id} className="flex flex-col h-full hover:-translate-y-1 transition-transform duration-300">
               {/* Image Header */}
               <div className="relative h-48 w-full shrink-0 p-2">
-                <img src={course.image} alt={course.title} className="w-full h-full object-cover rounded-xl" />
+                <img src={course.image} alt={course.title} loading="lazy" className="w-full h-full object-cover rounded-xl" />
                 {course.tag && (
                   <div className="absolute top-4 left-4">
                     <Badge variant={course.tag === 'Basic' ? 'basic' : 'advanced'}>{course.tag}</Badge>
@@ -217,7 +217,7 @@ export default function HomeView({ onNavigate, language }: HomeViewProps) {
           {webinars.slice(0, 3).map(webinar => (
             <Card key={webinar.id} className="flex flex-col hover:-translate-y-1 transition-transform duration-300">
               <div className="relative h-48 w-full p-2 pb-0">
-                <img src={webinar.image} alt={webinar.title} className="w-full h-full object-cover rounded-xl" />
+                <img src={webinar.image} alt={webinar.title} loading="lazy" className="w-full h-full object-cover rounded-xl" />
                 <div className="absolute top-4 left-4">
                   <Badge variant="live">LIVE</Badge>
                 </div>
