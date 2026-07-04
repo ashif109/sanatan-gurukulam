@@ -135,7 +135,7 @@ export default function HomeView({ onNavigate, language }: HomeViewProps) {
           {/* Image / Visual Column (Spans 6 cols) */}
           <div className="relative mt-[var(--space-5)] lg:mt-0 lg:col-span-6 flex justify-center items-center h-full min-h-[400px] w-full min-w-0">
             <div className="w-full h-full min-h-[450px] bg-white rounded-[var(--radius-lg)] shadow-2xl relative overflow-hidden group">
-               <img src="public/hero imagev.jpeg" alt="Mentor teaching astrology" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+               <img src="/hero imagev.jpeg" alt="Mentor teaching astrology" className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
                <div className="absolute inset-0 bg-gradient-to-t from-[#140A28]/80 to-transparent"></div>
                <div className="absolute bottom-6 left-6 right-6">
                  <div className="bg-white/20 backdrop-blur-md rounded-xl p-4 border border-white/20 shadow-lg">
