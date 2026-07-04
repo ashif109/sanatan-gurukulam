@@ -75,12 +75,13 @@ export function CalculatorsView({ onNavigate }: CalculatorsViewProps) {
       <section className="relative w-full h-[550px] lg:h-[600px] bg-[#FAF3E6] flex flex-col justify-center overflow-hidden border-b border-[var(--color-border-light)]">
         <div className="absolute inset-0 z-0 flex justify-end">
           <div
-            className="w-full lg:w-[60%] h-full bg-cover bg-center mix-blend-multiply opacity-70 lg:opacity-100"
-            style={{
-              backgroundImage: 'url("/bg%20image.png")',
-              maskImage: 'linear-gradient(to right, transparent, black 40%)',
-              WebkitMaskImage: 'linear-gradient(to right, transparent, black 40%)'
-            }}
+            className="w-full relative overflow-hidden bg-[var(--color-cream-bg)] -mt-30"
+        style={{
+          backgroundImage: 'linear-gradient(to right, rgba(253, 247, 236, 0.95) 0%, rgba(253, 247, 236, 0.7) 50%, rgba(253, 247, 236, 0.1) 100%), url("/bg%20image.png")',
+          backgroundSize: 'cover',
+          backgroundPosition: 'center right',
+          backgroundRepeat: 'no-repeat'
+        }}
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-r from-[#FAF3E6] via-[#FAF3E6]/95 to-transparent z-0"></div>

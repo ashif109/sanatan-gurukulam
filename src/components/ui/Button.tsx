@@ -28,19 +28,19 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     },
     ref
   ) => {
-    const baseStyles = 'inline-flex items-center justify-center rounded-full font-semibold transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2';
+    const baseStyles = 'inline-flex items-center justify-center rounded-[10px] font-semibold transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 active:scale-[0.98] min-h-[44px] min-w-[44px]';
     
     const variants = {
-      primary: 'bg-[var(--color-gold-primary)] text-white hover:bg-[var(--color-gold-hover)] shadow-sm focus:ring-[var(--color-gold-primary)]',
-      secondary: 'bg-[var(--color-dark-brown)] text-white hover:bg-black focus:ring-[var(--color-dark-brown)]',
-      outline: 'border border-[var(--color-dark-brown)] bg-transparent text-[var(--color-text-heading)] hover:bg-black/5 focus:ring-[var(--color-dark-brown)]',
-      ghost: 'bg-transparent text-[var(--color-text-body)] hover:bg-black/5 hover:text-[var(--color-text-heading)] focus:ring-gray-200',
+      primary: 'bg-[var(--color-purple-primary)] text-white hover:bg-[var(--color-purple-hover)] hover:shadow-md focus-visible:ring-[var(--color-purple-primary)]',
+      secondary: 'bg-[var(--color-gold-primary)] text-white hover:bg-[var(--color-gold-hover)] hover:shadow-md focus-visible:ring-[var(--color-gold-primary)]',
+      outline: 'border border-[var(--color-purple-primary)] bg-transparent text-[var(--color-purple-primary)] hover:bg-[var(--color-purple-primary)] hover:text-white focus-visible:ring-[var(--color-purple-primary)]',
+      ghost: 'bg-transparent text-[var(--color-text-body)] hover:bg-black/5 hover:text-[var(--color-text-heading)] focus-visible:ring-gray-200',
     };
 
     const sizes = {
-      sm: 'px-3 py-1.5 text-sm',
-      md: 'px-5 py-2.5 text-sm',
-      lg: 'px-8 py-3.5 text-base',
+      sm: 'px-4 py-2 text-sm',
+      md: 'px-6 py-2.5 text-base',
+      lg: 'px-8 py-3 text-lg',
     };
 
     const classes = [

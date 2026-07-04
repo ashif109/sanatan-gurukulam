@@ -60,7 +60,7 @@ export function ExploreView({ courses, onCourseClick, cart, onAddToCart }: Explo
     <div className="w-full bg-[var(--color-cream-bg)] min-h-screen pb-20 font-sans">
       
       {/* 1. Hero Banner */}
-      <section className="relative w-full h-[400px] lg:h-[500px] bg-[#FAF3E6] flex items-center overflow-hidden border-b border-[var(--color-border-light)]">
+      <section className="relative w-full h-[400px] lg:h-[500px] bg-[var(--color-cream-bg)] flex items-center overflow-hidden border-b border-[var(--color-border-light)]">
         <div className="absolute inset-0 z-0 flex justify-end">
            <div 
              className="w-full lg:w-2/3 h-full bg-cover bg-center mix-blend-multiply opacity-60 lg:opacity-100" 
@@ -71,9 +71,9 @@ export function ExploreView({ courses, onCourseClick, cart, onAddToCart }: Explo
              }}
            />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-r from-[#FAF3E6] via-[#FAF3E6]/90 to-transparent z-0"></div>
+        <div className="absolute inset-0 bg-gradient-to-r from-[var(--color-cream-bg)] via-[var(--color-cream-bg)]/90 to-transparent z-0"></div>
         
-        <div className=" mx-auto px-6 relative z-10 w-full pt-10">
+        <div className="w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10 pt-[var(--space-4)]">
           <div className="max-w-xl">
             <h3 className="text-[var(--color-gold-primary)] font-bold tracking-widest text-sm uppercase mb-4">
               OUR COURSES
@@ -105,7 +105,7 @@ export function ExploreView({ courses, onCourseClick, cart, onAddToCart }: Explo
       </section>
 
       {/* 2. Category Tabs */}
-      <div className="  mx-auto px-6 relative z-20 -mt-12">
+      <div className="w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-20 -mt-12">
         <div className="bg-white/90 backdrop-blur-xl rounded-2xl shadow-[0_8px_30px_-12px_rgba(0,0,0,0.12)] border border-white/40 p-2 flex overflow-x-auto gap-2 no-scrollbar snap-x snap-mandatory scroll-smooth">
           {CATEGORY_TABS.map((cat, idx) => (
             <button 
@@ -127,7 +127,7 @@ export function ExploreView({ courses, onCourseClick, cart, onAddToCart }: Explo
       </div>
 
       {/* 3. Filters & Grid Controls */}
-      <section className="  mx-auto px-6 mt-16 mb-8">
+      <section className="w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 mt-[var(--space-6)] mb-[var(--space-4)]">
         <h2 className="text-3xl font-serif font-bold text-[var(--color-text-heading)] mb-8">Explore Our Courses</h2>
         
         <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 mb-8">
@@ -159,13 +159,13 @@ export function ExploreView({ courses, onCourseClick, cart, onAddToCart }: Explo
               <div 
                 key={course.id} 
                 onClick={() => onCourseClick(course)}
-                className="bg-white rounded-2xl border border-[var(--color-border-light)] overflow-hidden hover:shadow-xl transition-shadow cursor-pointer flex flex-col group"
+                className="bg-[var(--color-card-white)] rounded-[var(--radius-md)] border border-[var(--color-border-light)] shadow-[var(--shadow-sm)] hover:shadow-[var(--shadow-md)] transition-all duration-300 hover:-translate-y-1 overflow-hidden cursor-pointer flex flex-col group"
               >
                 {/* Thumbnail Area */}
                 <div className="relative h-48 w-full overflow-hidden">
                   <img 
                     src={course.thumbnail} 
-                    alt={course.title} 
+                    alt="[PLACEHOLDER: course image]" 
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" 
                   />
@@ -227,7 +227,7 @@ export function ExploreView({ courses, onCourseClick, cart, onAddToCart }: Explo
       </section>
 
       {/* 5. Features Strip */}
-      <section className="  mx-auto px-6 mt-16 mb-16">
+      <section className="w-full max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 mt-[var(--space-6)] mb-[var(--space-6)]">
         <div className="bg-[#FAF3E6] border border-[#f0e4cf] rounded-2xl p-6 lg:p-8 flex flex-col md:flex-row flex-wrap justify-between gap-6 lg:gap-4 relative overflow-hidden shadow-sm">
            {FEATURES.map((feature, idx) => (
              <div key={idx} className="flex items-center gap-4 z-10 flex-1 min-w-[200px]">

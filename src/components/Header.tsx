@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ShoppingCart, Menu, X, Globe, ChevronDown, User, Search, Moon, Sun, ArrowRight, Gift, Clock } from 'lucide-react';
+import { ShoppingCart, Menu, X, Globe, ChevronDown, User, Search, Moon, Sun, ArrowRight, Gift, Clock, Sparkles } from 'lucide-react';
 import { UserProfile, Notification } from '../types';
 import { useAuthStore } from '../store/authStore';
 import { Language, t } from '../localization';
@@ -34,7 +34,16 @@ export default function Header({
   onToggleTheme
 }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const { openAuthModal } = useAuthStore();
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 20);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   const isCalculatorTab = ['jyotish', 'astrology-kundli', 'astrology-planetary', 'astrology-panchang', 'numerology', 'ram-shalaka', 'tarot', 'calculators'].includes(activeTab);
 
@@ -94,21 +103,24 @@ export default function Header({
       </div>
 
       {/* Main Navbar */}
-      <div className="w-full mx-auto px-6 h-[80px] flex items-center justify-between bg-white border-b border-[var(--color-border-light)] shadow-sm">
+      <div className={`w-full mx-auto px-6 h-[80px] flex items-center justify-between transition-all duration-300 ${isScrolled ? 'bg-[rgba(255,255,255,0.85)] backdrop-blur-[16px] shadow-[var(--shadow-md)] border-b border-transparent' : 'bg-[var(--color-card-white)] border-b border-[var(--color-border-light)]'}`}>
 
         {/* Brand Logo */}
         <div
           onClick={() => onNavigate('home')}
-          className="flex items-center space-x-3 cursor-pointer"
+          className="flex items-center space-x-3 cursor-pointer shrink-0"
         >
           <div className="flex flex-col items-center">
-            <span className="text-2xl font-serif font-bold text-[var(--color-text-heading)] leading-tight tracking-tight">Sanatan<span className="text-[var(--color-gold-primary)]">Gurukulam</span></span>
+            <span className="text-2xl font-serif font-bold text-[var(--color-text-heading)] leading-tight tracking-tight flex items-center gap-1">
+              <Sparkles className="w-5 h-5 text-[var(--color-gold-primary)]" />
+              Sanatan<span className="text-[var(--color-gold-primary)]">Gurukulam</span>
+            </span>
             <span className="text-[9px] uppercase tracking-[0.2em] text-[var(--color-text-body)] mt-0.5">Rise To The Elite</span>
           </div>
         </div>
 
         {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center space-x-6 lg:space-x-8 h-full">
+        <nav className="hidden lg:flex items-center space-x-4 xl:space-x-8 h-full">
           <button onClick={() => onNavigate('home')} className={navBtnClass(activeTab === 'home')}>
             About Us
           </button>
@@ -164,7 +176,7 @@ export default function Header({
         </nav>
 
         {/* Right Actions */}
-        <div className="flex items-center space-x-3 lg:space-x-4">
+        <div className="flex items-center space-x-3 lg:space-x-4 shrink-0">
 
           <button className="hidden sm:flex items-center justify-center w-10 h-10 rounded-full border border-[var(--color-border-light)] text-[var(--color-text-heading)] hover:bg-gray-50 transition-colors">
             <Search className="w-4 h-4" />

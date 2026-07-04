@@ -831,7 +831,7 @@ export default function App() {
 
 
       {/* Main Container */}
-      <main className={`flex-1 w-full ${activeTab !== 'home' ? '  mx-auto px-4 py-8 sm:px-6' : ''}`}>
+      <main className={`flex-1 w-full ${!['home', 'calculators', 'explore'].includes(activeTab) ? ' mx-auto px-4 py-8 sm:px-6' : ''}`}>
         <Suspense fallback={<div className="flex justify-center items-center min-h-[60vh]"><div className="animate-spin rounded-full h-12 w-12 border-b-2 border-t-2 border-[var(--color-gold-primary)]"></div></div>}>
         {/* VIEW 0: SACRED HOME LANDING EXPERIENCE */}
         {activeTab === 'home' && (
