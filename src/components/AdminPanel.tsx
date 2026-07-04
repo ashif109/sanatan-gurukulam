@@ -99,21 +99,29 @@ export default function AdminPanel({ courses, setCourses, currentUser, setCurren
   const fetchData = async () => {
     setLoading(true);
     try {
-      const [statsRes, usersRes, enrollRes, ordersRes, ticketsRes] = await Promise.all([
-        fetch('/api/analytics'),
-        fetch('/api/users'),
-        fetch('/api/enrollments'),
-        fetch('/api/orders'),
-        fetch('/api/tickets')
-      ]);
-
-      if (statsRes.ok) setStats(await statsRes.json());
-      if (usersRes.ok) setUsers(await usersRes.json());
-      if (enrollRes.ok) setEnrollments(await enrollRes.ok ? await enrollRes.json() : []);
-      if (ordersRes.ok) setOrders(await ordersRes.json());
-      if (ticketsRes.ok) setTickets(await ticketsRes.json());
+      const token = localStorage.getItem('sanatan_token');
+      
+      const res = await fetch('/api/v1/dashboards/admin', {
+        headers: {
+          'Authorization': `Bearer ${token}`
+        }
+      });
+      
+      if (res.ok) {
+        const data = await res.json();
+        setStats(data.stats);
+        
+        // Map backend users to frontend UserProfile model
+        const mappedUsers = (data.recentUsers || []).map((u: any) => ({
+          ...u,
+          name: u.fullName,
+          avatarUrl: u.profileImageUrl || ''
+        }));
+        
+        setUsers(mappedUsers);
+      }
     } catch (e) {
-      console.error("Failed to load admin registry telemetry:", e);
+      console.error("Failed to load admin telemetry:", e);
     } finally {
       setLoading(false);
     }
