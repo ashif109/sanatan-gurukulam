@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, Suspense, lazy } from 'react';
 import {
   BookOpen, Sparkles, User, Award, Shield, LogOut, Play, Pause, Clock, ChevronDown, CheckCircle, Search, Filter,
   DollarSign, TrendingUp, Users, Check, Trash2, MessageSquare, Heart, Share2, Camera, ArrowRight, Lock, Unlock,
@@ -17,19 +17,21 @@ import ThreeCelestialCanvas from './components/ThreeCelestialCanvas';
 import AITutorPanel from './components/AITutorPanel';
 import QuizSystem from './components/QuizSystem';
 import CertificateView from './components/CertificateView';
-import HomeView from './components/HomeView';
-import { ExploreView } from './components/ExploreView';
-import { CalculatorsView } from './components/CalculatorsView';
-import KundliChartView from './components/KundliChartView';
-import PlanetaryPositionsView from './components/PlanetaryPositionsView';
-import PanchangMuhuratView from './components/PanchangMuhuratView';
-import GurusView from './components/GurusView';
-import NumerologyView from './components/NumerologyView';
-import RamShalakaView from './components/RamShalakaView';
-import TarotCalculatorView from './components/TarotCalculatorView';
-import AdminPanel from './components/AdminPanel';
-import StudentPortal from './components/StudentPortal';
-import GuruPortal from './components/GuruPortal';
+const HomeView = lazy(() => import('./components/HomeView'));
+const ExploreView = lazy(() => import('./components/ExploreView').then(m => ({ default: m.ExploreView })));
+const CalculatorsView = lazy(() => import('./components/CalculatorsView').then(m => ({ default: m.CalculatorsView })));
+const KundliChartView = lazy(() => import('./components/KundliChartView'));
+const PlanetaryPositionsView = lazy(() => import('./components/PlanetaryPositionsView'));
+const PanchangMuhuratView = lazy(() => import('./components/PanchangMuhuratView'));
+const GurusView = lazy(() => import('./components/GurusView'));
+const NumerologyView = lazy(() => import('./components/NumerologyView'));
+const RamShalakaView = lazy(() => import('./components/RamShalakaView'));
+const TarotCalculatorView = lazy(() => import('./components/TarotCalculatorView'));
+const AdminPanel = lazy(() => import('./components/AdminPanel'));
+const StudentPortal = lazy(() => import('./components/StudentPortal'));
+const GuruPortal = lazy(() => import('./components/GuruPortal'));
+import ErrorBoundary from './components/ErrorBoundary';
+import NotFound from './components/NotFound';
 import { Course, UserProfile, Enrollment, Quiz, QuizAttempt, CourseNote, DiscussionThread, Notification, Order, Certificate } from './types';
 import { Language, t } from './localization';
 import SystemOpsConsole from './components/SystemOpsConsole';
@@ -806,7 +808,8 @@ export default function App() {
   });
 
   return (
-    <div className={`min-h-screen ${theme === 'light' ? 'bg-[#f8f6f2] text-stone-850' : 'bg-[#060302] text-gray-150'} flex flex-col font-sans antialiased selection:bg-orange-600/30 selection:text-white`} id="main-root-workspace">
+    <ErrorBoundary>
+      <div className={`min-h-screen ${theme === 'light' ? 'bg-[#f8f6f2] text-stone-850' : 'bg-[#060302] text-gray-150'} flex flex-col font-sans antialiased selection:bg-orange-600/30 selection:text-white`} id="main-root-workspace">
       <AuthModal />
 
       {/* Top Professional Header */}
@@ -828,8 +831,8 @@ export default function App() {
 
 
       {/* Main Container */}
-      <main className={`flex-1 w-full ${activeTab !== 'home' ? '  mx-auto px-4 py-8 sm:px-6' : ''}`}>
-
+      <main className={`flex-1 w-full ${!['home', 'calculators', 'explore'].includes(activeTab) ? ' mx-auto px-4 py-8 sm:px-6' : ''}`}>
+        <Suspense fallback={<div className="flex justify-center items-center min-h-[60vh]"><div className="animate-spin rounded-full h-12 w-12 border-b-2 border-t-2 border-[var(--color-gold-primary)]"></div></div>}>
         {/* VIEW 0: SACRED HOME LANDING EXPERIENCE */}
         {activeTab === 'home' && (
           <HomeView onNavigate={handleNavigate} language={language} theme={theme} />
@@ -969,6 +972,7 @@ export default function App() {
                     <img
                       src={selectedCourseDetail.thumbnail}
                       alt={selectedCourseDetail.title}
+                      loading="lazy"
                       className="w-full h-80 object-cover rounded-2xl border border-[var(--color-border-light)] shadow-2xl"
                       referrerPolicy="no-referrer"
                     />
@@ -1147,6 +1151,7 @@ export default function App() {
                       <img
                         src={course.thumbnail}
                         alt={course.title}
+                        loading="lazy"
                         className="w-full sm:w-32 h-24 object-cover rounded-xl border border-[var(--color-border-light)]"
                         referrerPolicy="no-referrer"
                       />
@@ -2258,6 +2263,7 @@ export default function App() {
                           <img
                             src={th.authorAvatar}
                             alt={th.authorName}
+                            loading="lazy"
                             className="w-7 h-7 rounded-full border border-[var(--color-border-light)]"
                           />
                           <div>
@@ -2709,6 +2715,16 @@ export default function App() {
           )
         )}
 
+        {/* NOT FOUND FALLBACK */}
+        {![
+          'home', 'calculators', 'astrology-kundli', 'astrology-planetary', 'astrology-panchang',
+          'numerology', 'ram-shalaka', 'tarot', 'gurus', 'certification-ladder', 'explore',
+          'my-courses', 'active-learning', 'forum', 'student-portal', 'instructor-panel',
+          'admin-panel', 'profile', 'verification', 'ai-concierge'
+        ].includes(activeTab) && (
+          <NotFound onNavigateHome={() => handleNavigate('home')} />
+        )}
+        </Suspense>
       </main>
 
       {/* VIEW MODAL: SLIDING CART / SPIRITUAL BASKET */}
@@ -3437,5 +3453,6 @@ export default function App() {
       )}
 
     </div>
+    </ErrorBoundary>
   );
 }

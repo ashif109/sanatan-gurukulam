@@ -8,7 +8,7 @@ interface CardProps extends React.ComponentProps<'div'> {
 
 export function Card({ className = '', children, ...props }: CardProps) {
   return (
-    <div className={`bg-[var(--color-card-white)] rounded-2xl border border-[var(--color-border-light)] shadow-[0_4px_20px_rgba(0,0,0,0.06)] overflow-hidden ${className}`} {...props}>
+    <div className={`bg-[var(--color-card-white)] rounded-[var(--radius-md)] border border-[var(--color-border-light)] shadow-[var(--shadow-sm)] hover:shadow-[var(--shadow-md)] transition-all duration-300 hover:-translate-y-1 overflow-hidden ${className}`} {...props}>
       {children}
     </div>
   );

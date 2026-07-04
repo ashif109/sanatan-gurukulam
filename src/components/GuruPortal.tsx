@@ -442,7 +442,7 @@ export default function GuruPortal({
                   myCourses.map(c => (
                     <div key={c.id} className="bg-gray-50/40 border border-[var(--color-border-light)] rounded-lg p-4 flex flex-col sm:flex-row items-center justify-between gap-4 font-sans">
                       <div className="flex items-center space-x-3.5">
-                        <img src={c.thumbnail} className="w-16 h-12 object-cover rounded-md" />
+                        <img src={c.thumbnail} alt={`${c.title} thumbnail`} loading="lazy" className="w-16 h-12 object-cover rounded-md" />
                         <div>
                           <h5 className="font-sans font-bold text-xs sm:text-sm text-ink-black">{c.title}</h5>
                           <span className="text-[10px] text-gray-550 block mt-1 text-ink-black">{c.category} • {c.difficulty}</span>
@@ -608,7 +608,7 @@ export default function GuruPortal({
                         onClick={() => { setCourseThumbnail(tImg.url); setCustomThumbnail(''); }}
                         className={`cursor-pointer rounded-lg overflow-hidden border-2 transition-all relative ${isActive ? 'border-yellow-500 shadow-none' : 'border-[var(--color-border-light)] hover:border-[var(--color-border-light)]'}`}
                       >
-                        <img src={tImg.url} className="h-16 w-full object-cover" />
+                        <img src={tImg.url} alt="Template Image" loading="lazy" className="h-16 w-full object-cover" />
                         <span className="absolute bottom-0 inset-x-0 bg-paper-whitelack/70 text-[9px] text-center text-ink-black py-0.5">{tImg.name}</span>
                       </div>
                     );
@@ -1048,7 +1048,7 @@ export default function GuruPortal({
               {liveComments.map(c => (
                 <div key={c.id} className="bg-white/50 p-2.5 rounded-lg border border-[var(--color-border-light)]">
                   <div className="flex items-center space-x-1.5 font-bold font-sans mb-1 text-[var(--color-occult-magenta)] text-[10px]">
-                    <img src={c.avatar} className="w-5 h-5 rounded-full object-cover" />
+                    <img src={c.avatar} alt={`${c.sender} avatar`} loading="lazy" className="w-5 h-5 rounded-full object-cover" />
                     <span>{c.sender}</span>
                   </div>
                   <p className="text-ink-black leading-snug font-sans text-[11px]">{c.message}</p>
@@ -1103,7 +1103,7 @@ export default function GuruPortal({
                 {mockStudents.map((st) => (
                   <tr key={st.id} className="hover:bg-gray-50/30 transition-colors">
                     <td className="p-3.5 flex items-center space-x-2.5 font-semibold text-ink-black">
-                      <img src={st.avatar} className="w-6 h-6 rounded-full object-cover" />
+                      <img src={st.avatar} alt={`${st.name} avatar`} loading="lazy" className="w-6 h-6 rounded-full object-cover" />
                       <span>{st.name}</span>
                     </td>
                     <td className="p-3.5 font-sans text-slate-gray">{st.course}</td>
