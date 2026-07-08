@@ -5,9 +5,9 @@
   /* Colors - Defined by Master Prompt */
   --color-gold-primary: #C6811A; /* Accent: Warm Gold/Copper */
   --color-gold-hover: #A66A12;
-  --color-dark-brown: #4B2E9E; /* Replaced dark brown with Deep Indigo / Primary Purple for premium feel */
-  --color-purple-primary: #4B2E9E;
-  --color-purple-hover: #3A237A;
+  --color-dark-brown: #7C4326; /* Updated to custom brown color */
+  --color-purple-primary: #7C4326;
+  --color-purple-hover: #5A2C15;
   --color-cream-bg: #FAF7F2; /* Warm neutral cream */
   --color-card-white: #FFFFFF;
   --color-text-heading: #1A1A1A; /* Very dark gray for high contrast */
@@ -16,6 +16,19 @@
   --color-success-green: #2E9E5B;
   --color-star-yellow: #C6811A; /* Swapped to gold accent */
   --color-price-gray: #717171; /* Darkened for better contrast */
+
+  /* Override default purple scale to match #7C4326 */
+  --color-purple-50: #fbf6f3;
+  --color-purple-100: #f5eae4;
+  --color-purple-200: #e9cebe;
+  --color-purple-300: #daae93;
+  --color-purple-400: #c68560;
+  --color-purple-500: #b56439;
+  --color-purple-600: #a5522e;
+  --color-purple-700: #8a4025;
+  --color-purple-800: #7C4326;
+  --color-purple-900: #683822;
+  --color-purple-950: #381c0f;
 
   /* Typography Scale (Perfect Fourth 1.333) */
   --font-sans: 'Poppins', 'Inter', ui-sans-serif, system-ui, sans-serif;

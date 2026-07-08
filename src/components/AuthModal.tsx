@@ -37,7 +37,13 @@ export default function AuthModal() {
         {/* Header pattern */}
         <div className="h-32 bg-[var(--color-gold-primary)] relative overflow-hidden flex flex-col items-center justify-center">
           <div className="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_white_1px,_transparent_1px)] bg-[length:20px_20px]"></div>
-          <Sparkles className="w-8 h-8 text-amber-300 mb-2 z-10" />
+          
+          <img 
+            src="/logo.png" 
+            alt="Logo" 
+            className="w-16 h-16 object-contain mb-2 z-10 drop-shadow-md" 
+          />
+
           <h2 className="text-xl font-serif font-bold text-white z-10">
             {authView === 'login' ? 'Welcome Back' : 'Begin Your Journey'}
           </h2>

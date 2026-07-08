@@ -111,8 +111,12 @@ export default function Header({
           className="flex items-center space-x-3 cursor-pointer shrink-0"
         >
           <div className="flex flex-col items-center">
-            <span className="text-2xl font-serif font-bold text-[var(--color-text-heading)] leading-tight tracking-tight flex items-center gap-1">
-              <Sparkles className="w-5 h-5 text-[var(--color-gold-primary)]" />
+            <span className="text-2xl font-serif font-bold text-[var(--color-text-heading)] leading-tight tracking-tight flex items-center gap-2">
+              <img 
+                src="/logo.png" 
+                alt="Sanatan Gurukulam" 
+                className="w-16 h-16 object-contain shrink-0" 
+              />
               Sanatan<span className="text-[var(--color-gold-primary)]">Gurukulam</span>
             </span>
             <span className="text-[9px] uppercase tracking-[0.2em] text-[var(--color-text-body)] mt-0.5">Rise To The Elite</span>
